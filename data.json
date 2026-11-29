@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T12:37:33Z",
- "generated_local": "dom 29 nov · 09:37",
+ "generated_at": "2026-11-29T13:07:30Z",
+ "generated_local": "dom 29 nov · 10:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,8 +10,8 @@
   "raining": false,
   "wind_kmh": 11,
   "gust_kmh": 24,
-  "wind_dir_deg": 15,
-  "wind_from": "NNE"
+  "wind_dir_deg": 6,
+  "wind_from": "N"
  },
  "next12": {
   "total_mm": 0.0,
@@ -20,7 +20,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: martes 1 dic, 10,3 mm (70 %)."
+  "sub": "Próxima lluvia: martes 1 dic, 7,7 mm (70 %)."
  },
  "scene": "clear",
  "night": false,
@@ -54,7 +54,7 @@
    "code": "d+2",
    "label": "Martes",
    "date": "1 dic",
-   "mm": 10.3,
+   "mm": 7.7,
    "prob": 70,
    "gust": 52,
    "cond": "Lluvia moderada",
@@ -76,11 +76,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "09",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "10",
    "mm": 0.0,
@@ -195,6 +190,11 @@
    "hour": "08",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "09",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "neighbors": [
@@ -203,8 +203,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 11,
-   "wind_dir_deg": 9,
+   "wind_kmh": 12,
+   "wind_dir_deg": 5,
    "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
@@ -226,7 +226,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 10,
-   "wind_dir_deg": 23,
+   "wind_dir_deg": 14,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -254,9 +254,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "09:37",
-  "ok_24h": 977,
-  "total_24h": 1044
+  "last_run_local": "10:07",
+  "ok_24h": 969,
+  "total_24h": 1036
  },
  "track": {
   "days_running": 7,

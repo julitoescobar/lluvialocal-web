@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T11:07:26Z",
- "generated_local": "dom 29 nov · 08:07",
+ "generated_at": "2026-11-29T11:37:32Z",
+ "generated_local": "dom 29 nov · 08:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,9 +8,9 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 13,
+  "wind_kmh": 12,
   "gust_kmh": 23,
-  "wind_dir_deg": 31,
+  "wind_dir_deg": 20,
   "wind_from": "NNE"
  },
  "next12": {
@@ -20,7 +20,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: martes 1 dic, 13,7 mm (72 %)."
+  "sub": "Próxima lluvia: martes 1 dic, 10,3 mm (72 %)."
  },
  "scene": "clear",
  "night": false,
@@ -42,31 +42,31 @@
    "code": "d+1",
    "label": "Lunes",
    "date": "30 nov",
-   "mm": 0.2,
+   "mm": 0.4,
    "prob": 11,
    "gust": 41,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
+   "cond": "Lluvia posible",
+   "state": "maybe",
+   "status": "Posible",
    "partial": false
   },
   {
    "code": "d+2",
    "label": "Martes",
    "date": "1 dic",
-   "mm": 13.7,
+   "mm": 10.3,
    "prob": 72,
    "gust": 49,
    "cond": "Lluvia moderada",
    "state": "rain",
-   "status": "Lluvia · pico 07 h",
+   "status": "Lluvia · pico 06 h",
    "partial": false
   },
   {
    "code": "d+3",
    "label": "Miércoles",
    "date": "2 dic",
-   "mm": 0.0,
+   "mm": 0.1,
    "prob": 22,
    "gust": 55,
    "cond": "Sin lluvia",
@@ -203,9 +203,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 8,
-   "wind_dir_deg": 36,
-   "wind_from": "NE",
+   "wind_kmh": 9,
+   "wind_dir_deg": 20,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -215,8 +215,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 12,
-   "wind_dir_deg": 18,
-   "wind_from": "NNE",
+   "wind_dir_deg": 9,
+   "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -226,8 +226,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 9,
-   "wind_dir_deg": 44,
-   "wind_from": "NE",
+   "wind_dir_deg": 31,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -254,7 +254,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "08:07",
+  "last_run_local": "08:37",
   "ok_24h": 989,
   "total_24h": 1056
  },

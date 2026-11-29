@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T10:10:38Z",
- "generated_local": "dom 29 nov · 07:10",
+ "generated_at": "2026-11-29T10:37:30Z",
+ "generated_local": "dom 29 nov · 07:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,7 +10,7 @@
   "raining": false,
   "wind_kmh": 13,
   "gust_kmh": 23,
-  "wind_dir_deg": 42,
+  "wind_dir_deg": 37,
   "wind_from": "NE"
  },
  "next12": {
@@ -20,7 +20,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: martes 1 dic, 14,1 mm (79 %)."
+  "sub": "Próxima lluvia: martes 1 dic, 13,7 mm (79 %)."
  },
  "scene": "clear",
  "night": false,
@@ -32,7 +32,7 @@
    "date": "29 nov",
    "mm": 0.0,
    "prob": 1,
-   "gust": 34,
+   "gust": 33,
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
@@ -42,7 +42,7 @@
    "code": "d+1",
    "label": "Lunes",
    "date": "30 nov",
-   "mm": 0.1,
+   "mm": 0.2,
    "prob": 12,
    "gust": 41,
    "cond": "Sin lluvia",
@@ -54,7 +54,7 @@
    "code": "d+2",
    "label": "Martes",
    "date": "1 dic",
-   "mm": 14.1,
+   "mm": 13.7,
    "prob": 79,
    "gust": 49,
    "cond": "Lluvia moderada",
@@ -68,7 +68,7 @@
    "date": "2 dic",
    "mm": 0.0,
    "prob": 23,
-   "gust": 60,
+   "gust": 55,
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
@@ -203,8 +203,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 10,
-   "wind_dir_deg": 47,
+   "wind_kmh": 9,
+   "wind_dir_deg": 43,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -214,8 +214,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 32,
+   "wind_kmh": 11,
+   "wind_dir_deg": 25,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -225,9 +225,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 63,
-   "wind_from": "ENE",
+   "wind_kmh": 10,
+   "wind_dir_deg": 56,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -254,7 +254,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "07:10",
+  "last_run_local": "07:37",
   "ok_24h": 973,
   "total_24h": 1040
  },

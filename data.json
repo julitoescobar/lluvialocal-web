@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T02:37:38Z",
- "generated_local": "sáb 28 nov · 23:37",
+ "generated_at": "2026-11-29T03:07:33Z",
+ "generated_local": "dom 29 nov · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,7 +10,7 @@
   "raining": false,
   "wind_kmh": 17,
   "gust_kmh": 28,
-  "wind_dir_deg": 71,
+  "wind_dir_deg": 72,
   "wind_from": "ENE"
  },
  "next12": {
@@ -29,18 +29,6 @@
   {
    "code": "hoy",
    "label": "Hoy",
-   "date": "28 nov",
-   "mm": 0.0,
-   "prob": 0,
-   "gust": 17,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
-   "partial": true
-  },
-  {
-   "code": "d+1",
-   "label": "Domingo",
    "date": "29 nov",
    "mm": 0.0,
    "prob": 1,
@@ -48,14 +36,14 @@
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
-   "partial": false
+   "partial": true
   },
   {
-   "code": "d+2",
+   "code": "d+1",
    "label": "Lunes",
    "date": "30 nov",
-   "mm": 0.4,
-   "prob": 6,
+   "mm": 0.2,
+   "prob": 8,
    "gust": 40,
    "cond": "Lluvia posible",
    "state": "maybe",
@@ -63,7 +51,7 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Martes",
    "date": "1 dic",
    "mm": 24.1,
@@ -73,14 +61,21 @@
    "state": "rain",
    "status": "Lluvia · pico 07 h",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Miércoles",
+   "date": "2 dic",
+   "mm": 1.5,
+   "prob": 24,
+   "gust": 60,
+   "cond": "Lluvia débil",
+   "state": "rain",
+   "status": "Lluvia · pico 04 h",
+   "partial": false
   }
  ],
  "hourly": [
-  {
-   "hour": "23",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "00",
    "mm": 0.0,
@@ -195,6 +190,11 @@
    "hour": "22",
    "mm": 0.0,
    "prob": 1
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "neighbors": [
@@ -204,7 +204,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 12,
-   "wind_dir_deg": 75,
+   "wind_dir_deg": 71,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -215,7 +215,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 12,
-   "wind_dir_deg": 76,
+   "wind_dir_deg": 74,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -225,8 +225,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 69,
+   "wind_kmh": 13,
+   "wind_dir_deg": 74,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -254,9 +254,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "23:37",
-  "ok_24h": 969,
-  "total_24h": 1040
+  "last_run_local": "00:07",
+  "ok_24h": 981,
+  "total_24h": 1056
  },
  "track": {
   "days_running": 6,

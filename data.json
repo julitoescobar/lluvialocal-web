@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T12:37:34Z",
- "generated_local": "lun 30 nov · 09:37",
+ "generated_at": "2026-11-30T13:07:35Z",
+ "generated_local": "lun 30 nov · 10:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,8 +9,8 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 11,
-  "gust_kmh": 23,
-  "wind_dir_deg": 48,
+  "gust_kmh": 22,
+  "wind_dir_deg": 44,
   "wind_from": "NE"
  },
  "next12": {
@@ -76,11 +76,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "09",
-   "mm": 0.0,
-   "prob": 1
-  },
   {
    "hour": "10",
    "mm": 0.0,
@@ -195,6 +190,11 @@
    "hour": "08",
    "mm": 0.07,
    "prob": 60
+  },
+  {
+   "hour": "09",
+   "mm": 0.41,
+   "prob": 43
   }
  ],
  "neighbors": [
@@ -203,8 +203,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 8,
-   "wind_dir_deg": 30,
+   "wind_kmh": 9,
+   "wind_dir_deg": 25,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -214,8 +214,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 35,
+   "wind_kmh": 11,
+   "wind_dir_deg": 36,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -225,8 +225,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 9,
-   "wind_dir_deg": 52,
+   "wind_kmh": 10,
+   "wind_dir_deg": 41,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -250,17 +250,23 @@
   }
  ],
  "alerts": {
-  "recent": [],
+  "recent": [
+   {
+    "time": "10:07",
+    "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
+    "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde las 21 h aprox. Lo marcan: ICON.\nSi podés, guardá el auto bajo techo."
+   }
+  ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "09:37",
+  "last_run_local": "10:07",
   "ok_24h": 948,
   "total_24h": 1020
  },
  "track": {
   "days_running": 8,
-  "alerts_sent": 3,
+  "alerts_sent": 4,
   "best_model": "ICON",
   "best_mae": 3.44
  }

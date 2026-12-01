@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T03:37:29Z",
- "generated_local": "mar 1 dic · 00:37",
+ "generated_at": "2026-12-01T04:07:28Z",
+ "generated_local": "mar 1 dic · 01:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.3,
   "raining": true,
-  "wind_kmh": 10,
-  "gust_kmh": 30,
-  "wind_dir_deg": 89,
-  "wind_from": "E"
+  "wind_kmh": 14,
+  "gust_kmh": 24,
+  "wind_dir_deg": 77,
+  "wind_from": "ENE"
  },
  "next12": {
-  "total_mm": 17.8,
+  "total_mm": 17.1,
   "prob": 100,
   "spread": [
-   10.4,
-   12.6,
+   9.2,
+   11.6,
    27.0
   ]
  },
  "headline": {
   "title": "Está lloviendo",
-  "sub": "Sigue hasta las 11 h aprox. Desde ahora caerían 17,8 mm más."
+  "sub": "Sigue hasta las 11 h aprox. Desde ahora caerían 17,1 mm más."
  },
  "scene": "rain",
  "night": true,
@@ -34,7 +34,7 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "1 dic",
-   "mm": 19.7,
+   "mm": 19.0,
    "prob": 90,
    "gust": 43,
    "cond": "Lluvia abundante",
@@ -80,11 +80,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "00",
-   "mm": 0.68,
-   "prob": 47
-  },
   {
    "hour": "01",
    "mm": 1.77,
@@ -199,6 +194,11 @@
    "hour": "23",
    "mm": 0.0,
    "prob": 10
+  },
+  {
+   "hour": "00",
+   "mm": 0.0,
+   "prob": 9
   }
  ],
  "neighbors": [
@@ -207,8 +207,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 61,
+   "wind_kmh": 11,
+   "wind_dir_deg": 70,
    "wind_from": "ENE",
    "precip_mm": 0.3,
    "eta_min": null
@@ -229,11 +229,11 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 10,
-   "wind_dir_deg": 59,
+   "wind_kmh": 16,
+   "wind_dir_deg": 65,
    "wind_from": "ENE",
    "precip_mm": 0.5,
-   "eta_min": 189
+   "eta_min": 137
   }
  ],
  "weights": [
@@ -279,7 +279,7 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "00:37",
+  "last_run_local": "01:07",
   "ok_24h": 935,
   "total_24h": 1000
  },

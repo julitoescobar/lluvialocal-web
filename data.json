@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T11:07:32Z",
- "generated_local": "mar 1 dic · 08:07",
+ "generated_at": "2026-12-01T11:37:33Z",
+ "generated_local": "mar 1 dic · 08:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 14,
+  "wind_kmh": 11,
   "gust_kmh": 26,
-  "wind_dir_deg": 162,
+  "wind_dir_deg": 151,
   "wind_from": "SSE"
  },
  "next12": {
-  "total_mm": 5.6,
+  "total_mm": 6.1,
   "prob": 100,
   "spread": [
    0.1,
-   0.8,
+   2.6,
    13.7
   ]
  },
  "headline": {
   "title": "Llueve desde las 08 h",
-  "sub": "Hasta las 10 h aprox. Total esperado: 5,6 mm."
+  "sub": "Hasta las 10 h aprox. Total esperado: 6,1 mm."
  },
  "scene": "soon",
  "night": false,
@@ -34,7 +34,7 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "1 dic",
-   "mm": 5.9,
+   "mm": 6.3,
    "prob": 87,
    "gust": 36,
    "cond": "Lluvia moderada",
@@ -59,7 +59,7 @@
    "label": "Jueves",
    "date": "3 dic",
    "mm": 0.0,
-   "prob": 6,
+   "prob": 5,
    "gust": 33,
    "cond": "Sin lluvia",
    "state": "dry",
@@ -82,93 +82,93 @@
  "hourly": [
   {
    "hour": "08",
-   "mm": 3.95,
+   "mm": 4.27,
    "prob": 87
   },
   {
    "hour": "09",
-   "mm": 1.67,
+   "mm": 1.79,
    "prob": 78
   },
   {
    "hour": "10",
    "mm": 0.01,
-   "prob": 66
+   "prob": 67
   },
   {
    "hour": "11",
    "mm": 0.01,
-   "prob": 43
+   "prob": 45
   },
   {
    "hour": "12",
    "mm": 0.01,
-   "prob": 35
+   "prob": 38
   },
   {
    "hour": "13",
    "mm": 0.1,
-   "prob": 30
+   "prob": 31
   },
   {
    "hour": "14",
    "mm": 0.06,
-   "prob": 28
+   "prob": 26
   },
   {
    "hour": "15",
    "mm": 0.06,
-   "prob": 27
+   "prob": 22
   },
   {
    "hour": "16",
    "mm": 0.0,
-   "prob": 25
+   "prob": 17
   },
   {
    "hour": "17",
    "mm": 0.0,
-   "prob": 22
+   "prob": 10
   },
   {
    "hour": "18",
    "mm": 0.0,
-   "prob": 20
+   "prob": 6
   },
   {
    "hour": "19",
    "mm": 0.0,
-   "prob": 21
+   "prob": 4
   },
   {
    "hour": "20",
    "mm": 0.0,
-   "prob": 24
+   "prob": 5
   },
   {
    "hour": "21",
    "mm": 0.0,
-   "prob": 21
+   "prob": 3
   },
   {
    "hour": "22",
    "mm": 0.0,
-   "prob": 17
+   "prob": 3
   },
   {
    "hour": "23",
    "mm": 0.0,
-   "prob": 10
+   "prob": 3
   },
   {
    "hour": "00",
    "mm": 0.0,
-   "prob": 7
+   "prob": 5
   },
   {
    "hour": "01",
    "mm": 0.01,
-   "prob": 7
+   "prob": 8
   },
   {
    "hour": "02",
@@ -183,17 +183,17 @@
   {
    "hour": "04",
    "mm": 0.0,
-   "prob": 11
+   "prob": 12
   },
   {
    "hour": "05",
    "mm": 0.0,
-   "prob": 10
+   "prob": 11
   },
   {
    "hour": "06",
    "mm": 0.0,
-   "prob": 8
+   "prob": 9
   },
   {
    "hour": "07",
@@ -207,9 +207,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 7,
-   "wind_dir_deg": 143,
-   "wind_from": "SE",
+   "wind_kmh": 6,
+   "wind_dir_deg": 116,
+   "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -218,9 +218,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 160,
-   "wind_from": "SSE",
+   "wind_kmh": 8,
+   "wind_dir_deg": 140,
+   "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -229,10 +229,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 10,
-   "wind_dir_deg": 162,
-   "wind_from": "SSE",
-   "precip_mm": 0.0,
+   "wind_kmh": 8,
+   "wind_dir_deg": 143,
+   "wind_from": "SE",
+   "precip_mm": 0,
    "eta_min": null
   }
  ],
@@ -256,6 +256,11 @@
  "alerts": {
   "recent": [
    {
+    "time": "08:37",
+    "title": "🌧️ Miramar de Ansenuza: llueve desde las 08 h",
+    "body": "🌧️ Miramar de Ansenuza: llueve desde las 08 h\nHasta las 10 h aprox. Total esperado: 6,1 mm.\nConfianza baja: los modelos no coinciden (entre 0,1 y 13,7 mm). Puede llover bastante menos.\nLo más intenso a las 08 h: cae de forma moderada (hasta 4,3 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n08 h  █ 4,3\n09 h  ▃ 1,8\n\nProbabilidad de lluvia: 100 %"
+   },
+   {
     "time": "08:07",
     "title": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado",
     "body": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado\nCorrección: a las 03:07 avisamos 22,9 mm hasta las 11 h.\nAhora se esperan 5,6 mm hasta las 10 h."
@@ -274,23 +279,18 @@
     "time": "00:07",
     "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
     "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde las 00 h aprox. Lo marcan: ECMWF, ICON.\nSi podés, guardá el auto bajo techo."
-   },
-   {
-    "time": "19:37",
-    "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado",
-    "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 13,0 mm hasta mañana a las 07 h (antes 7,5 mm).\nConfianza baja: los modelos no coinciden (entre 3,6 y 17,3 mm). Puede llover bastante menos.\nLo más intenso a las 06 h: cae de forma moderada (hasta 3,0 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▄ 1,5\n23 h  ▄ 1,5\n00 h  ▄ 1,5\n01 h  ▃ 1,1\n02 h  ▆ 2,3\n03 h  ▂ 0,5\n04 h  ▂ 0,5\n05 h  ▃ 1,2\n06 h  █ 3,0\n\nProbabilidad de lluvia: 80 %"
    }
   ],
-  "event_open": false
+  "event_open": true
  },
  "pipeline": {
-  "last_run_local": "08:07",
-  "ok_24h": 935,
-  "total_24h": 1000
+  "last_run_local": "08:37",
+  "ok_24h": 915,
+  "total_24h": 980
  },
  "track": {
   "days_running": 8,
-  "alerts_sent": 10,
+  "alerts_sent": 11,
   "best_model": "ICON",
   "best_mae": 3.4
  }

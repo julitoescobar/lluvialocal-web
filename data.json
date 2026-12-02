@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T15:37:35Z",
- "generated_local": "mié 2 dic · 12:37",
+ "generated_at": "2026-12-02T16:07:31Z",
+ "generated_local": "mié 2 dic · 13:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,9 +8,9 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 29,
-  "gust_kmh": 53,
-  "wind_dir_deg": 185,
+  "wind_kmh": 28,
+  "gust_kmh": 52,
+  "wind_dir_deg": 186,
   "wind_from": "S"
  },
  "next12": {
@@ -31,8 +31,8 @@
    "label": "Hoy",
    "date": "2 dic",
    "mm": 0.0,
-   "prob": 2,
-   "gust": 53,
+   "prob": 0,
+   "gust": 52,
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
@@ -67,7 +67,7 @@
    "label": "Sábado",
    "date": "5 dic",
    "mm": 0.3,
-   "prob": 34,
+   "prob": 33,
    "gust": 40,
    "cond": "Lluvia posible",
    "state": "maybe",
@@ -76,11 +76,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "12",
-   "mm": 0.0,
-   "prob": 2
-  },
   {
    "hour": "13",
    "mm": 0.0,
@@ -195,6 +190,11 @@
    "hour": "11",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "12",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "neighbors": [
@@ -203,8 +203,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 26,
-   "wind_dir_deg": 186,
+   "wind_kmh": 25,
+   "wind_dir_deg": 187,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -214,7 +214,7 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 27,
+   "wind_kmh": 26,
    "wind_dir_deg": 187,
    "wind_from": "S",
    "precip_mm": 0,
@@ -226,7 +226,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 26,
-   "wind_dir_deg": 184,
+   "wind_dir_deg": 186,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -235,13 +235,13 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 39.4,
-   "mae": 3.2
+   "pct": 39.6,
+   "mae": 3.17
   },
   {
    "model": "ECMWF",
-   "pct": 36.4,
-   "mae": 3.51
+   "pct": 36.2,
+   "mae": 3.52
   },
   {
    "model": "GFS",
@@ -254,7 +254,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "12:37",
+  "last_run_local": "13:07",
   "ok_24h": 940,
   "total_24h": 1000
  },
@@ -262,6 +262,6 @@
   "days_running": 10,
   "alerts_sent": 12,
   "best_model": "ICON",
-  "best_mae": 3.2
+  "best_mae": 3.17
  }
 }

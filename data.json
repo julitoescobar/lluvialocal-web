@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T04:37:32Z",
- "generated_local": "mié 2 dic · 01:37",
+ "generated_at": "2026-12-02T05:07:30Z",
+ "generated_local": "mié 2 dic · 02:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,8 +9,8 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 8,
-  "gust_kmh": 20,
-  "wind_dir_deg": 181,
+  "gust_kmh": 16,
+  "wind_dir_deg": 184,
   "wind_from": "S"
  },
  "next12": {
@@ -76,11 +76,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "01",
-   "mm": 0.0,
-   "prob": 1
-  },
   {
    "hour": "02",
    "mm": 0.0,
@@ -195,6 +190,11 @@
    "hour": "00",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "01",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "neighbors": [
@@ -203,8 +203,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 192,
+   "wind_kmh": 10,
+   "wind_dir_deg": 194,
    "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
@@ -215,7 +215,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 9,
-   "wind_dir_deg": 193,
+   "wind_dir_deg": 195,
    "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
@@ -225,8 +225,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 8,
-   "wind_dir_deg": 179,
+   "wind_kmh": 7,
+   "wind_dir_deg": 186,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -280,7 +280,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "01:37",
+  "last_run_local": "02:07",
   "ok_24h": 912,
   "total_24h": 980
  },

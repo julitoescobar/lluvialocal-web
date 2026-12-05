@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T10:30:27Z",
- "generated_local": "sáb 5 dic · 07:30",
+ "generated_at": "2026-12-05T10:37:32Z",
+ "generated_local": "sáb 5 dic · 07:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -258,7 +258,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "07:30",
+  "last_run_local": "07:37",
   "ok_24h": 952,
   "total_24h": 1020
  },

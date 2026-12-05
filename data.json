@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T04:07:30Z",
- "generated_local": "sáb 5 dic · 01:07",
+ "generated_at": "2026-12-05T04:37:34Z",
+ "generated_local": "sáb 5 dic · 01:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,9 +9,9 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 10,
-  "gust_kmh": 19,
-  "wind_dir_deg": 29,
-  "wind_from": "NNE"
+  "gust_kmh": 18,
+  "wind_dir_deg": 35,
+  "wind_from": "NE"
  },
  "next12": {
   "total_mm": 0.8,
@@ -34,9 +34,9 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "5 dic",
-   "mm": 2.4,
+   "mm": 2.3,
    "prob": 48,
-   "gust": 48,
+   "gust": 46,
    "cond": "Lluvia débil",
    "state": "rain",
    "status": "Lluvia · pico 16 h",
@@ -70,7 +70,7 @@
    "code": "d+3",
    "label": "Martes",
    "date": "8 dic",
-   "mm": 3.4,
+   "mm": 2.9,
    "prob": 56,
    "gust": 45,
    "cond": "Lluvia débil",
@@ -92,17 +92,17 @@
   },
   {
    "hour": "03",
-   "mm": 0.04,
+   "mm": 0.0,
    "prob": 13
   },
   {
    "hour": "04",
-   "mm": 0.04,
+   "mm": 0.0,
    "prob": 16
   },
   {
    "hour": "05",
-   "mm": 0.04,
+   "mm": 0.0,
    "prob": 18
   },
   {
@@ -208,8 +208,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 7,
-   "wind_dir_deg": 53,
-   "wind_from": "NE",
+   "wind_dir_deg": 60,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -219,7 +219,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 10,
-   "wind_dir_deg": 25,
+   "wind_dir_deg": 31,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -229,8 +229,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 8,
-   "wind_dir_deg": 63,
+   "wind_kmh": 9,
+   "wind_dir_deg": 64,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -258,9 +258,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "01:07",
-  "ok_24h": 964,
-  "total_24h": 1036
+  "last_run_local": "01:37",
+  "ok_24h": 952,
+  "total_24h": 1020
  },
  "track": {
   "days_running": 12,

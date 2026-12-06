@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T07:37:34Z",
- "generated_local": "dom 6 dic · 04:37",
+ "generated_at": "2026-12-06T08:07:37Z",
+ "generated_local": "dom 6 dic · 05:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,21 +8,25 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 10,
-  "gust_kmh": 38,
-  "wind_dir_deg": 121,
-  "wind_from": "ESE"
+  "wind_kmh": 21,
+  "gust_kmh": 36,
+  "wind_dir_deg": 185,
+  "wind_from": "S"
  },
  "next12": {
-  "total_mm": 0.0,
-  "prob": 0,
-  "spread": []
+  "total_mm": 0.7,
+  "prob": 41,
+  "spread": [
+   0.0,
+   0.0,
+   2.0
+  ]
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: martes 8 dic, 13,6 mm (67 %)."
+  "sub": "Próxima lluvia: martes 8 dic, 17,4 mm (67 %)."
  },
- "scene": "clear",
+ "scene": "cloudy",
  "night": true,
  "ground": null,
  "days": [
@@ -30,19 +34,19 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "6 dic",
-   "mm": 0.0,
-   "prob": 28,
-   "gust": 31,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
+   "mm": 0.8,
+   "prob": 22,
+   "gust": 46,
+   "cond": "Lluvia posible",
+   "state": "maybe",
+   "status": "Posible",
    "partial": true
   },
   {
    "code": "d+1",
    "label": "Lunes",
    "date": "7 dic",
-   "mm": 0.5,
+   "mm": 0.4,
    "prob": 11,
    "gust": 57,
    "cond": "Lluvia posible",
@@ -54,10 +58,10 @@
    "code": "d+2",
    "label": "Martes",
    "date": "8 dic",
-   "mm": 13.6,
+   "mm": 17.4,
    "prob": 67,
    "gust": 62,
-   "cond": "Lluvia moderada",
+   "cond": "Lluvia abundante",
    "state": "rain",
    "status": "Lluvia · pico 07 h",
    "partial": false
@@ -66,44 +70,39 @@
    "code": "d+3",
    "label": "Miércoles",
    "date": "9 dic",
-   "mm": 7.4,
+   "mm": 4.4,
    "prob": 49,
    "gust": 46,
-   "cond": "Lluvia moderada",
+   "cond": "Lluvia débil",
    "state": "rain",
-   "status": "Lluvia · pico 01 h",
+   "status": "Lluvia · pico 04 h",
    "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "04",
-   "mm": 0.0,
-   "prob": 26
-  },
-  {
    "hour": "05",
-   "mm": 0.0,
+   "mm": 0.36,
    "prob": 20
   },
   {
    "hour": "06",
-   "mm": 0.0,
+   "mm": 0.36,
    "prob": 11
   },
   {
    "hour": "07",
-   "mm": 0.0,
+   "mm": 0.01,
    "prob": 7
   },
   {
    "hour": "08",
-   "mm": 0.0,
+   "mm": 0.01,
    "prob": 6
   },
   {
    "hour": "09",
-   "mm": 0.0,
+   "mm": 0.01,
    "prob": 7
   },
   {
@@ -183,18 +182,23 @@
   },
   {
    "hour": "01",
-   "mm": 0.0,
+   "mm": -0.01,
    "prob": 0
   },
   {
    "hour": "02",
-   "mm": 0.0,
+   "mm": -0.01,
    "prob": 0
   },
   {
    "hour": "03",
-   "mm": 0.0,
+   "mm": -0.01,
    "prob": 1
+  },
+  {
+   "hour": "04",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "neighbors": [
@@ -203,20 +207,20 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 14,
-   "wind_dir_deg": 188,
-   "wind_from": "S",
+   "wind_kmh": 27,
+   "wind_dir_deg": 195,
+   "wind_from": "SSO",
    "precip_mm": 0.6,
-   "eta_min": null
+   "eta_min": 31
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 13,
-   "wind_dir_deg": 190,
-   "wind_from": "S",
+   "wind_kmh": 27,
+   "wind_dir_deg": 193,
+   "wind_from": "SSO",
    "precip_mm": 0.5,
    "eta_min": null
   },
@@ -225,9 +229,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 6,
-   "wind_dir_deg": 87,
-   "wind_from": "E",
+   "wind_kmh": 10,
+   "wind_dir_deg": 183,
+   "wind_from": "S",
    "precip_mm": 0.1,
    "eta_min": null
   }
@@ -250,17 +254,23 @@
   }
  ],
  "alerts": {
-  "recent": [],
+  "recent": [
+   {
+    "time": "05:07",
+    "title": "🌧️ Llueve en Balnearia y viene para acá (~31 min)",
+    "body": "🌧️ Llueve en Balnearia y viene para acá (~31 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,6 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del S a 21 km/h y la trae para este lado."
+   }
+  ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "04:37",
+  "last_run_local": "05:07",
   "ok_24h": 956,
   "total_24h": 1020
  },
  "track": {
   "days_running": 13,
-  "alerts_sent": 12,
+  "alerts_sent": 13,
   "best_model": "ICON",
   "best_mae": 2.6
  }

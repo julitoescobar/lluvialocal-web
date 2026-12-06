@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T02:37:33Z",
- "generated_local": "sáb 5 dic · 23:37",
+ "generated_at": "2026-12-06T03:07:32Z",
+ "generated_local": "dom 6 dic · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,14 +8,14 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 10,
-  "gust_kmh": 28,
-  "wind_dir_deg": 137,
-  "wind_from": "SE"
+  "wind_kmh": 12,
+  "gust_kmh": 20,
+  "wind_dir_deg": 153,
+  "wind_from": "SSE"
  },
  "next12": {
   "total_mm": 1.2,
-  "prob": 31,
+  "prob": 63,
   "spread": [
    0.0,
    0.0,
@@ -23,8 +23,8 @@
   ]
  },
  "headline": {
-  "title": "Llueve desde mañana a las 01 h",
-  "sub": "Hasta mañana a las 04 h aprox. Total esperado: 1,2 mm."
+  "title": "Llueve desde las 01 h",
+  "sub": "Hasta las 04 h aprox. Total esperado: 1,2 mm."
  },
  "scene": "soon",
  "night": true,
@@ -33,33 +33,21 @@
   {
    "code": "hoy",
    "label": "Hoy",
-   "date": "5 dic",
-   "mm": 0.0,
-   "prob": 7,
-   "gust": 46,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
-   "partial": true
-  },
-  {
-   "code": "d+1",
-   "label": "Domingo",
    "date": "6 dic",
    "mm": 1.2,
-   "prob": 17,
+   "prob": 29,
    "gust": 42,
    "cond": "Lluvia débil",
    "state": "rain",
    "status": "Lluvia · pico 01 h",
-   "partial": false
+   "partial": true
   },
   {
-   "code": "d+2",
+   "code": "d+1",
    "label": "Lunes",
    "date": "7 dic",
-   "mm": 0.3,
-   "prob": 13,
+   "mm": 0.2,
+   "prob": 10,
    "gust": 34,
    "cond": "Lluvia posible",
    "state": "maybe",
@@ -67,83 +55,90 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Martes",
    "date": "8 dic",
    "mm": 8.8,
-   "prob": 72,
+   "prob": 65,
    "gust": 54,
    "cond": "Lluvia moderada",
    "state": "rain",
    "status": "Lluvia · pico 06 h",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Miércoles",
+   "date": "9 dic",
+   "mm": 7.7,
+   "prob": 45,
+   "gust": 57,
+   "cond": "Lluvia moderada",
+   "state": "rain",
+   "status": "Lluvia · pico 01 h",
+   "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "23",
-   "mm": 0.01,
-   "prob": 7
-  },
-  {
    "hour": "00",
    "mm": 0.01,
-   "prob": 8
+   "prob": 9
   },
   {
    "hour": "01",
    "mm": 0.39,
-   "prob": 12
+   "prob": 16
   },
   {
    "hour": "02",
    "mm": 0.39,
-   "prob": 14
+   "prob": 23
   },
   {
    "hour": "03",
    "mm": 0.39,
-   "prob": 15
+   "prob": 27
   },
   {
    "hour": "04",
    "mm": 0.0,
-   "prob": 12
+   "prob": 24
   },
   {
    "hour": "05",
    "mm": 0.0,
-   "prob": 6
+   "prob": 16
   },
   {
    "hour": "06",
    "mm": 0.0,
-   "prob": 4
+   "prob": 12
   },
   {
    "hour": "07",
    "mm": 0.0,
-   "prob": 2
+   "prob": 8
   },
   {
    "hour": "08",
    "mm": 0.0,
-   "prob": 1
+   "prob": 5
   },
   {
    "hour": "09",
    "mm": 0.0,
-   "prob": 1
+   "prob": 4
   },
   {
    "hour": "10",
    "mm": 0.0,
-   "prob": 0
+   "prob": 2
   },
   {
    "hour": "11",
    "mm": 0.0,
-   "prob": 0
+   "prob": 1
   },
   {
    "hour": "12",
@@ -199,6 +194,11 @@
    "hour": "22",
    "mm": 0.0,
    "prob": 2
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 1
   }
  ],
  "neighbors": [
@@ -207,9 +207,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 8,
-   "wind_dir_deg": 140,
-   "wind_from": "SE",
+   "wind_kmh": 9,
+   "wind_dir_deg": 163,
+   "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -218,9 +218,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 8,
-   "wind_dir_deg": 156,
-   "wind_from": "SSE",
+   "wind_kmh": 10,
+   "wind_dir_deg": 171,
+   "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -229,8 +229,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 10,
-   "wind_dir_deg": 132,
+   "wind_kmh": 9,
+   "wind_dir_deg": 139,
    "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
@@ -258,9 +258,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "23:37",
-  "ok_24h": 956,
-  "total_24h": 1020
+  "last_run_local": "00:07",
+  "ok_24h": 960,
+  "total_24h": 1024
  },
  "track": {
   "days_running": 13,

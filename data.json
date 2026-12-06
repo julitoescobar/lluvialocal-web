@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:37:20Z",
+ "generated_at": "2026-12-06T01:37:48Z",
  "generated_local": "sáb 5 dic · 22:37",
  "location": {
   "name": "Miramar de Ansenuza",
@@ -259,8 +259,8 @@
  },
  "pipeline": {
   "last_run_local": "22:37",
-  "ok_24h": 968,
-  "total_24h": 1036
+  "ok_24h": 972,
+  "total_24h": 1040
  },
  "track": {
   "days_running": 13,

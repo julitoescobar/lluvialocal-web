@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T19:07:33Z",
- "generated_local": "lun 7 dic · 16:07",
+ "generated_at": "2026-12-07T19:37:31Z",
+ "generated_local": "lun 7 dic · 16:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,9 +9,9 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 8,
-  "gust_kmh": 22,
-  "wind_dir_deg": 36,
-  "wind_from": "NE"
+  "gust_kmh": 20,
+  "wind_dir_deg": 60,
+  "wind_from": "ENE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -204,8 +204,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 10,
-   "wind_dir_deg": 31,
-   "wind_from": "NNE",
+   "wind_dir_deg": 42,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -214,8 +214,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 12,
-   "wind_dir_deg": 41,
+   "wind_kmh": 11,
+   "wind_dir_deg": 56,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -226,8 +226,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 4,
-   "wind_dir_deg": 41,
-   "wind_from": "NE",
+   "wind_dir_deg": 76,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -260,9 +260,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "16:07",
-  "ok_24h": 856,
-  "total_24h": 1020
+  "last_run_local": "16:37",
+  "ok_24h": 832,
+  "total_24h": 1000
  },
  "track": {
   "days_running": 15,

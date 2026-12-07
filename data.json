@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T00:37:30Z",
- "generated_local": "dom 6 dic · 21:37",
+ "generated_at": "2026-12-07T01:07:37Z",
+ "generated_local": "dom 6 dic · 22:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,8 +9,8 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 6,
-  "gust_kmh": 11,
-  "wind_dir_deg": 121,
+  "gust_kmh": 10,
+  "wind_dir_deg": 114,
   "wind_from": "ESE"
  },
  "next12": {
@@ -32,7 +32,7 @@
    "date": "6 dic",
    "mm": 0.0,
    "prob": 0,
-   "gust": 12,
+   "gust": 9,
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
@@ -66,7 +66,7 @@
    "code": "d+3",
    "label": "Miércoles",
    "date": "9 dic",
-   "mm": 2.3,
+   "mm": 2.4,
    "prob": 50,
    "gust": 43,
    "cond": "Lluvia débil",
@@ -76,11 +76,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "21",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "22",
    "mm": 0.0,
@@ -195,6 +190,11 @@
    "hour": "20",
    "mm": 0.02,
    "prob": 2
+  },
+  {
+   "hour": "21",
+   "mm": 0.02,
+   "prob": 2
   }
  ],
  "neighbors": [
@@ -203,8 +203,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 90,
+   "wind_kmh": 6,
+   "wind_dir_deg": 85,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -215,8 +215,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 6,
-   "wind_dir_deg": 102,
-   "wind_from": "ESE",
+   "wind_dir_deg": 87,
+   "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -225,8 +225,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 5,
-   "wind_dir_deg": 139,
+   "wind_kmh": 6,
+   "wind_dir_deg": 130,
    "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
@@ -236,17 +236,17 @@
   {
    "model": "ICON",
    "pct": 39.8,
-   "mae": 2.6
+   "mae": 2.48
   },
   {
    "model": "ECMWF",
-   "pct": 35.6,
-   "mae": 2.96
+   "pct": 35.5,
+   "mae": 2.84
   },
   {
    "model": "GFS",
-   "pct": 24.6,
-   "mae": 4.5
+   "pct": 24.7,
+   "mae": 4.3
   }
  ],
  "alerts": {
@@ -260,7 +260,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "21:37",
+  "last_run_local": "22:07",
   "ok_24h": 948,
   "total_24h": 1020
  },
@@ -268,6 +268,6 @@
   "days_running": 14,
   "alerts_sent": 13,
   "best_model": "ICON",
-  "best_mae": 2.6
+  "best_mae": 2.48
  }
 }

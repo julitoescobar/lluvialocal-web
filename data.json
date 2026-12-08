@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T07:37:35Z",
- "generated_local": "mar 8 dic · 04:37",
+ "generated_at": "2026-12-08T08:07:34Z",
+ "generated_local": "mar 8 dic · 05:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,9 +8,9 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 20,
-  "gust_kmh": 38,
-  "wind_dir_deg": 92,
+  "wind_kmh": 14,
+  "gust_kmh": 36,
+  "wind_dir_deg": 86,
   "wind_from": "E"
  },
  "next12": {
@@ -35,8 +35,8 @@
    "label": "Hoy",
    "date": "8 dic",
    "mm": 1.2,
-   "prob": 65,
-   "gust": 52,
+   "prob": 63,
+   "gust": 41,
    "cond": "Lluvia débil",
    "state": "rain",
    "status": "Lluvia · pico 08 h",
@@ -80,11 +80,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "04",
-   "mm": 0.03,
-   "prob": 47
-  },
   {
    "hour": "05",
    "mm": 0.03,
@@ -199,6 +194,11 @@
    "hour": "03",
    "mm": 1.52,
    "prob": 41
+  },
+  {
+   "hour": "04",
+   "mm": 1.29,
+   "prob": 51
   }
  ],
  "neighbors": [
@@ -207,8 +207,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 17,
-   "wind_dir_deg": 72,
+   "wind_kmh": 10,
+   "wind_dir_deg": 61,
    "wind_from": "ENE",
    "precip_mm": 0.0,
    "eta_min": null
@@ -218,9 +218,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 18,
-   "wind_dir_deg": 77,
-   "wind_from": "ENE",
+   "wind_kmh": 10,
+   "wind_dir_deg": 92,
+   "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -229,9 +229,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 16,
-   "wind_dir_deg": 92,
-   "wind_from": "E",
+   "wind_kmh": 14,
+   "wind_dir_deg": 67,
+   "wind_from": "ENE",
    "precip_mm": 0.1,
    "eta_min": null
   }
@@ -284,8 +284,8 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "04:37",
-  "ok_24h": 808,
+  "last_run_local": "05:07",
+  "ok_24h": 812,
   "total_24h": 1000
  },
  "track": {

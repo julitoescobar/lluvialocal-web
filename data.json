@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T10:37:32Z",
- "generated_local": "mar 8 dic · 07:37",
+ "generated_at": "2026-12-08T11:07:30Z",
+ "generated_local": "mar 8 dic · 08:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.8,
   "raining": true,
-  "wind_kmh": 20,
-  "gust_kmh": 45,
-  "wind_dir_deg": 192,
-  "wind_from": "SSW"
+  "wind_kmh": 17,
+  "gust_kmh": 41,
+  "wind_dir_deg": 164,
+  "wind_from": "SSE"
  },
  "next12": {
-  "total_mm": 3.5,
-  "prob": 65,
+  "total_mm": 3.3,
+  "prob": 58,
   "spread": [
-   0.1,
-   2.4,
-   8.0
+   2.0,
+   2.1,
+   5.4
   ]
  },
  "headline": {
   "title": "Está lloviendo",
-  "sub": "Sigue hasta las 10 h aprox. Desde ahora caerían 3,5 mm más."
+  "sub": "Sigue hasta las 19 h aprox. Desde ahora caerían 3,3 mm más."
  },
  "scene": "rain",
  "night": false,
@@ -34,8 +34,8 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "8 dic",
-   "mm": 3.9,
-   "prob": 57,
+   "mm": 3.5,
+   "prob": 54,
    "gust": 41,
    "cond": "Lluvia débil",
    "state": "rain",
@@ -46,12 +46,12 @@
    "code": "d+1",
    "label": "Miércoles",
    "date": "9 dic",
-   "mm": 14.5,
+   "mm": 17.6,
    "prob": 66,
    "gust": 54,
-   "cond": "Lluvia moderada",
+   "cond": "Lluvia abundante",
    "state": "rain",
-   "status": "Lluvia · pico 12 h",
+   "status": "Lluvia · pico 05 h",
    "partial": false
   },
   {
@@ -60,7 +60,7 @@
    "date": "10 dic",
    "mm": 0.2,
    "prob": 9,
-   "gust": 24,
+   "gust": 28,
    "cond": "Lluvia posible",
    "state": "maybe",
    "status": "Posible",
@@ -70,24 +70,19 @@
    "code": "d+3",
    "label": "Viernes",
    "date": "11 dic",
-   "mm": 1.0,
+   "mm": 1.2,
    "prob": 29,
    "gust": 33,
-   "cond": "Lluvia posible",
-   "state": "maybe",
-   "status": "Posible",
+   "cond": "Lluvia débil",
+   "state": "rain",
+   "status": "Lluvia · pico 05 h",
    "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "07",
-   "mm": 1.07,
-   "prob": 51
-  },
-  {
    "hour": "08",
-   "mm": 1.37,
+   "mm": 1.45,
    "prob": 53
   },
   {
@@ -112,7 +107,7 @@
   },
   {
    "hour": "13",
-   "mm": 0.01,
+   "mm": 0.05,
    "prob": 15
   },
   {
@@ -122,22 +117,22 @@
   },
   {
    "hour": "15",
-   "mm": 0.17,
+   "mm": 0.01,
    "prob": 12
   },
   {
    "hour": "16",
-   "mm": 0.0,
+   "mm": 0.24,
    "prob": 11
   },
   {
    "hour": "17",
-   "mm": 0.0,
+   "mm": 0.24,
    "prob": 9
   },
   {
    "hour": "18",
-   "mm": 0.0,
+   "mm": 0.2,
    "prob": 12
   },
   {
@@ -182,22 +177,27 @@
   },
   {
    "hour": "03",
-   "mm": 1.6,
+   "mm": 0.28,
    "prob": 41
   },
   {
    "hour": "04",
-   "mm": 1.46,
+   "mm": 2.74,
    "prob": 51
   },
   {
    "hour": "05",
-   "mm": 0.72,
+   "mm": 2.97,
    "prob": 57
   },
   {
    "hour": "06",
-   "mm": 0.98,
+   "mm": 0.86,
+   "prob": 56
+  },
+  {
+   "hour": "07",
+   "mm": 1.85,
    "prob": 56
   }
  ],
@@ -207,31 +207,31 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 7,
-   "wind_dir_deg": 189,
-   "wind_from": "S",
+   "wind_kmh": 10,
+   "wind_dir_deg": 161,
+   "wind_from": "SSE",
    "precip_mm": 0.4,
-   "eta_min": 32
+   "eta_min": 38
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 181,
-   "wind_from": "S",
+   "wind_kmh": 15,
+   "wind_dir_deg": 167,
+   "wind_from": "SSE",
    "precip_mm": 0.6,
-   "eta_min": 50
+   "eta_min": null
   },
   {
    "name": "Altos de Chipión",
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 13,
-   "wind_dir_deg": 191,
-   "wind_from": "S",
+   "wind_kmh": 15,
+   "wind_dir_deg": 144,
+   "wind_from": "SE",
    "precip_mm": 0.6,
    "eta_min": null
   }
@@ -284,8 +284,8 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "07:37",
-  "ok_24h": 832,
+  "last_run_local": "08:07",
+  "ok_24h": 836,
   "total_24h": 1000
  },
  "track": {

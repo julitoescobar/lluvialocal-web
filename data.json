@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T15:07:39Z",
- "generated_local": "mar 8 dic · 12:07",
+ "generated_at": "2026-12-08T15:14:23Z",
+ "generated_local": "mar 8 dic · 12:14",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -436,6 +436,40 @@
   }
  ],
  "shadow": [],
+ "photos": [
+  {
+   "key": "laguna",
+   "label": "Laguna",
+   "hint": "Norte",
+   "src": "photos/laguna-seed.jpg",
+   "updated": null,
+   "caption": ""
+  },
+  {
+   "key": "chipion",
+   "label": "Chipión",
+   "hint": "Este",
+   "src": "photos/chipion-seed.jpg",
+   "updated": null,
+   "caption": ""
+  },
+  {
+   "key": "balnearia",
+   "label": "Balnearia",
+   "hint": "Sur",
+   "src": "photos/balnearia-seed.jpg",
+   "updated": null,
+   "caption": ""
+  },
+  {
+   "key": "pueblo",
+   "label": "Pueblo",
+   "hint": "Oeste",
+   "src": "photos/pueblo-seed.jpg",
+   "updated": null,
+   "caption": ""
+  }
+ ],
  "alerts": {
   "recent": [
    {
@@ -467,9 +501,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "12:07",
-  "ok_24h": 896,
-  "total_24h": 1028
+  "last_run_local": "12:14",
+  "ok_24h": 920,
+  "total_24h": 1052
  },
  "track": {
   "days_running": 16,

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T02:38:02Z",
- "generated_local": "lun 7 dic · 23:38",
+ "generated_at": "2026-12-08T03:07:31Z",
+ "generated_local": "mar 8 dic · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.5,
   "raining": true,
-  "wind_kmh": 8,
-  "gust_kmh": 32,
-  "wind_dir_deg": 198,
-  "wind_from": "SSW"
+  "wind_kmh": 13,
+  "gust_kmh": 28,
+  "wind_dir_deg": 262,
+  "wind_from": "W"
  },
  "next12": {
-  "total_mm": 3.4,
-  "prob": 70,
+  "total_mm": 2.8,
+  "prob": 80,
   "spread": [
    0.3,
    0.9,
-   8.1
+   6.5
   ]
  },
  "headline": {
   "title": "Está lloviendo",
-  "sub": "Sigue hasta mañana a las 07 h aprox. Desde ahora caerían 3,4 mm más."
+  "sub": "Sigue hasta las 07 h aprox. Desde ahora caerían 2,8 mm más."
  },
  "scene": "rain",
  "night": true,
@@ -33,33 +33,21 @@
   {
    "code": "hoy",
    "label": "Hoy",
-   "date": "7 dic",
-   "mm": 0.6,
-   "prob": 8,
-   "gust": 41,
-   "cond": "Lluvia posible",
-   "state": "maybe",
-   "status": "Posible",
-   "partial": true
-  },
-  {
-   "code": "d+1",
-   "label": "Martes",
    "date": "8 dic",
    "mm": 3.1,
-   "prob": 72,
+   "prob": 76,
    "gust": 39,
    "cond": "Lluvia débil",
    "state": "rain",
    "status": "Lluvia · pico 00 h",
-   "partial": false
+   "partial": true
   },
   {
-   "code": "d+2",
+   "code": "d+1",
    "label": "Miércoles",
    "date": "9 dic",
-   "mm": 9.0,
-   "prob": 77,
+   "mm": 8.2,
+   "prob": 64,
    "gust": 48,
    "cond": "Lluvia moderada",
    "state": "rain",
@@ -67,58 +55,65 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Jueves",
    "date": "10 dic",
    "mm": 0.0,
-   "prob": 17,
+   "prob": 10,
    "gust": 26,
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Viernes",
+   "date": "11 dic",
+   "mm": 0.6,
+   "prob": 36,
+   "gust": 34,
+   "cond": "Lluvia posible",
+   "state": "maybe",
+   "status": "Posible",
+   "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "23",
-   "mm": 0.6,
-   "prob": 8
-  },
-  {
    "hour": "00",
    "mm": 0.6,
-   "prob": 13
+   "prob": 22
   },
   {
    "hour": "01",
    "mm": 0.55,
-   "prob": 16
+   "prob": 26
   },
   {
    "hour": "02",
    "mm": 0.55,
-   "prob": 21
+   "prob": 30
   },
   {
    "hour": "03",
    "mm": 0.55,
-   "prob": 27
+   "prob": 34
   },
   {
    "hour": "04",
    "mm": 0.07,
-   "prob": 37
+   "prob": 43
   },
   {
    "hour": "05",
    "mm": 0.17,
-   "prob": 45
+   "prob": 48
   },
   {
    "hour": "06",
    "mm": 0.27,
-   "prob": 57
+   "prob": 58
   },
   {
    "hour": "07",
@@ -128,32 +123,32 @@
   {
    "hour": "08",
    "mm": 0.01,
-   "prob": 64
+   "prob": 62
   },
   {
    "hour": "09",
    "mm": 0.03,
-   "prob": 58
+   "prob": 55
   },
   {
    "hour": "10",
    "mm": 0.09,
-   "prob": 49
+   "prob": 48
   },
   {
    "hour": "11",
    "mm": 0.05,
-   "prob": 40
+   "prob": 41
   },
   {
    "hour": "12",
    "mm": 0.05,
-   "prob": 25
+   "prob": 27
   },
   {
    "hour": "13",
    "mm": 0.0,
-   "prob": 21
+   "prob": 23
   },
   {
    "hour": "14",
@@ -168,37 +163,42 @@
   {
    "hour": "16",
    "mm": 0.04,
-   "prob": 14
+   "prob": 15
   },
   {
    "hour": "17",
    "mm": 0.0,
-   "prob": 10
+   "prob": 13
   },
   {
    "hour": "18",
    "mm": 0.0,
-   "prob": 10
+   "prob": 13
   },
   {
    "hour": "19",
    "mm": 0.0,
-   "prob": 8
+   "prob": 12
   },
   {
    "hour": "20",
    "mm": 0.0,
-   "prob": 6
+   "prob": 10
   },
   {
    "hour": "21",
    "mm": 0.0,
-   "prob": 5
+   "prob": 7
   },
   {
    "hour": "22",
    "mm": 0.0,
-   "prob": 7
+   "prob": 8
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 9
   }
  ],
  "neighbors": [
@@ -207,9 +207,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 215,
-   "wind_from": "SO",
+   "wind_kmh": 6,
+   "wind_dir_deg": 290,
+   "wind_from": "ONO",
    "precip_mm": 0.1,
    "eta_min": null
   },
@@ -218,20 +218,20 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 8,
-   "wind_dir_deg": 248,
-   "wind_from": "OSO",
+   "wind_kmh": 7,
+   "wind_dir_deg": 327,
+   "wind_from": "NNO",
    "precip_mm": 1.3,
-   "eta_min": 119
+   "eta_min": 75
   },
   {
    "name": "Altos de Chipión",
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 11,
-   "wind_dir_deg": 142,
-   "wind_from": "SE",
+   "wind_kmh": 7,
+   "wind_dir_deg": 177,
+   "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -279,7 +279,7 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "23:37",
+  "last_run_local": "00:07",
   "ok_24h": 800,
   "total_24h": 1000
  },

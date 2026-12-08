@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-08T06:37:36Z",
- "generated_local": "mar 8 dic · 03:37",
+ "generated_at": "2026-12-08T07:07:35Z",
+ "generated_local": "mar 8 dic · 04:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.0,
-  "raining": false,
-  "wind_kmh": 18,
-  "gust_kmh": 37,
-  "wind_dir_deg": 29,
-  "wind_from": "NNE"
+  "precip_mm": 0.9,
+  "raining": true,
+  "wind_kmh": 22,
+  "gust_kmh": 36,
+  "wind_dir_deg": 100,
+  "wind_from": "E"
  },
  "next12": {
-  "total_mm": 1.5,
-  "prob": 80,
+  "total_mm": 0.7,
+  "prob": 71,
   "spread": [
-   0.9,
-   1.8,
+   0.1,
+   0.5,
    2.0
   ]
  },
  "headline": {
-  "title": "Llueve desde las 03 h",
-  "sub": "Hasta las 09 h aprox. Total esperado: 1,5 mm."
+  "title": "Está lloviendo",
+  "sub": "Sigue hasta las 09 h aprox. Desde ahora caerían 0,7 mm más."
  },
- "scene": "soon",
+ "scene": "rain",
  "night": true,
  "ground": null,
  "days": [
@@ -34,12 +34,12 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "8 dic",
-   "mm": 1.8,
+   "mm": 1.2,
    "prob": 65,
    "gust": 41,
    "cond": "Lluvia débil",
    "state": "rain",
-   "status": "Lluvia · pico 03 h",
+   "status": "Lluvia · pico 08 h",
    "partial": true
   },
   {
@@ -80,11 +80,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "03",
-   "mm": 0.55,
-   "prob": 37
-  },
   {
    "hour": "04",
    "mm": 0.07,
@@ -199,6 +194,11 @@
    "hour": "02",
    "mm": 0.19,
    "prob": 30
+  },
+  {
+   "hour": "03",
+   "mm": 0.19,
+   "prob": 41
   }
  ],
  "neighbors": [
@@ -207,10 +207,10 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 21,
-   "wind_from": "NNE",
-   "precip_mm": 0,
+   "wind_kmh": 21,
+   "wind_dir_deg": 76,
+   "wind_from": "ENE",
+   "precip_mm": 0.8,
    "eta_min": null
   },
   {
@@ -218,10 +218,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 7,
-   "wind_dir_deg": 17,
-   "wind_from": "NNE",
-   "precip_mm": 0,
+   "wind_kmh": 21,
+   "wind_dir_deg": 74,
+   "wind_from": "ENE",
+   "precip_mm": 0.5,
    "eta_min": null
   },
   {
@@ -229,11 +229,11 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 22,
-   "wind_from": "NNE",
-   "precip_mm": 0,
-   "eta_min": null
+   "wind_kmh": 17,
+   "wind_dir_deg": 108,
+   "wind_from": "ESE",
+   "precip_mm": 1.0,
+   "eta_min": 89
   }
  ],
  "weights": [
@@ -284,8 +284,8 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "03:37",
-  "ok_24h": 800,
+  "last_run_local": "04:07",
+  "ok_24h": 804,
   "total_24h": 1000
  },
  "track": {

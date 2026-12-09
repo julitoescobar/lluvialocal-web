@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T00:00:21Z",
- "generated_local": "mar 8 dic · 21:00",
+ "generated_at": "2026-12-09T00:07:41Z",
+ "generated_local": "mar 8 dic · 21:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -536,14 +536,79 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "21:00",
-  "ok_24h": 1246,
-  "total_24h": 1312
+  "last_run_local": "21:07",
+  "ok_24h": 1254,
+  "total_24h": 1316
  },
  "track": {
   "days_running": 16,
   "alerts_sent": 24,
   "best_model": "ICON",
   "best_mae": 2.71
- }
+ },
+ "verify_daily": [
+  {
+   "date": "2026-12-08",
+   "fc_mm": 2.9,
+   "obs_mm": 3.9,
+   "obs_source": "manual",
+   "err_mm": -1.0
+  },
+  {
+   "date": "2026-12-01",
+   "fc_mm": 18.5,
+   "obs_mm": 27.3,
+   "obs_source": "era5",
+   "err_mm": -8.8
+  },
+  {
+   "date": "2026-11-30",
+   "fc_mm": 0.1,
+   "obs_mm": 0.4,
+   "obs_source": "era5",
+   "err_mm": -0.2
+  },
+  {
+   "date": "2026-11-29",
+   "fc_mm": 0.0,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.0
+  },
+  {
+   "date": "2026-11-28",
+   "fc_mm": 0.0,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.0
+  },
+  {
+   "date": "2026-11-27",
+   "fc_mm": 0.1,
+   "obs_mm": 0.7,
+   "obs_source": "era5",
+   "err_mm": -0.6
+  },
+  {
+   "date": "2026-11-26",
+   "fc_mm": 0.5,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.5
+  },
+  {
+   "date": "2026-11-25",
+   "fc_mm": 0.0,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.0
+  },
+  {
+   "date": "2026-11-24",
+   "fc_mm": 2.7,
+   "obs_mm": 4.8,
+   "obs_source": "era5",
+   "err_mm": -2.1
+  }
+ ]
 }

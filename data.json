@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T00:07:41Z",
- "generated_local": "mar 8 dic · 21:07",
+ "generated_at": "2026-12-09T00:37:42Z",
+ "generated_local": "mar 8 dic · 21:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,7 +10,7 @@
   "raining": false,
   "wind_kmh": 15,
   "gust_kmh": 24,
-  "wind_dir_deg": 98,
+  "wind_dir_deg": 93,
   "wind_from": "E"
  },
  "next12": {
@@ -166,7 +166,7 @@
   },
   {
    "hour": "09",
-   "mm": 5.24,
+   "mm": 5.23,
    "prob": 77
   },
   {
@@ -307,7 +307,7 @@
    "hour": "08",
    "wind_kmh": 10,
    "gust_kmh": 33,
-   "wind_dir_deg": 34,
+   "wind_dir_deg": 35,
    "wind_from": "NE"
   },
   {
@@ -401,8 +401,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 87,
+   "wind_kmh": 8,
+   "wind_dir_deg": 85,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -412,8 +412,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 12,
-   "wind_dir_deg": 95,
+   "wind_kmh": 11,
+   "wind_dir_deg": 96,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -423,8 +423,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 11,
-   "wind_dir_deg": 83,
+   "wind_kmh": 10,
+   "wind_dir_deg": 82,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -434,17 +434,17 @@
   {
    "model": "ICON",
    "pct": 40.1,
-   "mae": 2.71
+   "mae": 2.6
   },
   {
    "model": "ECMWF",
    "pct": 36.0,
-   "mae": 3.08
+   "mae": 2.95
   },
   {
    "model": "GFS",
-   "pct": 23.8,
-   "mae": 4.91
+   "pct": 23.9,
+   "mae": 4.7
   }
  ],
  "shadow": [],
@@ -536,15 +536,15 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "21:07",
-  "ok_24h": 1254,
-  "total_24h": 1316
+  "last_run_local": "21:37",
+  "ok_24h": 1262,
+  "total_24h": 1320
  },
  "track": {
   "days_running": 16,
   "alerts_sent": 24,
   "best_model": "ICON",
-  "best_mae": 2.71
+  "best_mae": 2.6
  },
  "verify_daily": [
   {
@@ -553,6 +553,13 @@
    "obs_mm": 3.9,
    "obs_source": "manual",
    "err_mm": -1.0
+  },
+  {
+   "date": "2026-12-02",
+   "fc_mm": 0.0,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.0
   },
   {
    "date": "2026-12-01",

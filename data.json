@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T02:38:07Z",
- "generated_local": "mar 8 dic · 23:38",
+ "generated_at": "2026-12-09T03:07:46Z",
+ "generated_local": "mié 9 dic · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 19,
+  "wind_kmh": 18,
   "gust_kmh": 32,
-  "wind_dir_deg": 77,
-  "wind_from": "ENE"
+  "wind_dir_deg": 79,
+  "wind_from": "E"
  },
  "next12": {
   "total_mm": 12.4,
@@ -23,8 +23,8 @@
   ]
  },
  "headline": {
-  "title": "Llueve desde mañana a las 04 h",
-  "sub": "Hasta mañana a las 11 h aprox. Total esperado: 12,4 mm."
+  "title": "Llueve desde las 04 h",
+  "sub": "Hasta las 11 h aprox. Total esperado: 12,4 mm."
  },
  "scene": "soon",
  "night": true,
@@ -33,27 +33,9 @@
   {
    "code": "hoy",
    "label": "Hoy",
-   "date": "8 dic",
-   "mm": 0.0,
-   "prob": 4,
-   "gust": 44,
-   "wind_kmh": 17,
-   "wind_dir_deg": 72,
-   "wind_from": "ENE",
-   "rain_from_hour": null,
-   "rain_to_hour": null,
-   "peak_hour": null,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
-   "partial": true
-  },
-  {
-   "code": "d+1",
-   "label": "Miércoles",
    "date": "9 dic",
    "mm": 13.2,
-   "prob": 80,
+   "prob": 78,
    "gust": 58,
    "wind_kmh": 15,
    "wind_dir_deg": 178,
@@ -64,17 +46,17 @@
    "cond": "Lluvia moderada",
    "state": "rain",
    "status": "Lluvia · pico 09 h",
-   "partial": false
+   "partial": true
   },
   {
-   "code": "d+2",
+   "code": "d+1",
    "label": "Jueves",
    "date": "10 dic",
    "mm": 0.4,
-   "prob": 15,
+   "prob": 13,
    "gust": 53,
-   "wind_kmh": 10,
-   "wind_dir_deg": 136,
+   "wind_kmh": 9,
+   "wind_dir_deg": 129,
    "wind_from": "SE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -85,11 +67,11 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Viernes",
    "date": "11 dic",
    "mm": 0.6,
-   "prob": 28,
+   "prob": 26,
    "gust": 35,
    "wind_kmh": 11,
    "wind_dir_deg": 89,
@@ -101,103 +83,116 @@
    "state": "maybe",
    "status": "Posible",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Sábado",
+   "date": "12 dic",
+   "mm": 0.1,
+   "prob": 19,
+   "gust": 52,
+   "wind_kmh": 13,
+   "wind_dir_deg": 51,
+   "wind_from": "NE",
+   "rain_from_hour": null,
+   "rain_to_hour": null,
+   "peak_hour": null,
+   "cond": "Sin lluvia",
+   "state": "dry",
+   "status": "Seco",
+   "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "23",
-   "mm": 0.0,
-   "prob": 4
-  },
-  {
    "hour": "00",
    "mm": 0.0,
-   "prob": 3
+   "prob": 2
   },
   {
    "hour": "01",
    "mm": 0.0,
-   "prob": 5
+   "prob": 4
   },
   {
    "hour": "02",
    "mm": 0.0,
-   "prob": 10
+   "prob": 9
   },
   {
    "hour": "03",
    "mm": 0.0,
-   "prob": 14
+   "prob": 13
   },
   {
    "hour": "04",
    "mm": 0.21,
-   "prob": 25
+   "prob": 23
   },
   {
    "hour": "05",
    "mm": 0.21,
-   "prob": 37
+   "prob": 34
   },
   {
    "hour": "06",
    "mm": 0.75,
-   "prob": 57
+   "prob": 53
   },
   {
    "hour": "07",
    "mm": 2.48,
-   "prob": 68
+   "prob": 65
   },
   {
    "hour": "08",
    "mm": 4.08,
-   "prob": 75
+   "prob": 73
   },
   {
    "hour": "09",
    "mm": 4.16,
-   "prob": 77
+   "prob": 75
   },
   {
    "hour": "10",
    "mm": 0.51,
-   "prob": 74
+   "prob": 72
   },
   {
    "hour": "11",
    "mm": 0.18,
-   "prob": 73
+   "prob": 70
   },
   {
    "hour": "12",
    "mm": 0.19,
-   "prob": 71
+   "prob": 68
   },
   {
    "hour": "13",
    "mm": 0.13,
-   "prob": 62
+   "prob": 59
   },
   {
    "hour": "14",
    "mm": 0.13,
-   "prob": 53
+   "prob": 50
   },
   {
    "hour": "15",
    "mm": 0.13,
-   "prob": 43
+   "prob": 41
   },
   {
    "hour": "16",
    "mm": 0.0,
-   "prob": 28
+   "prob": 26
   },
   {
    "hour": "17",
    "mm": 0.0,
-   "prob": 17
+   "prob": 15
   },
   {
    "hour": "18",
@@ -207,12 +202,12 @@
   {
    "hour": "19",
    "mm": 0.0,
-   "prob": 6
+   "prob": 5
   },
   {
    "hour": "20",
    "mm": 0.0,
-   "prob": 3
+   "prob": 2
   },
   {
    "hour": "21",
@@ -223,16 +218,14 @@
    "hour": "22",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
-  {
-   "hour": "23",
-   "wind_kmh": 17,
-   "gust_kmh": 44,
-   "wind_dir_deg": 72,
-   "wind_from": "ENE"
-  },
   {
    "hour": "00",
    "wind_kmh": 15,
@@ -300,7 +293,7 @@
    "hour": "09",
    "wind_kmh": 18,
    "gust_kmh": 36,
-   "wind_dir_deg": 115,
+   "wind_dir_deg": 116,
    "wind_from": "ESE"
   },
   {
@@ -393,6 +386,13 @@
    "gust_kmh": 55,
    "wind_dir_deg": 185,
    "wind_from": "S"
+  },
+  {
+   "hour": "23",
+   "wind_kmh": 12,
+   "gust_kmh": 42,
+   "wind_dir_deg": 203,
+   "wind_from": "SSO"
   }
  ],
  "neighbors": [
@@ -402,7 +402,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 11,
-   "wind_dir_deg": 83,
+   "wind_dir_deg": 91,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -413,7 +413,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 13,
-   "wind_dir_deg": 86,
+   "wind_dir_deg": 91,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -424,8 +424,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 15,
-   "wind_dir_deg": 78,
-   "wind_from": "ENE",
+   "wind_dir_deg": 82,
+   "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -433,7 +433,7 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 40.1,
+   "pct": 40.0,
    "mae": 2.6
   },
   {
@@ -444,7 +444,7 @@
   {
    "model": "GFS",
    "pct": 23.9,
-   "mae": 4.7
+   "mae": 4.69
   }
  ],
  "shadow": [],
@@ -536,9 +536,9 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "23:37",
-  "ok_24h": 1278,
-  "total_24h": 1316
+  "last_run_local": "00:07",
+  "ok_24h": 1286,
+  "total_24h": 1320
  },
  "track": {
   "days_running": 16,
@@ -549,10 +549,10 @@
  "verify_daily": [
   {
    "date": "2026-12-08",
-   "fc_mm": 2.9,
+   "fc_mm": 3.0,
    "obs_mm": 3.9,
    "obs_source": "manual",
-   "err_mm": -1.0
+   "err_mm": -0.9
   },
   {
    "date": "2026-12-02",
@@ -563,10 +563,10 @@
   },
   {
    "date": "2026-12-01",
-   "fc_mm": 18.5,
+   "fc_mm": 18.9,
    "obs_mm": 27.3,
    "obs_source": "era5",
-   "err_mm": -8.8
+   "err_mm": -8.4
   },
   {
    "date": "2026-11-30",
@@ -598,10 +598,10 @@
   },
   {
    "date": "2026-11-26",
-   "fc_mm": 0.5,
+   "fc_mm": 0.8,
    "obs_mm": 0.0,
    "obs_source": "era5",
-   "err_mm": 0.5
+   "err_mm": 0.8
   },
   {
    "date": "2026-11-25",
@@ -609,13 +609,6 @@
    "obs_mm": 0.0,
    "obs_source": "era5",
    "err_mm": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "fc_mm": 2.7,
-   "obs_mm": 4.8,
-   "obs_source": "era5",
-   "err_mm": -2.1
   }
  ]
 }

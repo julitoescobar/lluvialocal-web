@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T10:37:38Z",
- "generated_local": "mié 9 dic · 07:37",
+ "generated_at": "2026-12-09T11:02:27Z",
+ "generated_local": "mié 9 dic · 08:02",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.6,
   "raining": true,
-  "wind_kmh": 12,
-  "gust_kmh": 28,
-  "wind_dir_deg": 171,
-  "wind_from": "S"
+  "wind_kmh": 17,
+  "gust_kmh": 35,
+  "wind_dir_deg": 140,
+  "wind_from": "SE"
  },
  "next12": {
-  "total_mm": 15.5,
+  "total_mm": 13.3,
   "prob": 100,
   "spread": [
-   12.7,
-   16.0,
-   18.8
+   10.0,
+   13.2,
+   18.5
   ]
  },
  "headline": {
   "title": "Está lloviendo",
-  "sub": "Sigue hasta las 13 h aprox. Desde ahora caerían 15,5 mm más."
+  "sub": "Sigue hasta las 13 h aprox. Desde ahora caerían 13,3 mm más."
  },
  "scene": "rain",
  "night": false,
@@ -34,16 +34,16 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "9 dic",
-   "mm": 15.6,
-   "prob": 88,
+   "mm": 13.5,
+   "prob": 95,
    "gust": 56,
-   "wind_kmh": 16,
+   "wind_kmh": 17,
    "wind_dir_deg": 198,
    "wind_from": "SSO",
-   "rain_from_hour": 7,
+   "rain_from_hour": 8,
    "rain_to_hour": 12,
    "peak_hour": 9,
-   "cond": "Lluvia abundante",
+   "cond": "Lluvia moderada",
    "state": "rain",
    "status": "Lluvia · pico 09 h",
    "partial": true
@@ -71,7 +71,7 @@
    "label": "Viernes",
    "date": "11 dic",
    "mm": 0.1,
-   "prob": 25,
+   "prob": 26,
    "gust": 37,
    "wind_kmh": 12,
    "wind_dir_deg": 96,
@@ -105,74 +105,69 @@
  ],
  "hourly": [
   {
-   "hour": "07",
-   "mm": 2.17,
-   "prob": 62
-  },
-  {
    "hour": "08",
    "mm": 4.56,
-   "prob": 74
+   "prob": 76
   },
   {
    "hour": "09",
    "mm": 5.84,
-   "prob": 87
+   "prob": 92
   },
   {
    "hour": "10",
    "mm": 1.47,
-   "prob": 86
+   "prob": 93
   },
   {
    "hour": "11",
    "mm": 0.77,
-   "prob": 79
+   "prob": 87
   },
   {
    "hour": "12",
    "mm": 0.67,
-   "prob": 63
+   "prob": 71
   },
   {
    "hour": "13",
    "mm": 0.03,
-   "prob": 53
+   "prob": 60
   },
   {
    "hour": "14",
    "mm": 0.03,
-   "prob": 36
+   "prob": 39
   },
   {
    "hour": "15",
    "mm": 0.03,
-   "prob": 21
+   "prob": 23
   },
   {
    "hour": "16",
    "mm": 0.03,
-   "prob": 18
+   "prob": 19
   },
   {
    "hour": "17",
    "mm": 0.03,
-   "prob": 13
+   "prob": 14
   },
   {
    "hour": "18",
    "mm": 0.03,
-   "prob": 9
+   "prob": 11
   },
   {
    "hour": "19",
    "mm": 0.0,
-   "prob": 5
+   "prob": 7
   },
   {
    "hour": "20",
    "mm": 0.0,
-   "prob": 2
+   "prob": 3
   },
   {
    "hour": "21",
@@ -223,16 +218,14 @@
    "hour": "06",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "07",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
-  {
-   "hour": "07",
-   "wind_kmh": 8,
-   "gust_kmh": 22,
-   "wind_dir_deg": 189,
-   "wind_from": "S"
-  },
   {
    "hour": "08",
    "wind_kmh": 14,
@@ -393,6 +386,13 @@
    "gust_kmh": 41,
    "wind_dir_deg": 190,
    "wind_from": "S"
+  },
+  {
+   "hour": "07",
+   "wind_kmh": 8,
+   "gust_kmh": 36,
+   "wind_dir_deg": 195,
+   "wind_from": "SSO"
   }
  ],
  "neighbors": [
@@ -401,20 +401,20 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 11,
-   "wind_dir_deg": 169,
-   "wind_from": "S",
+   "wind_kmh": 13,
+   "wind_dir_deg": 128,
+   "wind_from": "SE",
    "precip_mm": 1.2,
-   "eta_min": 54
+   "eta_min": 38
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 11,
-   "wind_dir_deg": 162,
-   "wind_from": "SSE",
+   "wind_kmh": 15,
+   "wind_dir_deg": 133,
+   "wind_from": "SE",
    "precip_mm": 0.9,
    "eta_min": null
   },
@@ -423,11 +423,11 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 10,
-   "wind_dir_deg": 182,
-   "wind_from": "S",
+   "wind_kmh": 16,
+   "wind_dir_deg": 162,
+   "wind_from": "SSE",
    "precip_mm": 0.7,
-   "eta_min": null
+   "eta_min": 113
   }
  ],
  "weights": [
@@ -536,9 +536,9 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "07:37",
-  "ok_24h": 1374,
-  "total_24h": 1380
+  "last_run_local": "08:02",
+  "ok_24h": 1398,
+  "total_24h": 1404
  },
  "track": {
   "days_running": 16,

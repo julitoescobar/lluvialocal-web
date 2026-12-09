@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-09T09:07:37Z",
- "generated_local": "mié 9 dic · 06:07",
+ "generated_at": "2026-12-09T09:37:44Z",
+ "generated_local": "mié 9 dic · 06:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.0,
+  "precip_mm": 0.2,
   "raining": false,
-  "wind_kmh": 8,
+  "wind_kmh": 10,
   "gust_kmh": 20,
-  "wind_dir_deg": 165,
-  "wind_from": "SSE"
+  "wind_dir_deg": 202,
+  "wind_from": "SSW"
  },
  "next12": {
   "total_mm": 15.5,
@@ -401,32 +401,32 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 6,
-   "wind_dir_deg": 176,
-   "wind_from": "S",
-   "precip_mm": 0,
-   "eta_min": null
+   "wind_kmh": 10,
+   "wind_dir_deg": 203,
+   "wind_from": "SSO",
+   "precip_mm": 0.8,
+   "eta_min": 66
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 7,
-   "wind_dir_deg": 184,
-   "wind_from": "S",
-   "precip_mm": 0,
-   "eta_min": null
+   "wind_kmh": 9,
+   "wind_dir_deg": 206,
+   "wind_from": "SSO",
+   "precip_mm": 0.9,
+   "eta_min": 102
   },
   {
    "name": "Altos de Chipión",
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 8,
-   "wind_dir_deg": 134,
-   "wind_from": "SE",
-   "precip_mm": 0,
+   "wind_kmh": 4,
+   "wind_dir_deg": 172,
+   "wind_from": "S",
+   "precip_mm": 0.0,
    "eta_min": null
   }
  ],
@@ -536,9 +536,9 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "06:07",
-  "ok_24h": 1362,
-  "total_24h": 1368
+  "last_run_local": "06:37",
+  "ok_24h": 1366,
+  "total_24h": 1372
  },
  "track": {
   "days_running": 16,

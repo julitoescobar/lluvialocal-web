@@ -90,7 +90,13 @@ body {
   top: 20px;
 }
 @media (max-width: 760px) {
-  .sidebar { flex-direction: row; position: static; }
+  .sidebar {
+    flex-direction: row;
+    position: sticky;
+    top: 0;
+    z-index: 25;
+    border-radius: 0 0 14px 14px;
+  }
 }
 .sb-logo {
   width: 40px; height: 40px;
@@ -117,9 +123,14 @@ body {
 .sb-item.active { color: var(--gold); background: var(--bg-elev-2); }
 .sb-item svg { width: 18px; height: 18px; }
 
-/* Scroll anchors (so sidebar jumps don't land glued to the top) */
+/* Scroll anchors (so sidebar jumps don't land glued al tope o tapados por la barra sticky) */
 [id="resumen"], [id="radar"], [id="pronostico"], [id="alertas"] {
-  scroll-margin-top: 24px;
+  scroll-margin-top: 90px;
+}
+@media (max-width: 760px) {
+  [id="resumen"], [id="radar"], [id="pronostico"], [id="alertas"] {
+    scroll-margin-top: 150px;
+  }
 }
 html { scroll-behavior: smooth; }
 
@@ -166,8 +177,6 @@ html { scroll-behavior: smooth; }
 .status-pill .dot {
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--good);
-  box-shadow: 0 0 10px var(--good);
-  animation: pulse-dot 2.4s ease-in-out infinite;
 }
 @keyframes pulse-dot {
   0%, 100% { opacity: 1; }
@@ -270,15 +279,20 @@ html { scroll-behavior: smooth; }
 .subhead strong { color: var(--fg); font-weight: 600; }
 
 .now-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  padding-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  padding-top: 14px;
+  margin-top: 4px;
   border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--fg-dim);
+  letter-spacing: 0.02em;
 }
-.nw { min-width: 0; }
-.nw .k { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg-muted); margin-bottom: 6px; }
-.nw .v { font-family: var(--font-mono); font-size: 17px; font-weight: 500; color: var(--fg); }
+.nw { min-width: 0; display: inline-flex; align-items: baseline; gap: 6px; }
+.nw .k { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg-muted); }
+.nw .v { font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: var(--fg); }
 .nw .v small { color: var(--fg-muted); font-weight: 400; font-size: 11px; margin-left: 2px; }
 .nw .arrow-inline {
   display: inline-block; width: 14px; height: 14px;
@@ -460,8 +474,14 @@ html { scroll-behavior: smooth; }
   padding: 14px 20px;
   display: flex; align-items: center; justify-content: space-between; gap: 18px;
   flex-wrap: wrap;
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 20;
   overflow: hidden;
+}
+@media (max-width: 760px) {
+  /* En mobile la barra lateral se vuelve horizontal arriba; la fids queda debajo. */
+  .fids { top: 64px; }
 }
 .fids::before {
   content: '';
@@ -497,9 +517,9 @@ html { scroll-behavior: smooth; }
   content: '';
   width: 6px; height: 6px; border-radius: 50%;
   background: var(--good);
-  box-shadow: 0 0 8px var(--good);
-  animation: pulse-dot 2s ease-in-out infinite;
 }
+.fids-ticker .live.stale { color: var(--crit); }
+.fids-ticker .live.stale::before { background: var(--crit); }
 .fids-ticker .cond { color: var(--fg); }
 
 /* Forecast board (arrivals-table style) */
@@ -1145,14 +1165,6 @@ html { scroll-behavior: smooth; }
 .alert-bar.active .ic { background: color-mix(in oklab, var(--gold) 22%, var(--bg-elev-2)); color: var(--gold); }
 .chart-note { font-size: 12px; color: var(--fg-muted); margin-top: 8px; }
 [hidden] { display: none !important; }
-.stale {
-  display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline;
-  margin: 0 0 16px; padding: 12px 16px;
-  border: 1px solid var(--crit); border-left-width: 4px; border-radius: 8px;
-  background: color-mix(in srgb, var(--crit) 12%, var(--bg-elev));
-  color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.45;
-}
-.stale strong { color: var(--crit); text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; }
 .radar-head .loc-sub { text-shadow: 0 1px 3px #000; }
 .sat-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; background: #06080E; }
 .sat-overlay { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
@@ -1171,17 +1183,14 @@ html { scroll-behavior: smooth; }
 .radar-viz.projected::after { content: ''; position: absolute; inset: 6px; border: 2px dashed var(--accent-warm); border-radius: 12px; z-index: 2; pointer-events: none; }
 .alert-list { margin-top: 6px; font-size: 12px; color: var(--fg-muted); }
 
-/* Encabezado: estado grande arriba con animación, mm abajo */
+/* Encabezado: el número manda, titular más chico, mm enorme */
 .hero-head { display: flex; align-items: center; gap: 18px; margin-top: 14px; }
-.hero-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(38px, 6.5vw, 64px); line-height: 1; letter-spacing: -0.025em; margin: 0; text-wrap: balance; }
-.hero-num { display: flex; align-items: baseline; gap: 8px; margin-top: 18px; font-family: var(--font-airport); font-size: clamp(30px, 4.5vw, 44px); line-height: 1; }
-.hero-num .tiny-unit { font-family: var(--font-body); font-size: 13px; color: var(--fg-muted); }
+.hero-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(28px, 4.5vw, 42px); line-height: 1.05; letter-spacing: -0.02em; margin: 0; text-wrap: balance; color: var(--fg-dim); }
+.hero-num { display: flex; align-items: baseline; gap: 14px; margin-top: 14px; font-family: var(--font-airport); font-size: clamp(64px, 11vw, 120px); line-height: 0.95; letter-spacing: -0.03em; }
+.hero-num .tiny-unit { font-family: var(--font-body); font-size: 13px; color: var(--fg-muted); letter-spacing: 0; white-space: nowrap; }
 .wx { width: clamp(72px, 11vw, 104px); aspect-ratio: 1; flex-shrink: 0; }
 .wx svg { width: 100%; height: 100%; overflow: visible; }
-.wx-rays { transform-origin: 50px 50px; animation: wx-spin 24s linear infinite; }
-.wx-sun-core { animation: wx-glow 4s ease-in-out infinite; }
-.wx-star { animation: wx-twinkle 3s ease-in-out infinite; }
-.wx-cloud { animation: wx-drift 6s ease-in-out infinite alternate; }
+.wx-rays { transform-origin: 50px 50px; }
 .wx-cloud-away { animation: wx-away 7s ease-in-out infinite; }
 .wx-drop { animation: wx-fall 0.9s linear infinite; }
 .wx-hail { animation: wx-hailfall 1.1s cubic-bezier(.5,0,1,1) infinite; }
@@ -1296,18 +1305,13 @@ html { scroll-behavior: smooth; }
       </div>
     </div>
 
-    <div class="stale" id="stale" role="alert" hidden>
-      <strong>Datos desactualizados</strong>
-      <span id="staleText"></span>
-    </div>
-
     <section class="hero" id="resumen">
       <div class="card overview">
         <div>
           <div class="loc-row">
             <span class="loc-name">Miramar</span>
             <span class="iata-inline" id="locCode"></span>
-            <span class="loc-sub">Mar Chiquita · Ansenuza</span>
+            <span class="loc-sub">Mar Chiquita, Ansenuza</span>
           </div>
           <div class="hero-head">
             <div class="wx" id="wx" aria-hidden="true"></div>
@@ -1326,7 +1330,7 @@ html { scroll-behavior: smooth; }
       <div class="card radar" id="radar">
         <div class="radar-head">
           <div class="info-anchor" style="pointer-events: auto;">
-            <div class="loc-sub" style="color: var(--fg-dim);"><span class="dot-gold" style="display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:middle;"></span>Satélite GOES-East<button class="info-btn" data-info="radar">i</button></div>
+            <div class="loc-sub" style="color: var(--fg-dim);">Satélite GOES-East<button class="info-btn" data-info="radar">i</button></div>
             <div class="sat-controls">
               <div class="sat-toggle" id="satLayer" role="group" aria-label="Tipo de imagen">
                 <button type="button" class="active" data-layer="geocolor">Color real</button>
@@ -1444,14 +1448,14 @@ html { scroll-behavior: smooth; }
     <section class="grid-lower">
       <div class="card">
         <div class="card-h">
-          <div class="k info-anchor"><span class="dot-gold"></span>Ahora en los pueblos vecinos<button class="info-btn" data-info="nowcast">i</button></div>
+          <div class="k info-anchor">Ahora en los pueblos vecinos<button class="info-btn" data-info="nowcast">i</button></div>
           <div class="meta" id="nbrMeta"></div>
         </div>
         <div class="neighbors" id="nbrList"></div>
       </div>
       <div class="card weights-card">
         <div class="card-h">
-          <div class="k info-anchor"><span class="dot-gold"></span>Peso de cada modelo<button class="info-btn" data-info="ensemble">i</button></div>
+          <div class="k info-anchor">Peso de cada modelo<button class="info-btn" data-info="ensemble">i</button></div>
           <div class="meta">calibrado vs ERA5</div>
         </div>
         <div class="bar" id="wBar"></div>
@@ -1462,7 +1466,7 @@ html { scroll-behavior: smooth; }
     <section class="photos-section" aria-label="Vistas desde Miramar">
       <div class="card">
         <div class="card-h">
-          <div class="k"><span class="dot-gold"></span>Vistas desde la casa</div>
+          <div class="k">Vistas desde la casa</div>
           <div class="meta">para actualizar, mandá una foto al bot con caption: <span class="mono">laguna</span> · <span class="mono">chipion</span> · <span class="mono">balnearia</span> · <span class="mono">pueblo</span></div>
         </div>
         <div class="photos-grid" id="photosGrid"></div>
@@ -1496,7 +1500,7 @@ html { scroll-behavior: smooth; }
   </div>
 </div>
 
-<script>window.LLUVIA = {"generated_at": "2026-12-09T13:07:42Z", "generated_local": "mié 9 dic · 10:07", "location": {"name": "Miramar de Ansenuza", "code": "mir"}, "now": {"precip_mm": 0.3, "raining": true, "wind_kmh": 21, "gust_kmh": 36, "wind_dir_deg": 219, "wind_from": "SW"}, "next12": {"total_mm": 5.1, "prob": 100, "spread": [1.3, 4.6, 12.2]}, "headline": {"title": "Está lloviendo", "sub": "Sigue hasta las 13 h aprox. Desde ahora caerían 5,1 mm más."}, "scene": "rain", "night": false, "ground": null, "days": [{"code": "hoy", "label": "Hoy", "date": "9 dic", "mm": 5.2, "prob": 93, "gust": 59, "wind_kmh": 18, "wind_dir_deg": 198, "wind_from": "SSO", "rain_from_hour": 10, "rain_to_hour": 12, "peak_hour": 10, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 10 h", "partial": true}, {"code": "d+1", "label": "Jueves", "date": "10 dic", "mm": 1.0, "prob": 13, "gust": 44, "wind_kmh": 9, "wind_dir_deg": 145, "wind_from": "SE", "rain_from_hour": 19, "rain_to_hour": 21, "peak_hour": null, "cond": "Lluvia posible", "state": "maybe", "status": "Posible", "partial": false}, {"code": "d+2", "label": "Viernes", "date": "11 dic", "mm": 0.1, "prob": 19, "gust": 47, "wind_kmh": 12, "wind_dir_deg": 89, "wind_from": "E", "rain_from_hour": null, "rain_to_hour": null, "peak_hour": null, "cond": "Sin lluvia", "state": "dry", "status": "Seco", "partial": false}, {"code": "d+3", "label": "Sábado", "date": "12 dic", "mm": 0.1, "prob": 14, "gust": 48, "wind_kmh": 15, "wind_dir_deg": 52, "wind_from": "NE", "rain_from_hour": null, "rain_to_hour": null, "peak_hour": null, "cond": "Sin lluvia", "state": "dry", "status": "Seco", "partial": false}], "hourly": [{"hour": "10", "mm": 3.51, "prob": 93}, {"hour": "11", "mm": 0.92, "prob": 87}, {"hour": "12", "mm": 0.67, "prob": 73}, {"hour": "13", "mm": 0.03, "prob": 60}, {"hour": "14", "mm": 0.03, "prob": 39}, {"hour": "15", "mm": 0.03, "prob": 21}, {"hour": "16", "mm": 0.03, "prob": 19}, {"hour": "17", "mm": 0.03, "prob": 14}, {"hour": "18", "mm": 0.03, "prob": 11}, {"hour": "19", "mm": 0.0, "prob": 7}, {"hour": "20", "mm": 0.0, "prob": 3}, {"hour": "21", "mm": 0.0, "prob": 0}, {"hour": "22", "mm": 0.0, "prob": 0}, {"hour": "23", "mm": 0.0, "prob": 0}, {"hour": "00", "mm": 0.0, "prob": 0}, {"hour": "01", "mm": 0.0, "prob": 0}, {"hour": "02", "mm": 0.0, "prob": 0}, {"hour": "03", "mm": 0.0, "prob": 0}, {"hour": "04", "mm": 0.0, "prob": 0}, {"hour": "05", "mm": 0.0, "prob": 0}, {"hour": "06", "mm": 0.0, "prob": 0}, {"hour": "07", "mm": 0.0, "prob": 0}, {"hour": "08", "mm": 0.0, "prob": 0}, {"hour": "09", "mm": 0.0, "prob": 0}], "wind_hours": [{"hour": "10", "wind_kmh": 13, "gust_kmh": 59, "wind_dir_deg": 208, "wind_from": "SSO"}, {"hour": "11", "wind_kmh": 13, "gust_kmh": 35, "wind_dir_deg": 185, "wind_from": "S"}, {"hour": "12", "wind_kmh": 17, "gust_kmh": 40, "wind_dir_deg": 197, "wind_from": "SSO"}, {"hour": "13", "wind_kmh": 20, "gust_kmh": 46, "wind_dir_deg": 206, "wind_from": "SSO"}, {"hour": "14", "wind_kmh": 19, "gust_kmh": 41, "wind_dir_deg": 205, "wind_from": "SSO"}, {"hour": "15", "wind_kmh": 20, "gust_kmh": 38, "wind_dir_deg": 212, "wind_from": "SSO"}, {"hour": "16", "wind_kmh": 22, "gust_kmh": 41, "wind_dir_deg": 211, "wind_from": "SSO"}, {"hour": "17", "wind_kmh": 23, "gust_kmh": 43, "wind_dir_deg": 209, "wind_from": "SSO"}, {"hour": "18", "wind_kmh": 24, "gust_kmh": 47, "wind_dir_deg": 200, "wind_from": "SSO"}, {"hour": "19", "wind_kmh": 22, "gust_kmh": 50, "wind_dir_deg": 190, "wind_from": "S"}, {"hour": "20", "wind_kmh": 17, "gust_kmh": 55, "wind_dir_deg": 183, "wind_from": "S"}, {"hour": "21", "wind_kmh": 14, "gust_kmh": 53, "wind_dir_deg": 176, "wind_from": "S"}, {"hour": "22", "wind_kmh": 12, "gust_kmh": 49, "wind_dir_deg": 183, "wind_from": "S"}, {"hour": "23", "wind_kmh": 11, "gust_kmh": 54, "wind_dir_deg": 205, "wind_from": "SSO"}, {"hour": "00", "wind_kmh": 8, "gust_kmh": 44, "wind_dir_deg": 216, "wind_from": "SO"}, {"hour": "01", "wind_kmh": 5, "gust_kmh": 12, "wind_dir_deg": 236, "wind_from": "SO"}, {"hour": "02", "wind_kmh": 6, "gust_kmh": 10, "wind_dir_deg": 239, "wind_from": "OSO"}, {"hour": "03", "wind_kmh": 7, "gust_kmh": 17, "wind_dir_deg": 238, "wind_from": "OSO"}, {"hour": "04", "wind_kmh": 7, "gust_kmh": 17, "wind_dir_deg": 222, "wind_from": "SO"}, {"hour": "05", "wind_kmh": 9, "gust_kmh": 25, "wind_dir_deg": 198, "wind_from": "SSO"}, {"hour": "06", "wind_kmh": 9, "gust_kmh": 30, "wind_dir_deg": 188, "wind_from": "S"}, {"hour": "07", "wind_kmh": 7, "gust_kmh": 23, "wind_dir_deg": 192, "wind_from": "SSO"}, {"hour": "08", "wind_kmh": 7, "gust_kmh": 18, "wind_dir_deg": 213, "wind_from": "SSO"}, {"hour": "09", "wind_kmh": 9, "gust_kmh": 22, "wind_dir_deg": 218, "wind_from": "SO"}], "neighbors": [{"name": "Balnearia", "code": "bal", "distance_km": 10.9, "direction": "S", "wind_kmh": 15, "wind_dir_deg": 225, "wind_from": "SO", "precip_mm": 0.8, "eta_min": 32}, {"name": "Marull", "code": "mar", "distance_km": 16.8, "direction": "OSO", "wind_kmh": 15, "wind_dir_deg": 217, "wind_from": "SO", "precip_mm": 0.7, "eta_min": 49}, {"name": "Altos de Chipión", "code": "chp", "distance_km": 32.4, "direction": "E", "wind_kmh": 11, "wind_dir_deg": 209, "wind_from": "SSO", "precip_mm": 0.1, "eta_min": null}], "weights": [{"model": "ICON", "pct": 40.0, "mae": 2.6}, {"model": "ECMWF", "pct": 36.0, "mae": 2.95}, {"model": "GFS", "pct": 23.9, "mae": 4.69}], "shadow": [], "photos": [{"key": "laguna", "label": "Laguna", "hint": "Norte", "src": "photos/20261208T203304-laguna.jpg", "updated": "08-12 17:33", "caption": "Laguna", "vision": {"octas": 2, "types": ["cirrus", "stratocumulus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cielo mayormente despejado con un banco blanco alargado y plano de stratocumulus y algunos cirros finos y estriados hacia el norte; sin desarrollo vertical ni precipitación visible, así que el riesgo de tormenta es bajo."}}, {"key": "chipion", "label": "Chipión", "hint": "Este", "src": "photos/chipion-seed.jpg", "updated": null, "caption": "", "vision": null}, {"key": "balnearia", "label": "Balnearia", "hint": "Sur", "src": "photos/20261208T160902-S.jpg", "updated": "08-12 13:09", "caption": "Sur", "vision": {"octas": 4, "types": ["cirrus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cirros fibrosos y uncinus en largas bandas que cubren buena parte del cielo, con sol y cielo azul entre ellos, sin desarrollo vertical ni precipitación visible. Indicarían una corriente en altura de viento del oeste/suroeste, con posible cambio de tiempo más adelante si el velo se espesa."}}, {"key": "pueblo", "label": "Pueblo", "hint": "Sudeste", "src": "photos/pueblo-seed.jpg", "updated": null, "caption": "", "vision": null}], "alerts": {"recent": [{"time": "09:07", "title": "🌧️ Llueve en Balnearia y viene para acá (~48 min)", "body": "🌧️ Llueve en Balnearia y viene para acá (~48 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,2 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SSE a 13 km/h y la trae para este lado."}, {"time": "08:37", "title": "🌧️ Llueve en Balnearia y viene para acá (~39 min)", "body": "🌧️ Llueve en Balnearia y viene para acá (~39 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,2 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SE a 16 km/h y la trae para este lado."}, {"time": "07:07", "title": "🌧️ Llueve en Balnearia y viene para acá (~52 min)", "body": "🌧️ Llueve en Balnearia y viene para acá (~52 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,8 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SSW a 12 km/h y la trae para este lado."}, {"time": "01:37", "title": "📊 Balance de la lluvia · Miramar de Ansenuza", "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 5,2 mm a las 17 h de ayer.\nCayeron 3,9 mm según tu pluviómetro (−1,3 mm).\n\nClavado."}, {"time": "21:00", "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado", "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 11,2 mm hasta mañana a las 09 h (antes 5,2 mm).\nConfianza baja: los modelos no coinciden (entre 6,0 y 16,6 mm). Puede llover bastante menos.\nLo más intenso de 07 h a 09 h: cae de forma moderada (hasta 5,1 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n04 h  ▁ 0,6\n05 h  ▁ 0,6\n06 h  ▂ 1,2\n07 h  ▅ 3,5\n08 h  █ 5,1\n\nProbabilidad de lluvia: 85 %"}], "event_open": true}, "pipeline": {"last_run_local": "10:07", "ok_24h": 1398, "total_24h": 1404}, "track": {"days_running": 17, "alerts_sent": 28, "best_model": "ICON", "best_mae": 2.6}, "verify_daily": [{"date": "2026-12-08", "fc_mm": 3.0, "obs_mm": 3.9, "obs_source": "manual", "err_mm": -0.9}, {"date": "2026-12-02", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}, {"date": "2026-12-01", "fc_mm": 18.9, "obs_mm": 27.3, "obs_source": "era5", "err_mm": -8.4}, {"date": "2026-11-30", "fc_mm": 0.1, "obs_mm": 0.4, "obs_source": "era5", "err_mm": -0.2}, {"date": "2026-11-29", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}, {"date": "2026-11-28", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}, {"date": "2026-11-27", "fc_mm": 0.1, "obs_mm": 0.7, "obs_source": "era5", "err_mm": -0.6}, {"date": "2026-11-26", "fc_mm": 0.8, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.8}, {"date": "2026-11-25", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}]};</script>
+<script>window.LLUVIA = {"generated_at": "2026-12-09T13:22:22Z", "generated_local": "mié 9 dic · 10:22", "location": {"name": "Miramar de Ansenuza", "code": "mir"}, "now": {"precip_mm": 0.3, "raining": true, "wind_kmh": 18, "gust_kmh": 38, "wind_dir_deg": 216, "wind_from": "SW"}, "next12": {"total_mm": 4.3, "prob": 100, "spread": [1.3, 2.3, 12.2]}, "headline": {"title": "Está lloviendo", "sub": "Sigue hasta las 13 h aprox. Desde ahora caerían 4,3 mm más."}, "scene": "rain", "night": false, "ground": null, "days": [{"code": "hoy", "label": "Hoy", "date": "9 dic", "mm": 4.3, "prob": 93, "gust": 59, "wind_kmh": 17, "wind_dir_deg": 200, "wind_from": "SSO", "rain_from_hour": 10, "rain_to_hour": 12, "peak_hour": 10, "cond": "Lluvia débil", "state": "rain", "status": "Lluvia · pico 10 h", "partial": true}, {"code": "d+1", "label": "Jueves", "date": "10 dic", "mm": 0.4, "prob": 13, "gust": 44, "wind_kmh": 9, "wind_dir_deg": 133, "wind_from": "SE", "rain_from_hour": 22, "rain_to_hour": 23, "peak_hour": null, "cond": "Lluvia posible", "state": "maybe", "status": "Posible", "partial": false}, {"code": "d+2", "label": "Viernes", "date": "11 dic", "mm": 0.3, "prob": 19, "gust": 47, "wind_kmh": 12, "wind_dir_deg": 76, "wind_from": "ENE", "rain_from_hour": 0, "rain_to_hour": 0, "peak_hour": null, "cond": "Lluvia posible", "state": "maybe", "status": "Posible", "partial": false}, {"code": "d+3", "label": "Sábado", "date": "12 dic", "mm": 0.0, "prob": 14, "gust": 48, "wind_kmh": 15, "wind_dir_deg": 54, "wind_from": "NE", "rain_from_hour": null, "rain_to_hour": null, "peak_hour": null, "cond": "Sin lluvia", "state": "dry", "status": "Seco", "partial": false}], "hourly": [{"hour": "10", "mm": 3.23, "prob": 93}, {"hour": "11", "mm": 0.64, "prob": 87}, {"hour": "12", "mm": 0.4, "prob": 73}, {"hour": "13", "mm": 0.0, "prob": 60}, {"hour": "14", "mm": 0.0, "prob": 39}, {"hour": "15", "mm": 0.0, "prob": 21}, {"hour": "16", "mm": 0.0, "prob": 19}, {"hour": "17", "mm": 0.0, "prob": 14}, {"hour": "18", "mm": 0.0, "prob": 11}, {"hour": "19", "mm": 0.0, "prob": 7}, {"hour": "20", "mm": 0.0, "prob": 3}, {"hour": "21", "mm": 0.0, "prob": 0}, {"hour": "22", "mm": 0.0, "prob": 0}, {"hour": "23", "mm": 0.0, "prob": 0}, {"hour": "00", "mm": 0.0, "prob": 0}, {"hour": "01", "mm": 0.0, "prob": 0}, {"hour": "02", "mm": 0.0, "prob": 0}, {"hour": "03", "mm": 0.0, "prob": 0}, {"hour": "04", "mm": 0.0, "prob": 0}, {"hour": "05", "mm": 0.0, "prob": 0}, {"hour": "06", "mm": 0.0, "prob": 0}, {"hour": "07", "mm": 0.0, "prob": 0}, {"hour": "08", "mm": 0.0, "prob": 0}, {"hour": "09", "mm": 0.0, "prob": 0}], "wind_hours": [{"hour": "10", "wind_kmh": 12, "gust_kmh": 59, "wind_dir_deg": 233, "wind_from": "SO"}, {"hour": "11", "wind_kmh": 13, "gust_kmh": 35, "wind_dir_deg": 203, "wind_from": "SSO"}, {"hour": "12", "wind_kmh": 18, "gust_kmh": 40, "wind_dir_deg": 204, "wind_from": "SSO"}, {"hour": "13", "wind_kmh": 20, "gust_kmh": 46, "wind_dir_deg": 208, "wind_from": "SSO"}, {"hour": "14", "wind_kmh": 19, "gust_kmh": 41, "wind_dir_deg": 203, "wind_from": "SSO"}, {"hour": "15", "wind_kmh": 19, "gust_kmh": 38, "wind_dir_deg": 208, "wind_from": "SSO"}, {"hour": "16", "wind_kmh": 22, "gust_kmh": 41, "wind_dir_deg": 209, "wind_from": "SSO"}, {"hour": "17", "wind_kmh": 23, "gust_kmh": 43, "wind_dir_deg": 208, "wind_from": "SSO"}, {"hour": "18", "wind_kmh": 24, "gust_kmh": 47, "wind_dir_deg": 201, "wind_from": "SSO"}, {"hour": "19", "wind_kmh": 21, "gust_kmh": 50, "wind_dir_deg": 190, "wind_from": "S"}, {"hour": "20", "wind_kmh": 17, "gust_kmh": 55, "wind_dir_deg": 182, "wind_from": "S"}, {"hour": "21", "wind_kmh": 14, "gust_kmh": 53, "wind_dir_deg": 173, "wind_from": "S"}, {"hour": "22", "wind_kmh": 11, "gust_kmh": 49, "wind_dir_deg": 179, "wind_from": "S"}, {"hour": "23", "wind_kmh": 10, "gust_kmh": 54, "wind_dir_deg": 203, "wind_from": "SSO"}, {"hour": "00", "wind_kmh": 8, "gust_kmh": 44, "wind_dir_deg": 216, "wind_from": "SO"}, {"hour": "01", "wind_kmh": 5, "gust_kmh": 12, "wind_dir_deg": 243, "wind_from": "OSO"}, {"hour": "02", "wind_kmh": 7, "gust_kmh": 10, "wind_dir_deg": 245, "wind_from": "OSO"}, {"hour": "03", "wind_kmh": 8, "gust_kmh": 17, "wind_dir_deg": 240, "wind_from": "OSO"}, {"hour": "04", "wind_kmh": 8, "gust_kmh": 17, "wind_dir_deg": 220, "wind_from": "SO"}, {"hour": "05", "wind_kmh": 10, "gust_kmh": 25, "wind_dir_deg": 193, "wind_from": "SSO"}, {"hour": "06", "wind_kmh": 11, "gust_kmh": 30, "wind_dir_deg": 181, "wind_from": "S"}, {"hour": "07", "wind_kmh": 9, "gust_kmh": 23, "wind_dir_deg": 179, "wind_from": "S"}, {"hour": "08", "wind_kmh": 7, "gust_kmh": 18, "wind_dir_deg": 191, "wind_from": "S"}, {"hour": "09", "wind_kmh": 8, "gust_kmh": 22, "wind_dir_deg": 220, "wind_from": "SO"}], "neighbors": [{"name": "Balnearia", "code": "bal", "distance_km": 10.9, "direction": "S", "wind_kmh": 12, "wind_dir_deg": 221, "wind_from": "SO", "precip_mm": 0.5, "eta_min": 37}, {"name": "Marull", "code": "mar", "distance_km": 16.8, "direction": "OSO", "wind_kmh": 12, "wind_dir_deg": 212, "wind_from": "SSO", "precip_mm": 0.2, "eta_min": 56}, {"name": "Altos de Chipión", "code": "chp", "distance_km": 32.4, "direction": "E", "wind_kmh": 13, "wind_dir_deg": 212, "wind_from": "SSO", "precip_mm": 0.6, "eta_min": null}], "weights": [{"model": "ICON", "pct": 40.0, "mae": 2.6}, {"model": "ECMWF", "pct": 36.0, "mae": 2.95}, {"model": "GFS", "pct": 23.9, "mae": 4.69}], "shadow": [], "photos": [{"key": "laguna", "label": "Laguna", "hint": "Norte", "src": "photos/20261208T203304-laguna.jpg", "updated": "08-12 17:33", "caption": "Laguna", "vision": {"octas": 2, "types": ["cirrus", "stratocumulus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cielo mayormente despejado con un banco blanco alargado y plano de stratocumulus y algunos cirros finos y estriados hacia el norte; sin desarrollo vertical ni precipitación visible, así que el riesgo de tormenta es bajo."}}, {"key": "chipion", "label": "Chipión", "hint": "Este", "src": "photos/chipion-seed.jpg", "updated": null, "caption": "", "vision": null}, {"key": "balnearia", "label": "Balnearia", "hint": "Sur", "src": "photos/20261208T160902-S.jpg", "updated": "08-12 13:09", "caption": "Sur", "vision": {"octas": 4, "types": ["cirrus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cirros fibrosos y uncinus en largas bandas que cubren buena parte del cielo, con sol y cielo azul entre ellos, sin desarrollo vertical ni precipitación visible. Indicarían una corriente en altura de viento del oeste/suroeste, con posible cambio de tiempo más adelante si el velo se espesa."}}, {"key": "pueblo", "label": "Pueblo", "hint": "Sudeste", "src": "photos/pueblo-seed.jpg", "updated": null, "caption": "", "vision": null}], "alerts": {"recent": [{"time": "09:07", "title": "🌧️ Llueve en Balnearia y viene para acá (~48 min)", "body": "🌧️ Llueve en Balnearia y viene para acá (~48 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,2 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SSE a 13 km/h y la trae para este lado."}, {"time": "08:37", "title": "🌧️ Llueve en Balnearia y viene para acá (~39 min)", "body": "🌧️ Llueve en Balnearia y viene para acá (~39 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,2 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SE a 16 km/h y la trae para este lado."}, {"time": "07:07", "title": "🌧️ Llueve en Balnearia y viene para acá (~52 min)", "body": "🌧️ Llueve en Balnearia y viene para acá (~52 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,8 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SSW a 12 km/h y la trae para este lado."}, {"time": "01:37", "title": "📊 Balance de la lluvia · Miramar de Ansenuza", "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 5,2 mm a las 17 h de ayer.\nCayeron 3,9 mm según tu pluviómetro (−1,3 mm).\n\nClavado."}, {"time": "21:00", "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado", "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 11,2 mm hasta mañana a las 09 h (antes 5,2 mm).\nConfianza baja: los modelos no coinciden (entre 6,0 y 16,6 mm). Puede llover bastante menos.\nLo más intenso de 07 h a 09 h: cae de forma moderada (hasta 5,1 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n04 h  ▁ 0,6\n05 h  ▁ 0,6\n06 h  ▂ 1,2\n07 h  ▅ 3,5\n08 h  █ 5,1\n\nProbabilidad de lluvia: 85 %"}], "event_open": true}, "pipeline": {"last_run_local": "10:22", "ok_24h": 1418, "total_24h": 1428}, "track": {"days_running": 17, "alerts_sent": 28, "best_model": "ICON", "best_mae": 2.6}, "verify_daily": [{"date": "2026-12-08", "fc_mm": 3.0, "obs_mm": 3.9, "obs_source": "manual", "err_mm": -0.9}, {"date": "2026-12-02", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}, {"date": "2026-12-01", "fc_mm": 18.9, "obs_mm": 27.3, "obs_source": "era5", "err_mm": -8.4}, {"date": "2026-11-30", "fc_mm": 0.1, "obs_mm": 0.4, "obs_source": "era5", "err_mm": -0.2}, {"date": "2026-11-29", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}, {"date": "2026-11-28", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}, {"date": "2026-11-27", "fc_mm": 0.1, "obs_mm": 0.7, "obs_source": "era5", "err_mm": -0.6}, {"date": "2026-11-26", "fc_mm": 0.8, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.8}, {"date": "2026-11-25", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}]};</script>
 <script>
 (function () {
   const D = window.LLUVIA;
@@ -1535,18 +1539,24 @@ html { scroll-behavior: smooth; }
   $('headTitle').textContent = D.headline.title;
   $('headSub').textContent = D.headline.sub;
 
-  // Si el pipeline dejó de correr, lo decimos en vez de mostrar datos viejos como actuales.
-  // Todo lo que muestra la página (pronóstico, lluvia ahora, fotos, parte del pueblo)
-  // viene del mismo build, así que "desactualizado" siempre es total.
+  // Si el pipeline dejó de correr, la línea del ticker ("datos HH:MM") pasa a roja.
+  // Todo lo que muestra la página (pronóstico, ahora, fotos, partes) viene del mismo
+  // build, así que la marca única del ticker cuenta todo con un dato.
   const STALE_MIN = 90;
+  const fidsLive = $('fidsLive');
   function checkStale() {
     const age = Math.round((Date.now() - Date.parse(D.generated_at)) / 60000);
-    const box = $('stale');
-    if (!(age > STALE_MIN)) { box.hidden = true; return; }
+    const stale = age > STALE_MIN;
+    fidsLive.classList.toggle('stale', stale);
+    if (!stale) {
+      fidsLive.textContent = `datos ${D.pipeline.last_run_local || '—'}`;
+      fidsLive.removeAttribute('title');
+      return;
+    }
     const h = Math.floor(age / 60), m = age % 60;
     const ago = h ? `${h} h${m ? ' ' + m + ' min' : ''}` : `${m} min`;
-    $('staleText').textContent = `Todo lo que ves (pronóstico, ahora, fotos y partes del pueblo) es de ${D.generated_local}, hace ${ago}. La página se recarga sola cuando llegue una corrida nueva.`;
-    box.hidden = false;
+    fidsLive.textContent = `desactualizado · ${D.pipeline.last_run_local || '—'} (hace ${ago})`;
+    fidsLive.title = `Todo lo que ves (pronóstico, ahora, fotos y partes del pueblo) es de ${D.generated_local}. La página se recarga sola cuando llegue una corrida nueva.`;
   }
   checkStale(); setInterval(checkStale, 60000);
 

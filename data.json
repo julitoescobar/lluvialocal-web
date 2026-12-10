@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T10:37:38Z",
- "generated_local": "jue 10 dic · 07:37",
+ "generated_at": "2026-12-10T11:07:49Z",
+ "generated_local": "jue 10 dic · 08:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 3,
-  "gust_kmh": 8,
-  "wind_dir_deg": 267,
-  "wind_from": "W"
+  "wind_kmh": 4,
+  "gust_kmh": 12,
+  "wind_dir_deg": 254,
+  "wind_from": "WSW"
  },
  "next12": {
   "total_mm": 0.0,
@@ -20,7 +20,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: domingo 13 dic, 3,7 mm (62 %)."
+  "sub": "Próxima lluvia: domingo 13 dic, 3,7 mm (63 %)."
  },
  "scene": "cloudy",
  "night": false,
@@ -31,10 +31,10 @@
    "label": "Hoy",
    "date": "10 dic",
    "mm": 0.3,
-   "prob": 11,
+   "prob": 15,
    "gust": 28,
-   "wind_kmh": 7,
-   "wind_dir_deg": 25,
+   "wind_kmh": 8,
+   "wind_dir_deg": 27,
    "wind_from": "NNE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -49,7 +49,7 @@
    "label": "Viernes",
    "date": "11 dic",
    "mm": 0.1,
-   "prob": 38,
+   "prob": 34,
    "gust": 34,
    "wind_kmh": 11,
    "wind_dir_deg": 119,
@@ -67,7 +67,7 @@
    "label": "Sábado",
    "date": "12 dic",
    "mm": 0.1,
-   "prob": 20,
+   "prob": 17,
    "gust": 40,
    "wind_kmh": 14,
    "wind_dir_deg": 45,
@@ -85,7 +85,7 @@
    "label": "Domingo",
    "date": "13 dic",
    "mm": 3.7,
-   "prob": 62,
+   "prob": 63,
    "gust": 46,
    "wind_kmh": 11,
    "wind_dir_deg": 134,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "07",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "08",
    "mm": 0.0,
@@ -153,37 +148,37 @@
   {
    "hour": "17",
    "mm": 0.0,
-   "prob": 1
+   "prob": 2
   },
   {
    "hour": "18",
    "mm": 0.0,
-   "prob": 2
+   "prob": 4
   },
   {
    "hour": "19",
    "mm": 0.06,
-   "prob": 3
+   "prob": 6
   },
   {
    "hour": "20",
    "mm": 0.06,
-   "prob": 3
+   "prob": 9
   },
   {
    "hour": "21",
    "mm": 0.06,
-   "prob": 6
+   "prob": 12
   },
   {
    "hour": "22",
    "mm": 0.05,
-   "prob": 9
+   "prob": 15
   },
   {
    "hour": "23",
    "mm": 0.05,
-   "prob": 9
+   "prob": 13
   },
   {
    "hour": "00",
@@ -193,42 +188,40 @@
   {
    "hour": "01",
    "mm": 0.01,
-   "prob": 20
+   "prob": 17
   },
   {
    "hour": "02",
    "mm": 0.01,
-   "prob": 21
+   "prob": 14
   },
   {
    "hour": "03",
    "mm": 0.01,
-   "prob": 24
+   "prob": 15
   },
   {
    "hour": "04",
    "mm": 0.0,
-   "prob": 28
+   "prob": 20
   },
   {
    "hour": "05",
    "mm": 0.0,
-   "prob": 34
+   "prob": 29
   },
   {
    "hour": "06",
    "mm": 0.0,
-   "prob": 33
+   "prob": 30
+  },
+  {
+   "hour": "07",
+   "mm": 0.0,
+   "prob": 26
   }
  ],
  "wind_hours": [
-  {
-   "hour": "07",
-   "wind_kmh": 3,
-   "gust_kmh": 12,
-   "wind_dir_deg": 221,
-   "wind_from": "SO"
-  },
   {
    "hour": "08",
    "wind_kmh": 3,
@@ -389,6 +382,13 @@
    "gust_kmh": 20,
    "wind_dir_deg": 180,
    "wind_from": "S"
+  },
+  {
+   "hour": "07",
+   "wind_kmh": 11,
+   "gust_kmh": 24,
+   "wind_dir_deg": 176,
+   "wind_from": "S"
   }
  ],
  "neighbors": [
@@ -397,9 +397,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 304,
-   "wind_from": "NO",
+   "wind_kmh": 6,
+   "wind_dir_deg": 298,
+   "wind_from": "ONO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -409,7 +409,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 6,
-   "wind_dir_deg": 294,
+   "wind_dir_deg": 285,
    "wind_from": "ONO",
    "precip_mm": 0,
    "eta_min": null
@@ -419,8 +419,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 4,
-   "wind_dir_deg": 311,
+   "wind_kmh": 5,
+   "wind_dir_deg": 306,
    "wind_from": "NO",
    "precip_mm": 0,
    "eta_min": null
@@ -522,9 +522,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "07:37",
-  "ok_24h": 1196,
-  "total_24h": 1224
+  "last_run_local": "08:07",
+  "ok_24h": 1172,
+  "total_24h": 1200
  },
  "track": {
   "days_running": 17,

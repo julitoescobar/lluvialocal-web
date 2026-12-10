@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T19:37:41Z",
- "generated_local": "jue 10 dic · 16:37",
+ "generated_at": "2026-12-10T20:07:39Z",
+ "generated_local": "jue 10 dic · 17:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 6,
-  "gust_kmh": 20,
-  "wind_dir_deg": 26,
-  "wind_from": "NNE"
+  "wind_kmh": 5,
+  "gust_kmh": 17,
+  "wind_dir_deg": 42,
+  "wind_from": "NE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -32,10 +32,10 @@
    "date": "10 dic",
    "mm": 0.0,
    "prob": 9,
-   "gust": 26,
+   "gust": 23,
    "wind_kmh": 7,
-   "wind_dir_deg": 75,
-   "wind_from": "ENE",
+   "wind_dir_deg": 88,
+   "wind_from": "E",
    "rain_from_hour": null,
    "rain_to_hour": null,
    "peak_hour": null,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "16",
-   "mm": 0.0,
-   "prob": 1
-  },
   {
    "hour": "17",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "15",
    "mm": 0.0,
    "prob": 9
+  },
+  {
+   "hour": "16",
+   "mm": 0.0,
+   "prob": 7
   }
  ],
  "wind_hours": [
-  {
-   "hour": "16",
-   "wind_kmh": 9,
-   "gust_kmh": 26,
-   "wind_dir_deg": 7,
-   "wind_from": "N"
-  },
   {
    "hour": "17",
    "wind_kmh": 8,
@@ -389,6 +382,13 @@
    "gust_kmh": 33,
    "wind_dir_deg": 100,
    "wind_from": "E"
+  },
+  {
+   "hour": "16",
+   "wind_kmh": 12,
+   "gust_kmh": 32,
+   "wind_dir_deg": 114,
+   "wind_from": "ESE"
   }
  ],
  "neighbors": [
@@ -397,8 +397,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 8,
-   "wind_dir_deg": 17,
+   "wind_kmh": 7,
+   "wind_dir_deg": 25,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -408,8 +408,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 26,
+   "wind_kmh": 8,
+   "wind_dir_deg": 28,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -419,9 +419,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 7,
-   "wind_dir_deg": 26,
-   "wind_from": "NNE",
+   "wind_kmh": 6,
+   "wind_dir_deg": 45,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -506,7 +506,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "16:37",
+  "last_run_local": "17:07",
   "ok_24h": 1140,
   "total_24h": 1152
  },

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T14:07:49Z",
- "generated_local": "jue 10 dic · 11:07",
+ "generated_at": "2026-12-10T14:37:38Z",
+ "generated_local": "jue 10 dic · 11:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 6,
-  "gust_kmh": 18,
-  "wind_dir_deg": 324,
-  "wind_from": "NW"
+  "wind_kmh": 9,
+  "gust_kmh": 22,
+  "wind_dir_deg": 329,
+  "wind_from": "NNW"
  },
  "next12": {
   "total_mm": 0.0,
@@ -397,9 +397,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 3,
-   "wind_dir_deg": 321,
-   "wind_from": "NO",
+   "wind_kmh": 4,
+   "wind_dir_deg": 336,
+   "wind_from": "NNO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -408,8 +408,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 3,
-   "wind_dir_deg": 3,
+   "wind_kmh": 6,
+   "wind_dir_deg": 360,
    "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
@@ -419,8 +419,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 3,
-   "wind_dir_deg": 327,
+   "wind_kmh": 5,
+   "wind_dir_deg": 342,
    "wind_from": "NNO",
    "precip_mm": 0,
    "eta_min": null
@@ -502,19 +502,13 @@
   }
  ],
  "alerts": {
-  "recent": [
-   {
-    "time": "11:18",
-    "title": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado",
-    "body": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado\nCorrección: a las 21:00 avisamos 11,2 mm hasta las 13 h.\nAhora se esperan 0,9 mm hasta las 13 h."
-   }
-  ],
+  "recent": [],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "11:07",
-  "ok_24h": 1156,
-  "total_24h": 1176
+  "last_run_local": "11:37",
+  "ok_24h": 1108,
+  "total_24h": 1128
  },
  "track": {
   "days_running": 18,

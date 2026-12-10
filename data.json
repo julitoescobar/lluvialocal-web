@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T04:37:37Z",
- "generated_local": "jue 10 dic · 01:37",
+ "generated_at": "2026-12-10T05:07:43Z",
+ "generated_local": "jue 10 dic · 02:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,8 +10,8 @@
   "raining": false,
   "wind_kmh": 5,
   "gust_kmh": 9,
-  "wind_dir_deg": 270,
-  "wind_from": "W"
+  "wind_dir_deg": 255,
+  "wind_from": "WSW"
  },
  "next12": {
   "total_mm": 0.0,
@@ -34,8 +34,8 @@
    "prob": 11,
    "gust": 27,
    "wind_kmh": 6,
-   "wind_dir_deg": 300,
-   "wind_from": "ONO",
+   "wind_dir_deg": 325,
+   "wind_from": "NO",
    "rain_from_hour": null,
    "rain_to_hour": null,
    "peak_hour": null,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "01",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "02",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "00",
    "mm": 0.03,
    "prob": 13
+  },
+  {
+   "hour": "01",
+   "mm": 0.0,
+   "prob": 19
   }
  ],
  "wind_hours": [
-  {
-   "hour": "01",
-   "wind_kmh": 4,
-   "gust_kmh": 9,
-   "wind_dir_deg": 239,
-   "wind_from": "OSO"
-  },
   {
    "hour": "02",
    "wind_kmh": 6,
@@ -389,6 +382,13 @@
    "gust_kmh": 21,
    "wind_dir_deg": 109,
    "wind_from": "ESE"
+  },
+  {
+   "hour": "01",
+   "wind_kmh": 9,
+   "gust_kmh": 29,
+   "wind_dir_deg": 123,
+   "wind_from": "ESE"
   }
  ],
  "neighbors": [
@@ -398,8 +398,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 6,
-   "wind_dir_deg": 286,
-   "wind_from": "ONO",
+   "wind_dir_deg": 277,
+   "wind_from": "O",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -409,8 +409,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 6,
-   "wind_dir_deg": 285,
-   "wind_from": "ONO",
+   "wind_dir_deg": 272,
+   "wind_from": "O",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -419,9 +419,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 6,
-   "wind_dir_deg": 283,
-   "wind_from": "ONO",
+   "wind_kmh": 5,
+   "wind_dir_deg": 272,
+   "wind_from": "O",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -522,17 +522,12 @@
     "time": "07:07",
     "title": "🌧️ Llueve en Balnearia y viene para acá (~52 min)",
     "body": "🌧️ Llueve en Balnearia y viene para acá (~52 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,8 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del SSW a 12 km/h y la trae para este lado."
-   },
-   {
-    "time": "01:37",
-    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
-    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 5,2 mm a las 17 h de ayer.\nCayeron 3,9 mm según tu pluviómetro (−1,3 mm).\n\nClavado."
    }
   ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "01:37",
+  "last_run_local": "02:07",
   "ok_24h": 1196,
   "total_24h": 1224
  },

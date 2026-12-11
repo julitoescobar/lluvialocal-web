@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T01:37:38Z",
- "generated_local": "jue 10 dic · 22:37",
+ "generated_at": "2026-12-11T02:07:41Z",
+ "generated_local": "jue 10 dic · 23:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,9 +8,9 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 9,
+  "wind_kmh": 7,
   "gust_kmh": 22,
-  "wind_dir_deg": 100,
+  "wind_dir_deg": 96,
   "wind_from": "E"
  },
  "next12": {
@@ -31,10 +31,10 @@
    "label": "Hoy",
    "date": "10 dic",
    "mm": 0.0,
-   "prob": 10,
+   "prob": 7,
    "gust": 16,
-   "wind_kmh": 6,
-   "wind_dir_deg": 115,
+   "wind_kmh": 7,
+   "wind_dir_deg": 107,
    "wind_from": "ESE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "22",
-   "mm": 0.0,
-   "prob": 9
-  },
   {
    "hour": "23",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "21",
    "mm": 0.0,
    "prob": 1
+  },
+  {
+   "hour": "22",
+   "mm": 0.0,
+   "prob": 1
   }
  ],
  "wind_hours": [
-  {
-   "hour": "22",
-   "wind_kmh": 5,
-   "gust_kmh": 10,
-   "wind_dir_deg": 124,
-   "wind_from": "SE"
-  },
   {
    "hour": "23",
    "wind_kmh": 7,
@@ -389,6 +382,13 @@
    "gust_kmh": 31,
    "wind_dir_deg": 143,
    "wind_from": "SE"
+  },
+  {
+   "hour": "22",
+   "wind_kmh": 12,
+   "gust_kmh": 35,
+   "wind_dir_deg": 138,
+   "wind_from": "SE"
   }
  ],
  "neighbors": [
@@ -398,8 +398,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 5,
-   "wind_dir_deg": 97,
-   "wind_from": "E",
+   "wind_dir_deg": 118,
+   "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -409,8 +409,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 5,
-   "wind_dir_deg": 120,
-   "wind_from": "ESE",
+   "wind_dir_deg": 135,
+   "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -420,8 +420,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 6,
-   "wind_dir_deg": 82,
-   "wind_from": "E",
+   "wind_dir_deg": 76,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -504,6 +504,11 @@
  "alerts": {
   "recent": [
    {
+    "time": "23:07",
+    "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
+    "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde mañana a las 07 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."
+   },
+   {
     "time": "22:37",
     "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
     "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde las 22 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."
@@ -512,13 +517,13 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "22:37",
+  "last_run_local": "23:07",
   "ok_24h": 1152,
   "total_24h": 1152
  },
  "track": {
   "days_running": 18,
-  "alerts_sent": 30,
+  "alerts_sent": 31,
   "best_model": "ICON",
   "best_mae": 2.5
  },

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-12T14:07:39Z",
- "generated_local": "sáb 12 dic · 11:07",
+ "generated_at": "2026-12-12T14:37:44Z",
+ "generated_local": "sáb 12 dic · 11:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.2,
-  "raining": false,
-  "wind_kmh": 23,
-  "gust_kmh": 39,
-  "wind_dir_deg": 36,
+  "precip_mm": 0.5,
+  "raining": true,
+  "wind_kmh": 22,
+  "gust_kmh": 44,
+  "wind_dir_deg": 37,
   "wind_from": "NE"
  },
  "next12": {
@@ -23,10 +23,10 @@
   ]
  },
  "headline": {
-  "title": "Llueve desde las 11 h",
-  "sub": "Hasta las 16 h aprox. Total esperado: 6,5 mm."
+  "title": "Está lloviendo",
+  "sub": "Sigue hasta las 16 h aprox. Desde ahora caerían 6,5 mm más."
  },
- "scene": "soon",
+ "scene": "rain",
  "night": false,
  "ground": null,
  "days": [
@@ -401,10 +401,10 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 15,
-   "wind_dir_deg": 45,
-   "wind_from": "NE",
-   "precip_mm": 0.5,
+   "wind_kmh": 16,
+   "wind_dir_deg": 32,
+   "wind_from": "NNE",
+   "precip_mm": 0.6,
    "eta_min": null
   },
   {
@@ -412,10 +412,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 20,
-   "wind_dir_deg": 38,
-   "wind_from": "NE",
-   "precip_mm": 0.5,
+   "wind_kmh": 19,
+   "wind_dir_deg": 28,
+   "wind_from": "NNE",
+   "precip_mm": 0.8,
    "eta_min": null
   },
   {
@@ -423,10 +423,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 45,
+   "wind_kmh": 17,
+   "wind_dir_deg": 38,
    "wind_from": "NE",
-   "precip_mm": 0.5,
+   "precip_mm": 0.3,
    "eta_min": null
   }
  ],
@@ -526,8 +526,8 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "11:07",
-  "ok_24h": 1100,
+  "last_run_local": "11:37",
+  "ok_24h": 1104,
   "total_24h": 1176
  },
  "track": {

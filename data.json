@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T08:37:40Z",
- "generated_local": "sáb 12 dic · 05:37",
+ "generated_at": "2026-12-12T09:07:43Z",
+ "generated_local": "sáb 12 dic · 06:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,8 +9,8 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 13,
-  "gust_kmh": 20,
-  "wind_dir_deg": 92,
+  "gust_kmh": 22,
+  "wind_dir_deg": 89,
   "wind_from": "E"
  },
  "next12": {
@@ -38,7 +38,7 @@
    "prob": 74,
    "gust": 41,
    "wind_kmh": 13,
-   "wind_dir_deg": 64,
+   "wind_dir_deg": 62,
    "wind_from": "ENE",
    "rain_from_hour": 12,
    "rain_to_hour": 23,
@@ -104,11 +104,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "05",
-   "mm": 0.0,
-   "prob": 28
-  },
   {
    "hour": "06",
    "mm": 0.0,
@@ -223,16 +218,14 @@
    "hour": "04",
    "mm": 0.0,
    "prob": 22
+  },
+  {
+   "hour": "05",
+   "mm": 0.0,
+   "prob": 21
   }
  ],
  "wind_hours": [
-  {
-   "hour": "05",
-   "wind_kmh": 9,
-   "gust_kmh": 16,
-   "wind_dir_deg": 107,
-   "wind_from": "ESE"
-  },
   {
    "hour": "06",
    "wind_kmh": 11,
@@ -393,6 +386,13 @@
    "gust_kmh": 20,
    "wind_dir_deg": 80,
    "wind_from": "E"
+  },
+  {
+   "hour": "05",
+   "wind_kmh": 8,
+   "gust_kmh": 17,
+   "wind_dir_deg": 98,
+   "wind_from": "E"
   }
  ],
  "neighbors": [
@@ -401,8 +401,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 98,
+   "wind_kmh": 10,
+   "wind_dir_deg": 94,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -413,7 +413,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 9,
-   "wind_dir_deg": 113,
+   "wind_dir_deg": 107,
    "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
@@ -423,8 +423,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 11,
-   "wind_dir_deg": 91,
+   "wind_kmh": 12,
+   "wind_dir_deg": 92,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -521,8 +521,8 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "05:37",
-  "ok_24h": 1056,
+  "last_run_local": "06:07",
+  "ok_24h": 1060,
   "total_24h": 1176
  },
  "track": {

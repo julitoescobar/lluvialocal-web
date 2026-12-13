@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T15:37:45Z",
- "generated_local": "dom 13 dic · 12:37",
+ "generated_at": "2026-12-13T16:07:44Z",
+ "generated_local": "dom 13 dic · 13:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.6,
   "raining": true,
-  "wind_kmh": 8,
+  "wind_kmh": 5,
   "gust_kmh": 22,
-  "wind_dir_deg": 156,
-  "wind_from": "SSE"
+  "wind_dir_deg": 120,
+  "wind_from": "ESE"
  },
  "next12": {
-  "total_mm": 5.0,
+  "total_mm": 3.8,
   "prob": 100,
   "spread": [
-   1.5,
-   4.9,
-   11.1
+   0.9,
+   3.3,
+   9.8
   ]
  },
  "headline": {
   "title": "Está lloviendo",
-  "sub": "Sigue hasta las 19 h aprox. Desde ahora caerían 5,0 mm más."
+  "sub": "Sigue hasta las 19 h aprox. Desde ahora caerían 3,8 mm más."
  },
  "scene": "rain",
  "night": false,
@@ -34,13 +34,13 @@
    "code": "hoy",
    "label": "Hoy",
    "date": "13 dic",
-   "mm": 5.0,
-   "prob": 80,
+   "mm": 3.8,
+   "prob": 94,
    "gust": 47,
    "wind_kmh": 13,
-   "wind_dir_deg": 150,
+   "wind_dir_deg": 153,
    "wind_from": "SSE",
-   "rain_from_hour": 12,
+   "rain_from_hour": 13,
    "rain_to_hour": 18,
    "peak_hour": 15,
    "cond": "Lluvia débil",
@@ -53,7 +53,7 @@
    "label": "Lunes",
    "date": "14 dic",
    "mm": 0.7,
-   "prob": 43,
+   "prob": 41,
    "gust": 49,
    "wind_kmh": 18,
    "wind_dir_deg": 188,
@@ -105,34 +105,29 @@
  ],
  "hourly": [
   {
-   "hour": "12",
-   "mm": 1.11,
-   "prob": 77
-  },
-  {
    "hour": "13",
    "mm": 0.63,
-   "prob": 77
+   "prob": 93
   },
   {
    "hour": "14",
    "mm": 0.96,
-   "prob": 70
+   "prob": 93
   },
   {
    "hour": "15",
    "mm": 1.18,
-   "prob": 64
+   "prob": 78
   },
   {
    "hour": "16",
    "mm": 0.28,
-   "prob": 53
+   "prob": 64
   },
   {
    "hour": "17",
    "mm": 0.59,
-   "prob": 43
+   "prob": 45
   },
   {
    "hour": "18",
@@ -162,77 +157,75 @@
   {
    "hour": "23",
    "mm": 0.0,
-   "prob": 8
+   "prob": 5
   },
   {
    "hour": "00",
    "mm": 0.0,
-   "prob": 10
+   "prob": 7
   },
   {
    "hour": "01",
    "mm": 0.16,
-   "prob": 17
+   "prob": 11
   },
   {
    "hour": "02",
    "mm": 0.08,
-   "prob": 25
+   "prob": 11
   },
   {
    "hour": "03",
    "mm": 0.0,
-   "prob": 26
+   "prob": 16
   },
   {
    "hour": "04",
    "mm": 0.0,
-   "prob": 28
+   "prob": 16
   },
   {
    "hour": "05",
    "mm": 0.0,
-   "prob": 23
+   "prob": 24
   },
   {
    "hour": "06",
    "mm": 0.0,
-   "prob": 30
+   "prob": 29
   },
   {
    "hour": "07",
    "mm": 0.08,
-   "prob": 39
+   "prob": 37
   },
   {
    "hour": "08",
    "mm": 0.04,
-   "prob": 36
+   "prob": 38
   },
   {
    "hour": "09",
    "mm": 0.0,
-   "prob": 33
+   "prob": 34
   },
   {
    "hour": "10",
    "mm": 0.12,
-   "prob": 29
+   "prob": 34
   },
   {
    "hour": "11",
    "mm": 0.12,
-   "prob": 25
+   "prob": 26
+  },
+  {
+   "hour": "12",
+   "mm": 0.12,
+   "prob": 22
   }
  ],
  "wind_hours": [
-  {
-   "hour": "12",
-   "wind_kmh": 12,
-   "gust_kmh": 24,
-   "wind_dir_deg": 111,
-   "wind_from": "ESE"
-  },
   {
    "hour": "13",
    "wind_kmh": 12,
@@ -393,6 +386,13 @@
    "gust_kmh": 40,
    "wind_dir_deg": 195,
    "wind_from": "SSO"
+  },
+  {
+   "hour": "12",
+   "wind_kmh": 21,
+   "gust_kmh": 42,
+   "wind_dir_deg": 192,
+   "wind_from": "SSO"
   }
  ],
  "neighbors": [
@@ -401,20 +401,20 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 11,
-   "wind_dir_deg": 134,
+   "wind_kmh": 10,
+   "wind_dir_deg": 133,
    "wind_from": "SE",
    "precip_mm": 0.2,
-   "eta_min": 87
+   "eta_min": null
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 128,
-   "wind_from": "SE",
+   "wind_kmh": 8,
+   "wind_dir_deg": 113,
+   "wind_from": "ESE",
    "precip_mm": 0.3,
    "eta_min": null
   },
@@ -423,11 +423,11 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 9,
-   "wind_dir_deg": 129,
-   "wind_from": "SE",
+   "wind_kmh": 6,
+   "wind_dir_deg": 97,
+   "wind_from": "E",
    "precip_mm": 0.7,
-   "eta_min": null
+   "eta_min": 389
   }
  ],
  "weights": [
@@ -536,7 +536,7 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "12:37",
+  "last_run_local": "13:07",
   "ok_24h": 1200,
   "total_24h": 1200
  },

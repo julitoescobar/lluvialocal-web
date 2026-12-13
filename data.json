@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T01:37:38Z",
- "generated_local": "sáb 12 dic · 22:37",
+ "generated_at": "2026-12-13T02:07:40Z",
+ "generated_local": "sáb 12 dic · 23:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,23 +8,23 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 16,
-  "gust_kmh": 30,
-  "wind_dir_deg": 61,
+  "wind_kmh": 17,
+  "gust_kmh": 28,
+  "wind_dir_deg": 60,
   "wind_from": "ENE"
  },
  "next12": {
-  "total_mm": 11.9,
-  "prob": 90,
+  "total_mm": 15.9,
+  "prob": 95,
   "spread": [
-   0.4,
-   10.0,
-   21.8
+   1.1,
+   12.9,
+   29.2
   ]
  },
  "headline": {
   "title": "Llueve desde mañana a las 03 h",
-  "sub": "Hasta mañana a las 10 h aprox. Total esperado: 11,9 mm."
+  "sub": "Hasta mañana a las 11 h aprox. Total esperado: 15,9 mm."
  },
  "scene": "soon",
  "night": true,
@@ -36,9 +36,9 @@
    "date": "12 dic",
    "mm": 0.0,
    "prob": 19,
-   "gust": 42,
+   "gust": 36,
    "wind_kmh": 12,
-   "wind_dir_deg": 60,
+   "wind_dir_deg": 64,
    "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -72,7 +72,7 @@
    "date": "14 dic",
    "mm": 0.6,
    "prob": 41,
-   "gust": 51,
+   "gust": 58,
    "wind_kmh": 18,
    "wind_dir_deg": 188,
    "wind_from": "S",
@@ -104,11 +104,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "22",
-   "mm": 0.0,
-   "prob": 9
-  },
   {
    "hour": "23",
    "mm": 0.0,
@@ -223,27 +218,25 @@
    "hour": "21",
    "mm": 0.0,
    "prob": 7
+  },
+  {
+   "hour": "22",
+   "mm": 0.01,
+   "prob": 5
   }
  ],
  "wind_hours": [
   {
-   "hour": "22",
-   "wind_kmh": 12,
-   "gust_kmh": 34,
-   "wind_dir_deg": 56,
-   "wind_from": "NE"
-  },
-  {
    "hour": "23",
    "wind_kmh": 12,
-   "gust_kmh": 42,
+   "gust_kmh": 36,
    "wind_dir_deg": 64,
    "wind_from": "ENE"
   },
   {
    "hour": "00",
    "wind_kmh": 12,
-   "gust_kmh": 35,
+   "gust_kmh": 39,
    "wind_dir_deg": 67,
    "wind_from": "ENE"
   },
@@ -383,7 +376,7 @@
   {
    "hour": "20",
    "wind_kmh": 10,
-   "gust_kmh": 26,
+   "gust_kmh": 21,
    "wind_dir_deg": 174,
    "wind_from": "S"
   },
@@ -392,6 +385,13 @@
    "wind_kmh": 10,
    "gust_kmh": 29,
    "wind_dir_deg": 174,
+   "wind_from": "S"
+  },
+  {
+   "hour": "22",
+   "wind_kmh": 12,
+   "gust_kmh": 33,
+   "wind_dir_deg": 179,
    "wind_from": "S"
   }
  ],
@@ -402,7 +402,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 8,
-   "wind_dir_deg": 69,
+   "wind_dir_deg": 76,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -413,7 +413,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 11,
-   "wind_dir_deg": 58,
+   "wind_dir_deg": 62,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -536,7 +536,7 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "22:37",
+  "last_run_local": "23:07",
   "ok_24h": 1200,
   "total_24h": 1200
  },

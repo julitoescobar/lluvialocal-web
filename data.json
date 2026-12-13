@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T02:37:38Z",
- "generated_local": "sáb 12 dic · 23:37",
+ "generated_at": "2026-12-13T03:07:37Z",
+ "generated_local": "dom 13 dic · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,21 +10,21 @@
   "raining": false,
   "wind_kmh": 16,
   "gust_kmh": 28,
-  "wind_dir_deg": 61,
+  "wind_dir_deg": 65,
   "wind_from": "ENE"
  },
  "next12": {
-  "total_mm": 15.9,
-  "prob": 95,
+  "total_mm": 20.6,
+  "prob": 100,
   "spread": [
-   1.1,
-   12.9,
-   29.2
+   3.0,
+   16.7,
+   36.6
   ]
  },
  "headline": {
-  "title": "Llueve desde mañana a las 03 h",
-  "sub": "Hasta mañana a las 11 h aprox. Total esperado: 15,9 mm."
+  "title": "Llueve desde las 03 h",
+  "sub": "Hasta las 12 h aprox. Total esperado: 20,6 mm."
  },
  "scene": "soon",
  "night": true,
@@ -33,27 +33,9 @@
   {
    "code": "hoy",
    "label": "Hoy",
-   "date": "12 dic",
-   "mm": 0.0,
-   "prob": 19,
-   "gust": 36,
-   "wind_kmh": 12,
-   "wind_dir_deg": 64,
-   "wind_from": "ENE",
-   "rain_from_hour": null,
-   "rain_to_hour": null,
-   "peak_hour": null,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
-   "partial": true
-  },
-  {
-   "code": "d+1",
-   "label": "Domingo",
    "date": "13 dic",
    "mm": 29.8,
-   "prob": 86,
+   "prob": 87,
    "gust": 42,
    "wind_kmh": 13,
    "wind_dir_deg": 132,
@@ -64,17 +46,17 @@
    "cond": "Lluvia abundante",
    "state": "rain",
    "status": "Lluvia · pico 11 h",
-   "partial": false
+   "partial": true
   },
   {
-   "code": "d+2",
+   "code": "d+1",
    "label": "Lunes",
    "date": "14 dic",
    "mm": 0.6,
-   "prob": 41,
+   "prob": 45,
    "gust": 58,
    "wind_kmh": 18,
-   "wind_dir_deg": 188,
+   "wind_dir_deg": 187,
    "wind_from": "S",
    "rain_from_hour": 8,
    "rain_to_hour": 8,
@@ -85,7 +67,7 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Martes",
    "date": "15 dic",
    "mm": 0.0,
@@ -101,73 +83,86 @@
    "state": "dry",
    "status": "Seco",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Miércoles",
+   "date": "16 dic",
+   "mm": 0.0,
+   "prob": 0,
+   "gust": 44,
+   "wind_kmh": 12,
+   "wind_dir_deg": 51,
+   "wind_from": "NE",
+   "rain_from_hour": null,
+   "rain_to_hour": null,
+   "peak_hour": null,
+   "cond": "Sin lluvia",
+   "state": "dry",
+   "status": "Seco",
+   "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "23",
-   "mm": 0.0,
-   "prob": 19
-  },
-  {
    "hour": "00",
    "mm": 0.0,
-   "prob": 30
+   "prob": 16
   },
   {
    "hour": "01",
    "mm": 0.07,
-   "prob": 37
+   "prob": 23
   },
   {
    "hour": "02",
    "mm": 0.07,
-   "prob": 41
+   "prob": 30
   },
   {
    "hour": "03",
    "mm": 1.99,
-   "prob": 32
+   "prob": 24
   },
   {
    "hour": "04",
    "mm": 1.1,
-   "prob": 26
+   "prob": 24
   },
   {
    "hour": "05",
    "mm": 0.2,
-   "prob": 27
+   "prob": 31
   },
   {
    "hour": "06",
    "mm": 0.2,
-   "prob": 28
+   "prob": 37
   },
   {
    "hour": "07",
    "mm": 2.36,
-   "prob": 32
+   "prob": 40
   },
   {
    "hour": "08",
    "mm": 2.36,
-   "prob": 45
+   "prob": 50
   },
   {
    "hour": "09",
    "mm": 3.72,
-   "prob": 62
+   "prob": 65
   },
   {
    "hour": "10",
    "mm": 3.99,
-   "prob": 75
+   "prob": 76
   },
   {
    "hour": "11",
    "mm": 4.64,
-   "prob": 82
+   "prob": 83
   },
   {
    "hour": "12",
@@ -177,62 +172,60 @@
   {
    "hour": "13",
    "mm": 0.82,
-   "prob": 82
+   "prob": 83
   },
   {
    "hour": "14",
-   "mm": 2.91,
-   "prob": 79
+   "mm": 2.9,
+   "prob": 78
   },
   {
    "hour": "15",
    "mm": 1.05,
-   "prob": 70
+   "prob": 69
   },
   {
    "hour": "16",
    "mm": 0.09,
-   "prob": 59
+   "prob": 54
   },
   {
    "hour": "17",
    "mm": 0.0,
-   "prob": 51
+   "prob": 42
   },
   {
    "hour": "18",
    "mm": 0.0,
-   "prob": 44
+   "prob": 32
   },
   {
    "hour": "19",
    "mm": 0.0,
-   "prob": 31
+   "prob": 21
   },
   {
    "hour": "20",
    "mm": 0.0,
-   "prob": 17
+   "prob": 10
   },
   {
    "hour": "21",
    "mm": 0.0,
-   "prob": 7
+   "prob": 3
   },
   {
    "hour": "22",
    "mm": 0.01,
-   "prob": 5
+   "prob": 3
+  },
+  {
+   "hour": "23",
+   "mm": 0.01,
+   "prob": 8
   }
  ],
  "wind_hours": [
-  {
-   "hour": "23",
-   "wind_kmh": 12,
-   "gust_kmh": 36,
-   "wind_dir_deg": 64,
-   "wind_from": "ENE"
-  },
   {
    "hour": "00",
    "wind_kmh": 12,
@@ -393,6 +386,13 @@
    "gust_kmh": 33,
    "wind_dir_deg": 179,
    "wind_from": "S"
+  },
+  {
+   "hour": "23",
+   "wind_kmh": 12,
+   "gust_kmh": 29,
+   "wind_dir_deg": 178,
+   "wind_from": "S"
   }
  ],
  "neighbors": [
@@ -402,8 +402,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 8,
-   "wind_dir_deg": 91,
-   "wind_from": "E",
+   "wind_dir_deg": 107,
+   "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -413,7 +413,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 11,
-   "wind_dir_deg": 68,
+   "wind_dir_deg": 77,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -423,8 +423,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 63,
+   "wind_kmh": 11,
+   "wind_dir_deg": 70,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -434,17 +434,17 @@
   {
    "model": "ICON",
    "pct": 40.9,
-   "mae": 2.48
+   "mae": 2.58
   },
   {
    "model": "ECMWF",
    "pct": 35.6,
-   "mae": 2.92
+   "mae": 3.04
   },
   {
    "model": "GFS",
-   "pct": 23.5,
-   "mae": 4.68
+   "pct": 23.4,
+   "mae": 4.87
   }
  ],
  "shadow": [],
@@ -508,6 +508,11 @@
  "alerts": {
   "recent": [
    {
+    "time": "00:07",
+    "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
+    "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde las 00 h aprox. Lo marcan: ECMWF, GFS, ICON.\nSi podés, guardá el auto bajo techo."
+   },
+   {
     "time": "22:07",
     "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado",
     "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 14,3 mm hasta mañana a las 10 h (antes 7,7 mm).\nConfianza baja: los modelos no coinciden (entre 0,4 y 28,4 mm). Puede llover bastante menos.\nLo más intenso de 07 h a 10 h: cae de forma moderada (hasta 4,0 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▂ 0,6\n23 h  ▂ 0,6\n00 h  ▂ 0,6\n01 h  · 0,1\n02 h  · 0,1\n03 h  ▄ 2,0\n04 h  ▂ 0,9\n05 h  · 0,0\n06 h  · 0,0\n07 h  ▅ 2,7\n08 h  ▅ 2,7\n09 h  █ 4,0\n\nProbabilidad de lluvia: 90 %"
@@ -526,25 +531,20 @@
     "time": "10:37",
     "title": "🌧️ Miramar de Ansenuza: llueve desde las 10 h",
     "body": "🌧️ Miramar de Ansenuza: llueve desde las 10 h\nHasta las 16 h aprox. Total esperado: 8,3 mm.\nConfianza baja: los modelos no coinciden (entre 0,0 y 11,6 mm). Puede llover bastante menos.\nLo más intenso de 13 h a 15 h: cae de forma débil (hasta 2,4 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n10 h  ▆ 1,7\n11 h  ▂ 0,6\n12 h  ▂ 0,6\n13 h  ▆ 2,1\n14 h  █ 2,4\n15 h  ▃ 0,8\n\nProbabilidad de lluvia: 87 %"
-   },
-   {
-    "time": "05:07",
-    "title": "🧊 Riesgo de granizo alto en Miramar de Ansenuza",
-    "body": "🧊 Riesgo de granizo alto en Miramar de Ansenuza\nDesde las 09 h aprox. Lo marcan: ECMWF, GFS.\nSi podés, guardá el auto bajo techo."
    }
   ],
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "23:37",
+  "last_run_local": "00:07",
   "ok_24h": 1176,
   "total_24h": 1176
  },
  "track": {
   "days_running": 20,
-  "alerts_sent": 37,
+  "alerts_sent": 38,
   "best_model": "ICON",
-  "best_mae": 2.48
+  "best_mae": 2.58
  },
  "verify_daily": [
   {
@@ -591,10 +591,10 @@
   },
   {
    "date": "2026-12-01",
-   "fc_mm": 18.9,
+   "fc_mm": 19.0,
    "obs_mm": 27.3,
    "obs_source": "era5",
-   "err_mm": -8.4
+   "err_mm": -8.3
   },
   {
    "date": "2026-11-30",
@@ -605,13 +605,6 @@
   },
   {
    "date": "2026-11-29",
-   "fc_mm": 0.0,
-   "obs_mm": 0.0,
-   "obs_source": "era5",
-   "err_mm": 0.0
-  },
-  {
-   "date": "2026-11-28",
    "fc_mm": 0.0,
    "obs_mm": 0.0,
    "obs_source": "era5",

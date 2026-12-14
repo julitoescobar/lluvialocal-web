@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T00:07:38Z",
- "generated_local": "dom 13 dic · 21:07",
+ "generated_at": "2026-12-14T00:37:42Z",
+ "generated_local": "dom 13 dic · 21:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,9 +8,9 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 9,
+  "wind_kmh": 10,
   "gust_kmh": 17,
-  "wind_dir_deg": 161,
+  "wind_dir_deg": 149,
   "wind_from": "SSE"
  },
  "next12": {
@@ -401,8 +401,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 153,
+   "wind_kmh": 6,
+   "wind_dir_deg": 147,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -413,8 +413,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 7,
-   "wind_dir_deg": 199,
-   "wind_from": "SSO",
+   "wind_dir_deg": 185,
+   "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -423,10 +423,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 10,
-   "wind_dir_deg": 151,
-   "wind_from": "SSE",
-   "precip_mm": 0.0,
+   "wind_kmh": 11,
+   "wind_dir_deg": 132,
+   "wind_from": "SE",
+   "precip_mm": 0,
    "eta_min": null
   }
  ],
@@ -434,17 +434,17 @@
   {
    "model": "ICON",
    "pct": 40.9,
-   "mae": 2.58
+   "mae": 2.48
   },
   {
    "model": "ECMWF",
    "pct": 35.6,
-   "mae": 3.04
+   "mae": 2.92
   },
   {
    "model": "GFS",
-   "pct": 23.4,
-   "mae": 4.87
+   "pct": 23.5,
+   "mae": 4.68
   }
  ],
  "shadow": [],
@@ -508,6 +508,11 @@
  "alerts": {
   "recent": [
    {
+    "time": "21:37",
+    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
+    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 5,0 mm entre las 22 h de 07-12 y las 02 h de 08-12.\nCayeron 3,9 mm según tu pluviómetro (−1,1 mm).\n\nClavado."
+   },
+   {
     "time": "20:08",
     "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
     "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde mañana a las 04 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."
@@ -526,25 +531,20 @@
     "time": "15:07",
     "title": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado",
     "body": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado\nCorrección: a las 10:37 avisamos 7,8 mm hasta las 19 h.\nAhora se esperan 1,5 mm hasta las 18 h."
-   },
-   {
-    "time": "14:37",
-    "title": "🌤️ Dejó de llover en Balnearia",
-    "body": "🌤️ Dejó de llover en Balnearia\nLa lluvia que venía desde Balnearia se cortó."
    }
   ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "21:07",
+  "last_run_local": "21:37",
   "ok_24h": 1176,
   "total_24h": 1176
  },
  "track": {
   "days_running": 21,
-  "alerts_sent": 51,
+  "alerts_sent": 52,
   "best_model": "ICON",
-  "best_mae": 2.58
+  "best_mae": 2.48
  },
  "verify_daily": [
   {
@@ -553,6 +553,13 @@
    "obs_mm": 3.9,
    "obs_source": "manual",
    "err_mm": -1.0
+  },
+  {
+   "date": "2026-12-07",
+   "fc_mm": 0.0,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.0
   },
   {
    "date": "2026-12-06",

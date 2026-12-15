@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T00:07:38Z",
- "generated_local": "lun 14 dic · 21:07",
+ "generated_at": "2026-12-15T00:37:42Z",
+ "generated_local": "lun 14 dic · 21:37",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,8 +9,8 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 5,
-  "gust_kmh": 9,
-  "wind_dir_deg": 200,
+  "gust_kmh": 8,
+  "wind_dir_deg": 198,
   "wind_from": "SSW"
  },
  "next12": {
@@ -397,8 +397,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 7,
-   "wind_dir_deg": 201,
+   "wind_kmh": 6,
+   "wind_dir_deg": 198,
    "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
@@ -409,8 +409,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 8,
-   "wind_dir_deg": 193,
-   "wind_from": "SSO",
+   "wind_dir_deg": 190,
+   "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -420,8 +420,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 7,
-   "wind_dir_deg": 193,
-   "wind_from": "SSO",
+   "wind_dir_deg": 187,
+   "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -502,17 +502,11 @@
   }
  ],
  "alerts": {
-  "recent": [
-   {
-    "time": "21:37",
-    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
-    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 5,0 mm entre las 22 h de 07-12 y las 02 h de 08-12.\nCayeron 3,9 mm según tu pluviómetro (−1,1 mm).\n\nClavado."
-   }
-  ],
+  "recent": [],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "21:07",
+  "last_run_local": "21:37",
   "ok_24h": 1144,
   "total_24h": 1152
  },

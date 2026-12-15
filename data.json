@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T16:37:47Z",
- "generated_local": "mar 15 dic · 13:37",
+ "generated_at": "2026-12-15T17:07:41Z",
+ "generated_local": "mar 15 dic · 14:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,8 +10,8 @@
   "raining": false,
   "wind_kmh": 9,
   "gust_kmh": 22,
-  "wind_dir_deg": 190,
-  "wind_from": "S"
+  "wind_dir_deg": 193,
+  "wind_from": "SSW"
  },
  "next12": {
   "total_mm": 0.0,
@@ -32,10 +32,10 @@
    "date": "15 dic",
    "mm": 0.0,
    "prob": 0,
-   "gust": 24,
+   "gust": 23,
    "wind_kmh": 9,
-   "wind_dir_deg": 80,
-   "wind_from": "E",
+   "wind_dir_deg": 78,
+   "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
    "peak_hour": null,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "13",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "14",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "12",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "13",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
-  {
-   "hour": "13",
-   "wind_kmh": 9,
-   "gust_kmh": 24,
-   "wind_dir_deg": 212,
-   "wind_from": "SSO"
-  },
   {
    "hour": "14",
    "wind_kmh": 11,
@@ -389,6 +382,13 @@
    "gust_kmh": 33,
    "wind_dir_deg": 14,
    "wind_from": "NNE"
+  },
+  {
+   "hour": "13",
+   "wind_kmh": 17,
+   "gust_kmh": 34,
+   "wind_dir_deg": 20,
+   "wind_from": "NNE"
   }
  ],
  "neighbors": [
@@ -408,8 +408,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 182,
+   "wind_kmh": 8,
+   "wind_dir_deg": 180,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -420,7 +420,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 12,
-   "wind_dir_deg": 193,
+   "wind_dir_deg": 192,
    "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
@@ -506,7 +506,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "13:37",
+  "last_run_local": "14:07",
   "ok_24h": 1132,
   "total_24h": 1152
  },

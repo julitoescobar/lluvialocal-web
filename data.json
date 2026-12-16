@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T00:37:30Z",
- "generated_local": "mar 15 dic · 21:37",
+ "generated_at": "2026-12-16T01:07:49Z",
+ "generated_local": "mar 15 dic · 22:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,8 +10,8 @@
   "raining": false,
   "wind_kmh": 6,
   "gust_kmh": 12,
-  "wind_dir_deg": 44,
-  "wind_from": "NE"
+  "wind_dir_deg": 63,
+  "wind_from": "ENE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -32,10 +32,10 @@
    "date": "15 dic",
    "mm": 0.0,
    "prob": 0,
-   "gust": 17,
+   "gust": 19,
    "wind_kmh": 8,
-   "wind_dir_deg": 50,
-   "wind_from": "NE",
+   "wind_dir_deg": 58,
+   "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
    "peak_hour": null,
@@ -50,7 +50,7 @@
    "date": "16 dic",
    "mm": 0.0,
    "prob": 0,
-   "gust": 50,
+   "gust": 53,
    "wind_kmh": 14,
    "wind_dir_deg": 46,
    "wind_from": "NE",
@@ -68,7 +68,7 @@
    "date": "17 dic",
    "mm": 0.1,
    "prob": 30,
-   "gust": 52,
+   "gust": 53,
    "wind_kmh": 17,
    "wind_dir_deg": 35,
    "wind_from": "NE",
@@ -86,7 +86,7 @@
    "date": "18 dic",
    "mm": 17.7,
    "prob": 88,
-   "gust": 41,
+   "gust": 50,
    "wind_kmh": 12,
    "wind_dir_deg": 145,
    "wind_from": "SE",
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "21",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "22",
    "mm": 0.0,
@@ -219,62 +214,60 @@
    "hour": "20",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "21",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
   {
-   "hour": "21",
-   "wind_kmh": 8,
-   "gust_kmh": 14,
-   "wind_dir_deg": 36,
-   "wind_from": "NE"
-  },
-  {
    "hour": "22",
    "wind_kmh": 8,
-   "gust_kmh": 17,
-   "wind_dir_deg": 51,
+   "gust_kmh": 19,
+   "wind_dir_deg": 52,
    "wind_from": "NE"
   },
   {
    "hour": "23",
    "wind_kmh": 8,
-   "gust_kmh": 15,
-   "wind_dir_deg": 63,
+   "gust_kmh": 16,
+   "wind_dir_deg": 64,
    "wind_from": "ENE"
   },
   {
    "hour": "00",
    "wind_kmh": 8,
    "gust_kmh": 15,
-   "wind_dir_deg": 73,
+   "wind_dir_deg": 74,
    "wind_from": "ENE"
   },
   {
    "hour": "01",
    "wind_kmh": 8,
    "gust_kmh": 15,
-   "wind_dir_deg": 76,
+   "wind_dir_deg": 77,
    "wind_from": "ENE"
   },
   {
    "hour": "02",
    "wind_kmh": 9,
-   "gust_kmh": 23,
+   "gust_kmh": 16,
    "wind_dir_deg": 70,
    "wind_from": "ENE"
   },
   {
    "hour": "03",
    "wind_kmh": 9,
-   "gust_kmh": 20,
+   "gust_kmh": 23,
    "wind_dir_deg": 70,
    "wind_from": "ENE"
   },
   {
    "hour": "04",
-   "wind_kmh": 9,
-   "gust_kmh": 19,
+   "wind_kmh": 10,
+   "gust_kmh": 16,
    "wind_dir_deg": 69,
    "wind_from": "ENE"
   },
@@ -282,27 +275,27 @@
    "hour": "05",
    "wind_kmh": 10,
    "gust_kmh": 17,
-   "wind_dir_deg": 65,
+   "wind_dir_deg": 66,
    "wind_from": "ENE"
   },
   {
    "hour": "06",
    "wind_kmh": 10,
-   "gust_kmh": 27,
+   "gust_kmh": 19,
    "wind_dir_deg": 60,
    "wind_from": "ENE"
   },
   {
    "hour": "07",
    "wind_kmh": 10,
-   "gust_kmh": 28,
-   "wind_dir_deg": 50,
+   "gust_kmh": 22,
+   "wind_dir_deg": 51,
    "wind_from": "NE"
   },
   {
    "hour": "08",
    "wind_kmh": 12,
-   "gust_kmh": 26,
+   "gust_kmh": 28,
    "wind_dir_deg": 39,
    "wind_from": "NE"
   },
@@ -310,7 +303,7 @@
    "hour": "09",
    "wind_kmh": 15,
    "gust_kmh": 30,
-   "wind_dir_deg": 30,
+   "wind_dir_deg": 31,
    "wind_from": "NNE"
   },
   {
@@ -350,7 +343,7 @@
   },
   {
    "hour": "15",
-   "wind_kmh": 19,
+   "wind_kmh": 18,
    "gust_kmh": 37,
    "wind_dir_deg": 28,
    "wind_from": "NNE"
@@ -366,7 +359,7 @@
    "hour": "17",
    "wind_kmh": 18,
    "gust_kmh": 36,
-   "wind_dir_deg": 41,
+   "wind_dir_deg": 42,
    "wind_from": "NE"
   },
   {
@@ -379,16 +372,23 @@
   {
    "hour": "19",
    "wind_kmh": 16,
-   "gust_kmh": 30,
-   "wind_dir_deg": 53,
+   "gust_kmh": 31,
+   "wind_dir_deg": 54,
    "wind_from": "NE"
   },
   {
    "hour": "20",
    "wind_kmh": 14,
-   "gust_kmh": 30,
+   "gust_kmh": 38,
    "wind_dir_deg": 58,
    "wind_from": "ENE"
+  },
+  {
+   "hour": "21",
+   "wind_kmh": 15,
+   "gust_kmh": 48,
+   "wind_dir_deg": 56,
+   "wind_from": "NE"
   }
  ],
  "neighbors": [
@@ -398,8 +398,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 5,
-   "wind_dir_deg": 42,
-   "wind_from": "NE",
+   "wind_dir_deg": 68,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -409,7 +409,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 7,
-   "wind_dir_deg": 21,
+   "wind_dir_deg": 26,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -419,7 +419,7 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 7,
+   "wind_kmh": 8,
    "wind_dir_deg": 83,
    "wind_from": "E",
    "precip_mm": 0,
@@ -429,21 +429,31 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 43.1,
-   "mae": 1.64
+   "pct": 41.3,
+   "mae": 1.85
   },
   {
    "model": "ECMWF",
-   "pct": 32.3,
-   "mae": 2.36
+   "pct": 33.3,
+   "mae": 2.41
   },
   {
    "model": "GFS",
-   "pct": 24.6,
-   "mae": 3.26
+   "pct": 25.4,
+   "mae": 3.31
   }
  ],
- "shadow": [],
+ "shadow": [
+  {
+   "model": "weathernext3",
+   "label": "WN3",
+   "n": 4,
+   "mae_mm": 11.48,
+   "bias_mm": 11.48,
+   "lead_day": 1,
+   "window_days": 30
+  }
+ ],
  "photos": [
   {
    "key": "laguna",
@@ -502,21 +512,34 @@
   }
  ],
  "alerts": {
-  "recent": [],
+  "recent": [
+   {
+    "time": "22:07",
+    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
+    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 11,2 mm entre las 18 h de 08-12 y las 11 h de 09-12.\nCayeron 11,1 mm según tu pluviómetro (−0,1 mm).\n\nClavado."
+   }
+  ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "21:37",
-  "ok_24h": 1164,
-  "total_24h": 1184
+  "last_run_local": "22:07",
+  "ok_24h": 1156,
+  "total_24h": 1176
  },
  "track": {
   "days_running": 23,
-  "alerts_sent": 52,
+  "alerts_sent": 53,
   "best_model": "ICON",
-  "best_mae": 1.64
+  "best_mae": 1.85
  },
  "verify_daily": [
+  {
+   "date": "2026-12-09",
+   "fc_mm": 13.3,
+   "obs_mm": 7.2,
+   "obs_source": "era5",
+   "err_mm": 6.1
+  },
   {
    "date": "2026-12-08",
    "fc_mm": 2.9,

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T02:37:43Z",
- "generated_local": "mar 15 dic · 23:37",
+ "generated_at": "2026-12-16T03:07:37Z",
+ "generated_local": "mié 16 dic · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,8 +8,8 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 9,
-  "gust_kmh": 15,
+  "wind_kmh": 10,
+  "gust_kmh": 16,
   "wind_dir_deg": 49,
   "wind_from": "NE"
  },
@@ -29,24 +29,6 @@
   {
    "code": "hoy",
    "label": "Hoy",
-   "date": "15 dic",
-   "mm": 0.0,
-   "prob": 0,
-   "gust": 16,
-   "wind_kmh": 8,
-   "wind_dir_deg": 57,
-   "wind_from": "ENE",
-   "rain_from_hour": null,
-   "rain_to_hour": null,
-   "peak_hour": null,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
-   "partial": true
-  },
-  {
-   "code": "d+1",
-   "label": "Miércoles",
    "date": "16 dic",
    "mm": 0.0,
    "prob": 0,
@@ -60,14 +42,14 @@
    "cond": "Sin lluvia",
    "state": "dry",
    "status": "Seco",
-   "partial": false
+   "partial": true
   },
   {
-   "code": "d+2",
+   "code": "d+1",
    "label": "Jueves",
    "date": "17 dic",
    "mm": 0.3,
-   "prob": 30,
+   "prob": 29,
    "gust": 53,
    "wind_kmh": 17,
    "wind_dir_deg": 35,
@@ -81,7 +63,7 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Viernes",
    "date": "18 dic",
    "mm": 23.9,
@@ -97,14 +79,27 @@
    "state": "rain",
    "status": "Lluvia · pico 08 h",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Sábado",
+   "date": "19 dic",
+   "mm": 0.4,
+   "prob": 26,
+   "gust": 46,
+   "wind_kmh": 11,
+   "wind_dir_deg": 113,
+   "wind_from": "ESE",
+   "rain_from_hour": null,
+   "rain_to_hour": null,
+   "peak_hour": null,
+   "cond": "Lluvia posible",
+   "state": "maybe",
+   "status": "Posible",
+   "partial": false
   }
  ],
  "hourly": [
-  {
-   "hour": "23",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "00",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "22",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
-  {
-   "hour": "23",
-   "wind_kmh": 8,
-   "gust_kmh": 16,
-   "wind_dir_deg": 57,
-   "wind_from": "ENE"
-  },
   {
    "hour": "00",
    "wind_kmh": 7,
@@ -389,6 +382,13 @@
    "gust_kmh": 53,
    "wind_dir_deg": 48,
    "wind_from": "NE"
+  },
+  {
+   "hour": "23",
+   "wind_kmh": 16,
+   "gust_kmh": 51,
+   "wind_dir_deg": 49,
+   "wind_from": "NE"
   }
  ],
  "neighbors": [
@@ -398,7 +398,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 7,
-   "wind_dir_deg": 83,
+   "wind_dir_deg": 84,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -409,8 +409,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 8,
-   "wind_dir_deg": 52,
-   "wind_from": "NE",
+   "wind_dir_deg": 57,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -420,7 +420,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 8,
-   "wind_dir_deg": 73,
+   "wind_dir_deg": 74,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -430,17 +430,17 @@
   {
    "model": "ICON",
    "pct": 41.3,
-   "mae": 1.85
+   "mae": 1.92
   },
   {
    "model": "ECMWF",
    "pct": 33.3,
-   "mae": 2.41
+   "mae": 2.51
   },
   {
    "model": "GFS",
    "pct": 25.4,
-   "mae": 3.31
+   "mae": 3.44
   }
  ],
  "shadow": [
@@ -522,7 +522,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "23:37",
+  "last_run_local": "00:07",
   "ok_24h": 1156,
   "total_24h": 1176
  },
@@ -530,7 +530,7 @@
   "days_running": 23,
   "alerts_sent": 53,
   "best_model": "ICON",
-  "best_mae": 1.85
+  "best_mae": 1.92
  },
  "verify_daily": [
   {
@@ -542,10 +542,10 @@
   },
   {
    "date": "2026-12-08",
-   "fc_mm": 2.9,
+   "fc_mm": 2.2,
    "obs_mm": 3.9,
    "obs_source": "manual",
-   "err_mm": -1.0
+   "err_mm": -1.7
   },
   {
    "date": "2026-12-07",
@@ -556,17 +556,17 @@
   },
   {
    "date": "2026-12-06",
-   "fc_mm": 1.2,
+   "fc_mm": 1.0,
    "obs_mm": 0.0,
    "obs_source": "era5",
-   "err_mm": 1.2
+   "err_mm": 1.0
   },
   {
    "date": "2026-12-05",
-   "fc_mm": 2.2,
+   "fc_mm": 2.9,
    "obs_mm": 0.0,
    "obs_source": "era5",
-   "err_mm": 2.2
+   "err_mm": 2.9
   },
   {
    "date": "2026-12-04",
@@ -588,13 +588,6 @@
    "obs_mm": 0.0,
    "obs_source": "era5",
    "err_mm": 0.0
-  },
-  {
-   "date": "2026-12-01",
-   "fc_mm": 18.5,
-   "obs_mm": 27.3,
-   "obs_source": "era5",
-   "err_mm": -8.8
   }
  ]
 }

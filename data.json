@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T00:37:40Z",
- "generated_local": "mié 16 dic · 21:37",
+ "generated_at": "2026-12-17T01:07:45Z",
+ "generated_local": "mié 16 dic · 22:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,8 +9,8 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 15,
-  "gust_kmh": 23,
-  "wind_dir_deg": 65,
+  "gust_kmh": 24,
+  "wind_dir_deg": 64,
   "wind_from": "ENE"
  },
  "next12": {
@@ -20,7 +20,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: viernes 18 dic, 10,7 mm (92 %)."
+  "sub": "Próxima lluvia: viernes 18 dic, 10,6 mm (92 %)."
  },
  "scene": "clear",
  "night": true,
@@ -34,7 +34,7 @@
    "prob": 1,
    "gust": 40,
    "wind_kmh": 14,
-   "wind_dir_deg": 59,
+   "wind_dir_deg": 57,
    "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -66,7 +66,7 @@
    "code": "d+2",
    "label": "Viernes",
    "date": "18 dic",
-   "mm": 10.7,
+   "mm": 10.6,
    "prob": 92,
    "gust": 48,
    "wind_kmh": 14,
@@ -84,8 +84,8 @@
    "code": "d+3",
    "label": "Sábado",
    "date": "19 dic",
-   "mm": 3.0,
-   "prob": 20,
+   "mm": 2.9,
+   "prob": 19,
    "gust": 37,
    "wind_kmh": 11,
    "wind_dir_deg": 120,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "21",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "22",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "20",
    "mm": 0.0,
    "prob": 4
+  },
+  {
+   "hour": "21",
+   "mm": 0.0,
+   "prob": 4
   }
  ],
  "wind_hours": [
-  {
-   "hour": "21",
-   "wind_kmh": 13,
-   "gust_kmh": 36,
-   "wind_dir_deg": 63,
-   "wind_from": "ENE"
-  },
   {
    "hour": "22",
    "wind_kmh": 14,
@@ -389,6 +382,13 @@
    "gust_kmh": 44,
    "wind_dir_deg": 64,
    "wind_from": "ENE"
+  },
+  {
+   "hour": "21",
+   "wind_kmh": 14,
+   "gust_kmh": 35,
+   "wind_dir_deg": 64,
+   "wind_from": "ENE"
   }
  ],
  "neighbors": [
@@ -397,8 +397,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 11,
-   "wind_dir_deg": 74,
+   "wind_kmh": 12,
+   "wind_dir_deg": 65,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -408,8 +408,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 13,
-   "wind_dir_deg": 64,
+   "wind_kmh": 14,
+   "wind_dir_deg": 58,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -419,9 +419,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 10,
-   "wind_dir_deg": 81,
-   "wind_from": "E",
+   "wind_kmh": 11,
+   "wind_dir_deg": 73,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -429,27 +429,27 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 41.3,
-   "mae": 1.92
+   "pct": 41.2,
+   "mae": 1.85
   },
   {
    "model": "ECMWF",
    "pct": 33.3,
-   "mae": 2.51
+   "mae": 2.41
   },
   {
    "model": "GFS",
    "pct": 25.4,
-   "mae": 3.44
+   "mae": 3.31
   }
  ],
  "shadow": [
   {
    "model": "weathernext3",
    "label": "WN3",
-   "n": 4,
-   "mae_mm": 11.48,
-   "bias_mm": 11.48,
+   "n": 8,
+   "mae_mm": 5.74,
+   "bias_mm": 5.74,
    "lead_day": 1,
    "window_days": 30
   }
@@ -522,7 +522,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "21:37",
+  "last_run_local": "22:07",
   "ok_24h": 1200,
   "total_24h": 1200
  },
@@ -530,9 +530,16 @@
   "days_running": 24,
   "alerts_sent": 53,
   "best_model": "ICON",
-  "best_mae": 1.92
+  "best_mae": 1.85
  },
  "verify_daily": [
+  {
+   "date": "2026-12-10",
+   "fc_mm": 0.1,
+   "obs_mm": 0.1,
+   "obs_source": "era5",
+   "err_mm": -0.1
+  },
   {
    "date": "2026-12-09",
    "fc_mm": 13.3,

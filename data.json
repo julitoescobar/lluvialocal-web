@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T15:38:09Z",
- "generated_local": "jue 17 dic · 12:38",
+ "generated_at": "2026-12-17T16:07:57Z",
+ "generated_local": "jue 17 dic · 13:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,9 +8,9 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 19,
-  "gust_kmh": 36,
-  "wind_dir_deg": 36,
+  "wind_kmh": 20,
+  "gust_kmh": 37,
+  "wind_dir_deg": 37,
   "wind_from": "NE"
  },
  "next12": {
@@ -20,7 +20,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: viernes 18 dic, 16,9 mm (83 %)."
+  "sub": "Próxima lluvia: viernes 18 dic, 16,9 mm (86 %)."
  },
  "scene": "clear",
  "night": false,
@@ -31,10 +31,10 @@
    "label": "Hoy",
    "date": "17 dic",
    "mm": 0.0,
-   "prob": 9,
+   "prob": 8,
    "gust": 42,
-   "wind_kmh": 18,
-   "wind_dir_deg": 42,
+   "wind_kmh": 17,
+   "wind_dir_deg": 44,
    "wind_from": "NE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -49,7 +49,7 @@
    "label": "Viernes",
    "date": "18 dic",
    "mm": 16.9,
-   "prob": 83,
+   "prob": 86,
    "gust": 46,
    "wind_kmh": 13,
    "wind_dir_deg": 138,
@@ -101,11 +101,6 @@
  ],
  "hourly": [
   {
-   "hour": "12",
-   "mm": 0.0,
-   "prob": 2
-  },
-  {
    "hour": "13",
    "mm": 0.0,
    "prob": 2
@@ -118,7 +113,7 @@
   {
    "hour": "15",
    "mm": 0.0,
-   "prob": 1
+   "prob": 3
   },
   {
    "hour": "16",
@@ -158,42 +153,42 @@
   {
    "hour": "23",
    "mm": 0.0,
-   "prob": 9
+   "prob": 8
   },
   {
    "hour": "00",
    "mm": 0.0,
-   "prob": 15
+   "prob": 11
   },
   {
    "hour": "01",
    "mm": 0.47,
-   "prob": 22
+   "prob": 20
   },
   {
    "hour": "02",
    "mm": 1.03,
-   "prob": 29
+   "prob": 31
   },
   {
    "hour": "03",
    "mm": 0.52,
-   "prob": 43
+   "prob": 41
   },
   {
    "hour": "04",
    "mm": 0.72,
-   "prob": 53
+   "prob": 51
   },
   {
    "hour": "05",
    "mm": 0.72,
-   "prob": 62
+   "prob": 58
   },
   {
    "hour": "06",
    "mm": 0.67,
-   "prob": 69
+   "prob": 68
   },
   {
    "hour": "07",
@@ -208,27 +203,25 @@
   {
    "hour": "09",
    "mm": 1.13,
-   "prob": 83
+   "prob": 76
   },
   {
    "hour": "10",
    "mm": 0.38,
-   "prob": 82
+   "prob": 80
   },
   {
    "hour": "11",
    "mm": 0.86,
-   "prob": 76
+   "prob": 73
+  },
+  {
+   "hour": "12",
+   "mm": 1.86,
+   "prob": 83
   }
  ],
  "wind_hours": [
-  {
-   "hour": "12",
-   "wind_kmh": 21,
-   "gust_kmh": 37,
-   "wind_dir_deg": 21,
-   "wind_from": "NNE"
-  },
   {
    "hour": "13",
    "wind_kmh": 22,
@@ -389,6 +382,13 @@
    "gust_kmh": 22,
    "wind_dir_deg": 157,
    "wind_from": "SSE"
+  },
+  {
+   "hour": "12",
+   "wind_kmh": 15,
+   "gust_kmh": 33,
+   "wind_dir_deg": 153,
+   "wind_from": "SSE"
   }
  ],
  "neighbors": [
@@ -397,8 +397,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 18,
-   "wind_dir_deg": 20,
+   "wind_kmh": 19,
+   "wind_dir_deg": 23,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -408,9 +408,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 18,
-   "wind_dir_deg": 33,
-   "wind_from": "NNE",
+   "wind_kmh": 19,
+   "wind_dir_deg": 34,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -419,8 +419,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 20,
-   "wind_dir_deg": 17,
+   "wind_kmh": 21,
+   "wind_dir_deg": 18,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -512,17 +512,23 @@
   }
  ],
  "alerts": {
-  "recent": [],
+  "recent": [
+   {
+    "time": "13:07",
+    "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
+    "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde mañana a las 00 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."
+   }
+  ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "12:37",
+  "last_run_local": "13:07",
   "ok_24h": 1248,
   "total_24h": 1248
  },
  "track": {
   "days_running": 25,
-  "alerts_sent": 53,
+  "alerts_sent": 54,
   "best_model": "ICON",
   "best_mae": 1.8
  },

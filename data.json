@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T08:37:48Z",
- "generated_local": "sáb 19 dic · 05:37",
+ "generated_at": "2026-12-19T09:08:17Z",
+ "generated_local": "sáb 19 dic · 06:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,8 +8,8 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 7,
-  "gust_kmh": 12,
+  "wind_kmh": 8,
+  "gust_kmh": 13,
   "wind_dir_deg": 170,
   "wind_from": "S"
  },
@@ -34,7 +34,7 @@
    "prob": 11,
    "gust": 38,
    "wind_kmh": 10,
-   "wind_dir_deg": 77,
+   "wind_dir_deg": 71,
    "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -100,11 +100,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "05",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "06",
    "mm": 0.0,
@@ -219,16 +214,14 @@
    "hour": "04",
    "mm": 0.03,
    "prob": 12
+  },
+  {
+   "hour": "05",
+   "mm": 0.0,
+   "prob": 12
   }
  ],
  "wind_hours": [
-  {
-   "hour": "05",
-   "wind_kmh": 7,
-   "gust_kmh": 12,
-   "wind_dir_deg": 165,
-   "wind_from": "SSE"
-  },
   {
    "hour": "06",
    "wind_kmh": 7,
@@ -389,6 +382,13 @@
    "gust_kmh": 50,
    "wind_dir_deg": 159,
    "wind_from": "SSE"
+  },
+  {
+   "hour": "05",
+   "wind_kmh": 13,
+   "gust_kmh": 40,
+   "wind_dir_deg": 139,
+   "wind_from": "SE"
   }
  ],
  "neighbors": [
@@ -397,7 +397,7 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 4,
+   "wind_kmh": 5,
    "wind_dir_deg": 178,
    "wind_from": "S",
    "precip_mm": 0,
@@ -408,9 +408,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 5,
-   "wind_dir_deg": 190,
-   "wind_from": "S",
+   "wind_kmh": 6,
+   "wind_dir_deg": 193,
+   "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -420,7 +420,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 5,
-   "wind_dir_deg": 160,
+   "wind_dir_deg": 165,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -522,22 +522,12 @@
     "time": "10:07",
     "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado",
     "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 12,3 mm hasta las 22 h (antes 13,6 mm).\nConfianza media: los modelos dan entre 9,3 y 17,6 mm.\nLo más intenso a las 18 h: cae de forma moderada (hasta 2,9 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n10 h  ▂ 0,5\n11 h  ▁ 0,3\n12 h  ▂ 0,6\n13 h  ▂ 0,5\n14 h  ▂ 0,8\n15 h  ▃ 1,1\n16 h  ▄ 1,4\n17 h  ▄ 1,7\n18 h  █ 2,9\n19 h  ▂ 0,7\n20 h  ▃ 1,0\n21 h  ▂ 0,8\n\nProbabilidad de lluvia: 100 %"
-   },
-   {
-    "time": "06:07",
-    "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado",
-    "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 13,6 mm hasta las 18 h (antes 6,3 mm).\nConfianza baja: los modelos no coinciden (entre 9,2 y 19,3 mm). Puede llover bastante menos.\nLo más intenso a las 17 h: cae de forma débil (hasta 2,1 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n06 h  ▃ 0,8\n07 h  ▄ 1,1\n08 h  ▃ 0,7\n09 h  ▂ 0,5\n10 h  ▅ 1,5\n11 h  ▅ 1,5\n12 h  ▇ 1,9\n13 h  ▆ 1,7\n14 h  ▁ 0,3\n15 h  ▂ 0,4\n16 h  ▄ 1,1\n17 h  █ 2,1\n\nProbabilidad de lluvia: 100 %"
-   },
-   {
-    "time": "05:37",
-    "title": "🌤️ Dejó de llover en Balnearia",
-    "body": "🌤️ Dejó de llover en Balnearia\nLa lluvia que venía desde Balnearia se cortó."
    }
   ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "05:37",
+  "last_run_local": "06:08",
   "ok_24h": 1224,
   "total_24h": 1224
  },

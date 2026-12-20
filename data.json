@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T02:37:56Z",
- "generated_local": "sáb 19 dic · 23:37",
+ "generated_at": "2026-12-20T03:07:48Z",
+ "generated_local": "dom 20 dic · 00:07",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 9,
-  "gust_kmh": 18,
+  "wind_kmh": 8,
+  "gust_kmh": 17,
   "temp_c": 25,
-  "wind_dir_deg": 144,
+  "wind_dir_deg": 138,
   "wind_from": "SE"
  },
  "next12": {
@@ -21,7 +21,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: el martes 22 dic casi todo el día · 63 % · ~12,3 mm."
+  "sub": "Próxima lluvia: el martes 22 dic casi todo el día · 63 % · ~13,1 mm."
  },
  "scene": "clear",
  "night": true,
@@ -31,15 +31,15 @@
    "code": "hoy",
    "label": "Hoy",
    "short": "Hoy",
-   "tmin": 25,
-   "tmax": 25,
-   "date": "19 dic",
-   "mm": 0.0,
-   "prob": 10,
-   "gust": 18,
+   "tmin": 22,
+   "tmax": 33,
+   "date": "20 dic",
+   "mm": 0.1,
+   "prob": 9,
+   "gust": 27,
    "wind_kmh": 9,
-   "wind_dir_deg": 163,
-   "wind_from": "SSE",
+   "wind_dir_deg": 94,
+   "wind_from": "E",
    "rain_from_hour": null,
    "rain_to_hour": null,
    "peak_hour": null,
@@ -50,34 +50,13 @@
   },
   {
    "code": "d+1",
-   "label": "Domingo",
-   "short": "Mañana",
-   "tmin": 22,
-   "tmax": 33,
-   "date": "20 dic",
-   "mm": 0.1,
-   "prob": 10,
-   "gust": 27,
-   "wind_kmh": 9,
-   "wind_dir_deg": 93,
-   "wind_from": "E",
-   "rain_from_hour": null,
-   "rain_to_hour": null,
-   "peak_hour": null,
-   "cond": "Sin lluvia",
-   "state": "dry",
-   "status": "Seco",
-   "partial": false
-  },
-  {
-   "code": "d+2",
    "label": "Lunes",
-   "short": "Lunes",
+   "short": "Mañana",
    "tmin": 26,
    "tmax": 35,
    "date": "21 dic",
-   "mm": 0.4,
-   "prob": 31,
+   "mm": 0.6,
+   "prob": 36,
    "gust": 50,
    "wind_kmh": 16,
    "wind_dir_deg": 41,
@@ -91,13 +70,13 @@
    "partial": false
   },
   {
-   "code": "d+3",
+   "code": "d+2",
    "label": "Martes",
    "short": "Martes",
    "tmin": 25,
    "tmax": 34,
    "date": "22 dic",
-   "mm": 12.3,
+   "mm": 13.1,
    "prob": 63,
    "gust": 48,
    "wind_kmh": 14,
@@ -110,28 +89,44 @@
    "state": "rain",
    "status": "Lluvia · pico 00 h",
    "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Miércoles",
+   "short": "Miércoles",
+   "tmin": 24,
+   "tmax": 34,
+   "date": "23 dic",
+   "mm": 5.2,
+   "prob": 60,
+   "gust": 36,
+   "wind_kmh": 15,
+   "wind_dir_deg": 144,
+   "wind_from": "SE",
+   "rain_from_hour": 0,
+   "rain_to_hour": 4,
+   "peak_hour": 1,
+   "cond": "Lluvia moderada",
+   "state": "rain",
+   "status": "Lluvia · pico 01 h",
+   "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "23",
-   "mm": 0.0,
-   "prob": 10
-  },
-  {
    "hour": "00",
    "mm": 0.0,
-   "prob": 9
+   "prob": 6
   },
   {
    "hour": "01",
    "mm": 0.03,
-   "prob": 8
+   "prob": 5
   },
   {
    "hour": "02",
    "mm": 0.03,
-   "prob": 5
+   "prob": 4
   },
   {
    "hour": "03",
@@ -151,12 +146,12 @@
   {
    "hour": "06",
    "mm": 0.0,
-   "prob": 0
+   "prob": 1
   },
   {
    "hour": "07",
    "mm": 0.0,
-   "prob": 0
+   "prob": 1
   },
   {
    "hour": "08",
@@ -232,16 +227,14 @@
    "hour": "22",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
-  {
-   "hour": "23",
-   "wind_kmh": 8,
-   "gust_kmh": 18,
-   "wind_dir_deg": 168,
-   "wind_from": "SSE"
-  },
   {
    "hour": "00",
    "wind_kmh": 7,
@@ -402,6 +395,13 @@
    "gust_kmh": 24,
    "wind_dir_deg": 100,
    "wind_from": "E"
+  },
+  {
+   "hour": "23",
+   "wind_kmh": 9,
+   "gust_kmh": 27,
+   "wind_dir_deg": 94,
+   "wind_from": "E"
   }
  ],
  "neighbors": [
@@ -410,8 +410,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 8,
-   "wind_dir_deg": 142,
+   "wind_kmh": 6,
+   "wind_dir_deg": 134,
    "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
@@ -421,8 +421,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 7,
-   "wind_dir_deg": 155,
+   "wind_kmh": 6,
+   "wind_dir_deg": 152,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -433,7 +433,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 8,
-   "wind_dir_deg": 145,
+   "wind_dir_deg": 132,
    "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
@@ -442,22 +442,22 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 33.2,
-   "mae": 1.98
+   "pct": 33.0,
+   "mae": 2.05
   },
   {
    "model": "GFS",
-   "pct": 31.2,
-   "mae": 2.13
+   "pct": 31.1,
+   "mae": 2.21
   },
   {
    "model": "ECMWF",
    "pct": 21.3,
-   "mae": 3.36
+   "mae": 3.45
   },
   {
    "model": "WEATHERNEXT3",
-   "pct": 14.3,
+   "pct": 14.6,
    "mae": 5.25
   }
  ],
@@ -543,15 +543,15 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "23:37",
-  "ok_24h": 1351,
-  "total_24h": 1351
+  "last_run_local": "00:07",
+  "ok_24h": 1352,
+  "total_24h": 1352
  },
  "track": {
   "days_running": 27,
   "alerts_sent": 66,
   "best_model": "ICON",
-  "best_mae": 1.98
+  "best_mae": 2.05
  },
  "verify_daily": [
   {
@@ -570,10 +570,10 @@
   },
   {
    "date": "2026-12-11",
-   "fc_mm": 0.8,
+   "fc_mm": 0.9,
    "obs_mm": 0.7,
    "obs_source": "era5",
-   "err_mm": 0.1
+   "err_mm": 0.2
   },
   {
    "date": "2026-12-10",
@@ -591,10 +591,10 @@
   },
   {
    "date": "2026-12-08",
-   "fc_mm": 1.9,
+   "fc_mm": 1.5,
    "obs_mm": 3.9,
    "obs_source": "manual",
-   "err_mm": -2.0
+   "err_mm": -2.4
   },
   {
    "date": "2026-12-07",
@@ -609,13 +609,6 @@
    "obs_mm": 0.0,
    "obs_source": "era5",
    "err_mm": 1.1
-  },
-  {
-   "date": "2026-12-05",
-   "fc_mm": 2.9,
-   "obs_mm": 0.0,
-   "obs_source": "era5",
-   "err_mm": 2.9
   }
  ]
 }

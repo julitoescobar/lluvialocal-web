@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T00:38:17Z",
- "generated_local": "sáb 19 dic · 21:38",
+ "generated_at": "2026-12-20T00:55:33Z",
+ "generated_local": "sáb 19 dic · 21:55",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -10,7 +10,7 @@
   "raining": false,
   "wind_kmh": 11,
   "gust_kmh": 20,
-  "wind_dir_deg": 160,
+  "wind_dir_deg": 164,
   "wind_from": "SSE"
  },
  "next12": {
@@ -397,8 +397,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 176,
+   "wind_kmh": 6,
+   "wind_dir_deg": 175,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -408,8 +408,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 7,
-   "wind_dir_deg": 171,
+   "wind_kmh": 8,
+   "wind_dir_deg": 172,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -419,7 +419,7 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 9,
+   "wind_kmh": 10,
    "wind_dir_deg": 169,
    "wind_from": "S",
    "precip_mm": 0,
@@ -512,17 +512,33 @@
   }
  ],
  "alerts": {
-  "recent": [],
+  "recent": [
+   {
+    "time": "21:55",
+    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
+    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 39,1 mm entre las 20 h de 12-12 y las 10 h de 13-12.\nCayeron 27,3 mm según ERA5 (−11,8 mm).\n\nNos pasamos por 11,8 mm.\n\nSi lo mediste, cargá: /lluvia <mm> 2026-12-13"
+   },
+   {
+    "time": "21:55",
+    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
+    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 7,8 mm entre las 10 y las 15 h de 13-12.\nCayeron 27,1 mm según ERA5 (+19,3 mm).\n\nNos quedamos cortos por 19,3 mm.\n\nSi lo mediste, cargá: /lluvia <mm> 2026-12-13"
+   },
+   {
+    "time": "21:55",
+    "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
+    "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 8,3 mm entre las 10 y las 15 h de 12-12.\nCayeron 0,2 mm según ERA5 (−8,1 mm).\n\nFalsa alarma: avisamos lluvia y casi no llovió.\n\nSi lo mediste, cargá: /lluvia <mm> 2026-12-12"
+   }
+  ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "21:37",
-  "ok_24h": 1272,
-  "total_24h": 1272
+  "last_run_local": "21:54",
+  "ok_24h": 1297,
+  "total_24h": 1297
  },
  "track": {
   "days_running": 27,
-  "alerts_sent": 63,
+  "alerts_sent": 66,
   "best_model": "ICON",
   "best_mae": 1.98
  },

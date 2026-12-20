@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T16:08:11Z",
- "generated_local": "dom 20 dic · 13:08",
+ "generated_at": "2026-12-20T16:38:18Z",
+ "generated_local": "dom 20 dic · 13:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,11 +8,11 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 5,
+  "wind_kmh": 6,
   "gust_kmh": 17,
   "temp_c": 31,
-  "wind_dir_deg": 64,
-  "wind_from": "ENE"
+  "wind_dir_deg": 55,
+  "wind_from": "NE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -411,8 +411,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 4,
-   "wind_dir_deg": 61,
-   "wind_from": "ENE",
+   "wind_dir_deg": 55,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -422,8 +422,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 6,
-   "wind_dir_deg": 70,
-   "wind_from": "ENE",
+   "wind_dir_deg": 56,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -432,8 +432,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 5,
-   "wind_dir_deg": 42,
+   "wind_kmh": 6,
+   "wind_dir_deg": 41,
    "wind_from": "NE",
    "precip_mm": 0.0,
    "eta_min": null
@@ -543,9 +543,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "13:08",
-  "ok_24h": 1437,
-  "total_24h": 1437
+  "last_run_local": "13:38",
+  "ok_24h": 1452,
+  "total_24h": 1452
  },
  "track": {
   "days_running": 28,
@@ -886,7 +886,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "20/12 12:00",
+    "time_local": "20/12 13:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 46,
@@ -921,8 +921,8 @@
     "name": "Villa San Martín",
     "place": "Río Dulce · Loreto",
     "available": true,
-    "level_m": 3.53,
-    "time_local": "20/12 08:00",
+    "level_m": 3.55,
+    "time_local": "20/12 12:00",
     "stale": false,
     "delta_24h_cm": 13,
     "delta_7d_cm": 56,
@@ -933,8 +933,8 @@
     "name": "Paso de los Oscares",
     "place": "Río Dulce · bañados",
     "available": true,
-    "level_m": 2.39,
-    "time_local": "20/12 08:00",
+    "level_m": 2.37,
+    "time_local": "20/12 12:00",
     "stale": false,
     "delta_24h_cm": 2,
     "delta_7d_cm": -64,
@@ -946,7 +946,7 @@
     "place": "Río Dulce · última antes de la laguna",
     "available": true,
     "level_m": 7.62,
-    "time_local": "19/12 16:00",
+    "time_local": "20/12 04:00",
     "stale": false,
     "delta_24h_cm": 1,
     "delta_7d_cm": 0,
@@ -974,9 +974,9 @@
     "mm_24h": 0.2,
     "mm_7d": 2.0,
     "mm_30d": 46.0,
-    "since_local": "20/11 13:10",
+    "since_local": "20/11 13:40",
     "partial_30d": false,
-    "time_local": "20/12 13:00"
+    "time_local": "20/12 13:20"
    },
    {
     "code": 220274,
@@ -986,9 +986,9 @@
     "mm_24h": 0.0,
     "mm_7d": 5.6,
     "mm_30d": 47.6,
-    "since_local": "20/11 13:10",
+    "since_local": "20/11 13:40",
     "partial_30d": false,
-    "time_local": "20/12 13:00"
+    "time_local": "20/12 13:30"
    },
    {
     "code": 10802,
@@ -1000,7 +1000,7 @@
     "mm_30d": 18.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "20/12 12:00"
+    "time_local": "20/12 13:00"
    },
    {
     "code": 220231,
@@ -1010,9 +1010,9 @@
     "mm_24h": 0.0,
     "mm_7d": 2.8,
     "mm_30d": 47.0,
-    "since_local": "20/11 13:10",
+    "since_local": "20/11 13:40",
     "partial_30d": false,
-    "time_local": "20/12 13:00"
+    "time_local": "20/12 13:30"
    }
   ],
   "basin": {

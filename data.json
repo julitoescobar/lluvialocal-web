@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T02:09:06Z",
- "generated_local": "sáb 19 dic · 23:09",
+ "generated_at": "2026-12-20T02:24:30Z",
+ "generated_local": "sáb 19 dic · 23:24",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,9 +9,10 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 10,
-  "gust_kmh": 19,
-  "wind_dir_deg": 147,
-  "wind_from": "SSE"
+  "gust_kmh": 18,
+  "temp_c": 25,
+  "wind_dir_deg": 146,
+  "wind_from": "SE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -20,7 +21,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: martes 22 dic, 12,3 mm (63 %)."
+  "sub": "Próxima lluvia: el martes 22 dic casi todo el día · 63 % · ~12,3 mm."
  },
  "scene": "clear",
  "night": true,
@@ -29,6 +30,9 @@
   {
    "code": "hoy",
    "label": "Hoy",
+   "short": "Hoy",
+   "tmin": 25,
+   "tmax": 25,
    "date": "19 dic",
    "mm": 0.0,
    "prob": 10,
@@ -47,6 +51,9 @@
   {
    "code": "d+1",
    "label": "Domingo",
+   "short": "Mañana",
+   "tmin": 22,
+   "tmax": 33,
    "date": "20 dic",
    "mm": 0.1,
    "prob": 10,
@@ -65,6 +72,9 @@
   {
    "code": "d+2",
    "label": "Lunes",
+   "short": "Lunes",
+   "tmin": 26,
+   "tmax": 35,
    "date": "21 dic",
    "mm": 0.4,
    "prob": 31,
@@ -83,6 +93,9 @@
   {
    "code": "d+3",
    "label": "Martes",
+   "short": "Martes",
+   "tmin": 25,
+   "tmax": 34,
    "date": "22 dic",
    "mm": 12.3,
    "prob": 63,
@@ -397,8 +410,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 146,
+   "wind_kmh": 8,
+   "wind_dir_deg": 145,
    "wind_from": "SE",
    "precip_mm": 0,
    "eta_min": null
@@ -408,8 +421,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 8,
-   "wind_dir_deg": 158,
+   "wind_kmh": 7,
+   "wind_dir_deg": 157,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -420,7 +433,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 9,
-   "wind_dir_deg": 154,
+   "wind_dir_deg": 151,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -510,16 +523,19 @@
   "recent": [
    {
     "time": "21:55",
+    "sent_at": "2026-12-20T00:55:01Z",
     "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
     "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 39,1 mm entre las 20 h de 12-12 y las 10 h de 13-12.\nCayeron 27,3 mm según ERA5 (−11,8 mm).\n\nNos pasamos por 11,8 mm.\n\nSi lo mediste, cargá: /lluvia <mm> 2026-12-13"
    },
    {
     "time": "21:55",
+    "sent_at": "2026-12-20T00:55:01Z",
     "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
     "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 7,8 mm entre las 10 y las 15 h de 13-12.\nCayeron 27,1 mm según ERA5 (+19,3 mm).\n\nNos quedamos cortos por 19,3 mm.\n\nSi lo mediste, cargá: /lluvia <mm> 2026-12-13"
    },
    {
     "time": "21:55",
+    "sent_at": "2026-12-20T00:55:00Z",
     "title": "📊 Balance de la lluvia · Miramar de Ansenuza",
     "body": "📊 Balance de la lluvia · Miramar de Ansenuza\nPronosticamos 8,3 mm entre las 10 y las 15 h de 12-12.\nCayeron 0,2 mm según ERA5 (−8,1 mm).\n\nFalsa alarma: avisamos lluvia y casi no llovió.\n\nSi lo mediste, cargá: /lluvia <mm> 2026-12-12"
    }
@@ -527,9 +543,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "23:09",
-  "ok_24h": 1325,
-  "total_24h": 1325
+  "last_run_local": "23:23",
+  "ok_24h": 1350,
+  "total_24h": 1350
  },
  "track": {
   "days_running": 27,

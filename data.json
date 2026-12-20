@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T17:08:24Z",
- "generated_local": "dom 20 dic · 14:08",
+ "generated_at": "2026-12-20T17:38:14Z",
+ "generated_local": "dom 20 dic · 14:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 6,
-  "gust_kmh": 18,
+  "wind_kmh": 8,
+  "gust_kmh": 20,
   "temp_c": 31,
-  "wind_dir_deg": 49,
+  "wind_dir_deg": 48,
   "wind_from": "NE"
  },
  "next12": {
@@ -38,7 +38,7 @@
    "prob": 2,
    "gust": 25,
    "wind_kmh": 10,
-   "wind_dir_deg": 39,
+   "wind_dir_deg": 40,
    "wind_from": "NE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -59,7 +59,7 @@
    "prob": 42,
    "gust": 49,
    "wind_kmh": 16,
-   "wind_dir_deg": 41,
+   "wind_dir_deg": 42,
    "wind_from": "NE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -73,14 +73,14 @@
    "code": "d+2",
    "label": "Martes",
    "short": "Martes",
-   "tmin": 25,
-   "tmax": 36,
+   "tmin": 24,
+   "tmax": 34,
    "date": "22 dic",
-   "mm": 13.4,
+   "mm": 13.6,
    "prob": 71,
    "gust": 49,
-   "wind_kmh": 15,
-   "wind_dir_deg": 101,
+   "wind_kmh": 16,
+   "wind_dir_deg": 102,
    "wind_from": "ESE",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
@@ -95,13 +95,13 @@
    "label": "Miércoles",
    "short": "Miércoles",
    "tmin": 24,
-   "tmax": 33,
+   "tmax": 34,
    "date": "23 dic",
    "mm": 6.3,
    "prob": 53,
    "gust": 54,
    "wind_kmh": 15,
-   "wind_dir_deg": 133,
+   "wind_dir_deg": 131,
    "wind_from": "SE",
    "rain_from_hour": 0,
    "rain_to_hour": 6,
@@ -239,33 +239,33 @@
    "hour": "14",
    "wind_kmh": 13,
    "gust_kmh": 23,
-   "wind_dir_deg": 8,
+   "wind_dir_deg": 9,
    "wind_from": "N"
   },
   {
    "hour": "15",
    "wind_kmh": 13,
    "gust_kmh": 23,
-   "wind_dir_deg": 6,
+   "wind_dir_deg": 7,
    "wind_from": "N"
   },
   {
    "hour": "16",
    "wind_kmh": 12,
    "gust_kmh": 23,
-   "wind_dir_deg": 7,
+   "wind_dir_deg": 6,
    "wind_from": "N"
   },
   {
    "hour": "17",
    "wind_kmh": 11,
    "gust_kmh": 24,
-   "wind_dir_deg": 14,
+   "wind_dir_deg": 13,
    "wind_from": "NNE"
   },
   {
    "hour": "18",
-   "wind_kmh": 11,
+   "wind_kmh": 10,
    "gust_kmh": 24,
    "wind_dir_deg": 18,
    "wind_from": "NNE"
@@ -279,37 +279,37 @@
   },
   {
    "hour": "20",
-   "wind_kmh": 7,
+   "wind_kmh": 6,
    "gust_kmh": 16,
-   "wind_dir_deg": 59,
+   "wind_dir_deg": 63,
    "wind_from": "ENE"
   },
   {
    "hour": "21",
    "wind_kmh": 8,
    "gust_kmh": 12,
-   "wind_dir_deg": 70,
+   "wind_dir_deg": 75,
    "wind_from": "ENE"
   },
   {
    "hour": "22",
-   "wind_kmh": 9,
+   "wind_kmh": 10,
    "gust_kmh": 14,
-   "wind_dir_deg": 78,
-   "wind_from": "ENE"
+   "wind_dir_deg": 83,
+   "wind_from": "E"
   },
   {
    "hour": "23",
-   "wind_kmh": 9,
+   "wind_kmh": 10,
    "gust_kmh": 25,
-   "wind_dir_deg": 72,
+   "wind_dir_deg": 74,
    "wind_from": "ENE"
   },
   {
    "hour": "00",
    "wind_kmh": 10,
    "gust_kmh": 31,
-   "wind_dir_deg": 68,
+   "wind_dir_deg": 70,
    "wind_from": "ENE"
   },
   {
@@ -323,35 +323,35 @@
    "hour": "02",
    "wind_kmh": 10,
    "gust_kmh": 26,
-   "wind_dir_deg": 47,
+   "wind_dir_deg": 46,
    "wind_from": "NE"
   },
   {
    "hour": "03",
    "wind_kmh": 10,
    "gust_kmh": 19,
-   "wind_dir_deg": 37,
+   "wind_dir_deg": 41,
    "wind_from": "NE"
   },
   {
    "hour": "04",
    "wind_kmh": 11,
    "gust_kmh": 21,
-   "wind_dir_deg": 35,
+   "wind_dir_deg": 45,
    "wind_from": "NE"
   },
   {
    "hour": "05",
-   "wind_kmh": 11,
+   "wind_kmh": 12,
    "gust_kmh": 22,
-   "wind_dir_deg": 35,
+   "wind_dir_deg": 39,
    "wind_from": "NE"
   },
   {
    "hour": "06",
    "wind_kmh": 12,
    "gust_kmh": 23,
-   "wind_dir_deg": 35,
+   "wind_dir_deg": 38,
    "wind_from": "NE"
   },
   {
@@ -363,16 +363,16 @@
   },
   {
    "hour": "08",
-   "wind_kmh": 14,
+   "wind_kmh": 15,
    "gust_kmh": 27,
-   "wind_dir_deg": 30,
+   "wind_dir_deg": 28,
    "wind_from": "NNE"
   },
   {
    "hour": "09",
    "wind_kmh": 18,
    "gust_kmh": 32,
-   "wind_dir_deg": 22,
+   "wind_dir_deg": 24,
    "wind_from": "NNE"
   },
   {
@@ -386,21 +386,21 @@
    "hour": "11",
    "wind_kmh": 21,
    "gust_kmh": 38,
-   "wind_dir_deg": 19,
+   "wind_dir_deg": 20,
    "wind_from": "NNE"
   },
   {
    "hour": "12",
    "wind_kmh": 22,
    "gust_kmh": 41,
-   "wind_dir_deg": 21,
+   "wind_dir_deg": 20,
    "wind_from": "NNE"
   },
   {
    "hour": "13",
-   "wind_kmh": 22,
+   "wind_kmh": 23,
    "gust_kmh": 44,
-   "wind_dir_deg": 24,
+   "wind_dir_deg": 23,
    "wind_from": "NNE"
   }
  ],
@@ -410,8 +410,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 51,
+   "wind_kmh": 6,
+   "wind_dir_deg": 45,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -421,8 +421,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 7,
-   "wind_dir_deg": 43,
+   "wind_kmh": 9,
+   "wind_dir_deg": 36,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -432,10 +432,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 6,
-   "wind_dir_deg": 44,
+   "wind_kmh": 7,
+   "wind_dir_deg": 47,
    "wind_from": "NE",
-   "precip_mm": 0.0,
+   "precip_mm": 0,
    "eta_min": null
   }
  ],
@@ -543,9 +543,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "14:08",
-  "ok_24h": 1467,
-  "total_24h": 1467
+  "last_run_local": "14:38",
+  "ok_24h": 1482,
+  "total_24h": 1482
  },
  "track": {
   "days_running": 28,
@@ -886,7 +886,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "20/12 13:00",
+    "time_local": "20/12 14:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 46,
@@ -964,7 +964,7 @@
     "mm_30d": 361.0,
     "since_local": "20/11 16:00",
     "partial_30d": false,
-    "time_local": "20/12 08:00"
+    "time_local": "20/12 12:00"
    },
    {
     "code": 220273,
@@ -974,9 +974,9 @@
     "mm_24h": 0.2,
     "mm_7d": 2.0,
     "mm_30d": 46.0,
-    "since_local": "20/11 14:10",
+    "since_local": "20/11 14:40",
     "partial_30d": false,
-    "time_local": "20/12 14:00"
+    "time_local": "20/12 14:20"
    },
    {
     "code": 220274,
@@ -986,9 +986,9 @@
     "mm_24h": 0.0,
     "mm_7d": 5.6,
     "mm_30d": 47.6,
-    "since_local": "20/11 14:10",
+    "since_local": "20/11 14:40",
     "partial_30d": false,
-    "time_local": "20/12 14:00"
+    "time_local": "20/12 14:30"
    },
    {
     "code": 10802,
@@ -1000,7 +1000,7 @@
     "mm_30d": 18.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "20/12 13:00"
+    "time_local": "20/12 14:00"
    },
    {
     "code": 220231,
@@ -1008,11 +1008,11 @@
     "place": "Mar de Ansenuza",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 2.8,
+    "mm_7d": 2.6,
     "mm_30d": 47.0,
-    "since_local": "20/11 14:10",
+    "since_local": "20/11 14:40",
     "partial_30d": false,
-    "time_local": "20/12 14:00"
+    "time_local": "20/12 14:30"
    }
   ],
   "basin": {

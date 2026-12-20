@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T15:09:21Z",
- "generated_local": "dom 20 dic · 12:09",
+ "generated_at": "2026-12-20T15:38:05Z",
+ "generated_local": "dom 20 dic · 12:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 3,
+  "wind_kmh": 4,
   "gust_kmh": 17,
   "temp_c": 30,
-  "wind_dir_deg": 74,
+  "wind_dir_deg": 65,
   "wind_from": "ENE"
  },
  "next12": {
@@ -21,7 +21,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: mañana entre las 22 y las 24 h · 42 % · ~1,0 mm."
+  "sub": "Próxima lluvia: mañana entre las 22 y las 24 h · 42 % · ~1,1 mm."
  },
  "scene": "clear",
  "night": false,
@@ -38,7 +38,7 @@
    "prob": 2,
    "gust": 25,
    "wind_kmh": 10,
-   "wind_dir_deg": 39,
+   "wind_dir_deg": 37,
    "wind_from": "NE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -55,7 +55,7 @@
    "tmin": 26,
    "tmax": 36,
    "date": "21 dic",
-   "mm": 1.0,
+   "mm": 1.1,
    "prob": 42,
    "gust": 49,
    "wind_kmh": 16,
@@ -76,12 +76,12 @@
    "tmin": 25,
    "tmax": 36,
    "date": "22 dic",
-   "mm": 13.0,
-   "prob": 70,
+   "mm": 13.4,
+   "prob": 71,
    "gust": 49,
    "wind_kmh": 15,
-   "wind_dir_deg": 100,
-   "wind_from": "E",
+   "wind_dir_deg": 101,
+   "wind_from": "ESE",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
    "peak_hour": 4,
@@ -97,14 +97,14 @@
    "tmin": 24,
    "tmax": 33,
    "date": "23 dic",
-   "mm": 7.4,
-   "prob": 56,
+   "mm": 6.3,
+   "prob": 53,
    "gust": 54,
    "wind_kmh": 15,
-   "wind_dir_deg": 136,
+   "wind_dir_deg": 133,
    "wind_from": "SE",
    "rain_from_hour": 0,
-   "rain_to_hour": 5,
+   "rain_to_hour": 6,
    "peak_hour": 1,
    "cond": "Lluvia moderada",
    "state": "rain",
@@ -411,8 +411,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 4,
-   "wind_dir_deg": 105,
-   "wind_from": "ESE",
+   "wind_dir_deg": 78,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -421,9 +421,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 5,
-   "wind_dir_deg": 86,
-   "wind_from": "E",
+   "wind_kmh": 6,
+   "wind_dir_deg": 77,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -432,9 +432,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 3,
-   "wind_dir_deg": 72,
-   "wind_from": "ENE",
+   "wind_kmh": 4,
+   "wind_dir_deg": 49,
+   "wind_from": "NE",
    "precip_mm": 0.0,
    "eta_min": null
   }
@@ -543,9 +543,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "12:09",
-  "ok_24h": 1431,
-  "total_24h": 1431
+  "last_run_local": "12:38",
+  "ok_24h": 1446,
+  "total_24h": 1446
  },
  "track": {
   "days_running": 28,
@@ -886,7 +886,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "20/12 11:00",
+    "time_local": "20/12 12:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 46,
@@ -910,10 +910,10 @@
     "place": "Río Dulce · Silípica",
     "available": true,
     "level_m": 2.74,
-    "time_local": "20/12 08:00",
+    "time_local": "20/12 12:00",
     "stale": false,
     "delta_24h_cm": 6,
-    "delta_7d_cm": 53,
+    "delta_7d_cm": 54,
     "trend": "sube"
    },
    {
@@ -974,9 +974,9 @@
     "mm_24h": 0.2,
     "mm_7d": 2.0,
     "mm_30d": 46.0,
-    "since_local": "20/11 12:10",
+    "since_local": "20/11 12:40",
     "partial_30d": false,
-    "time_local": "20/12 11:50"
+    "time_local": "20/12 12:20"
    },
    {
     "code": 220274,
@@ -986,9 +986,9 @@
     "mm_24h": 0.0,
     "mm_7d": 5.6,
     "mm_30d": 47.6,
-    "since_local": "20/11 12:10",
+    "since_local": "20/11 12:40",
     "partial_30d": false,
-    "time_local": "20/12 12:00"
+    "time_local": "20/12 12:30"
    },
    {
     "code": 10802,
@@ -1000,7 +1000,7 @@
     "mm_30d": 18.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "20/12 11:00"
+    "time_local": "20/12 12:00"
    },
    {
     "code": 220231,
@@ -1008,11 +1008,11 @@
     "place": "Mar de Ansenuza",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 4.0,
+    "mm_7d": 2.8,
     "mm_30d": 47.0,
-    "since_local": "20/11 12:10",
+    "since_local": "20/11 12:40",
     "partial_30d": false,
-    "time_local": "20/12 12:00"
+    "time_local": "20/12 12:30"
    }
   ],
   "basin": {

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T12:38:51Z",
- "generated_local": "lun 21 dic · 09:38",
+ "generated_at": "2026-12-21T13:08:47Z",
+ "generated_local": "lun 21 dic · 10:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,11 +8,11 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 17,
-  "gust_kmh": 33,
+  "wind_kmh": 15,
+  "gust_kmh": 30,
   "temp_c": 29,
-  "wind_dir_deg": 5,
-  "wind_from": "N"
+  "wind_dir_deg": 21,
+  "wind_from": "NNE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -38,7 +38,7 @@
    "prob": 29,
    "gust": 48,
    "wind_kmh": 18,
-   "wind_dir_deg": 43,
+   "wind_dir_deg": 45,
    "wind_from": "NE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -113,11 +113,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "09",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "10",
    "mm": 0.0,
@@ -232,16 +227,14 @@
    "hour": "08",
    "mm": 0.21,
    "prob": 41
+  },
+  {
+   "hour": "09",
+   "mm": 0.17,
+   "prob": 36
   }
  ],
  "wind_hours": [
-  {
-   "hour": "09",
-   "wind_kmh": 18,
-   "gust_kmh": 34,
-   "wind_dir_deg": 14,
-   "wind_from": "NNE"
-  },
   {
    "hour": "10",
    "wind_kmh": 19,
@@ -315,14 +308,14 @@
   {
    "hour": "20",
    "wind_kmh": 12,
-   "gust_kmh": 33,
+   "gust_kmh": 30,
    "wind_dir_deg": 81,
    "wind_from": "E"
   },
   {
    "hour": "21",
    "wind_kmh": 13,
-   "gust_kmh": 43,
+   "gust_kmh": 33,
    "wind_dir_deg": 112,
    "wind_from": "ESE"
   },
@@ -336,14 +329,14 @@
   {
    "hour": "23",
    "wind_kmh": 15,
-   "gust_kmh": 48,
+   "gust_kmh": 41,
    "wind_dir_deg": 102,
    "wind_from": "ESE"
   },
   {
    "hour": "00",
    "wind_kmh": 17,
-   "gust_kmh": 47,
+   "gust_kmh": 44,
    "wind_dir_deg": 85,
    "wind_from": "E"
   },
@@ -392,16 +385,23 @@
   {
    "hour": "07",
    "wind_kmh": 15,
-   "gust_kmh": 37,
+   "gust_kmh": 32,
    "wind_dir_deg": 79,
    "wind_from": "E"
   },
   {
    "hour": "08",
    "wind_kmh": 17,
-   "gust_kmh": 30,
+   "gust_kmh": 34,
    "wind_dir_deg": 64,
    "wind_from": "ENE"
+  },
+  {
+   "hour": "09",
+   "wind_kmh": 17,
+   "gust_kmh": 29,
+   "wind_dir_deg": 55,
+   "wind_from": "NE"
   }
  ],
  "neighbors": [
@@ -410,9 +410,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 16,
-   "wind_dir_deg": 5,
-   "wind_from": "N",
+   "wind_kmh": 14,
+   "wind_dir_deg": 15,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -421,9 +421,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 16,
-   "wind_dir_deg": 7,
-   "wind_from": "N",
+   "wind_kmh": 15,
+   "wind_dir_deg": 18,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -432,9 +432,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 17,
-   "wind_dir_deg": 9,
-   "wind_from": "N",
+   "wind_kmh": 15,
+   "wind_dir_deg": 16,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -520,17 +520,24 @@
   }
  ],
  "alerts": {
-  "recent": [],
+  "recent": [
+   {
+    "time": "10:08",
+    "sent_at": "2026-12-21T13:08:47Z",
+    "title": "🧊 Riesgo de granizo alto en Miramar de Ansenuza",
+    "body": "🧊 Riesgo de granizo alto en Miramar de Ansenuza\nDesde las 21 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."
+   }
+  ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "09:38",
-  "ok_24h": 1525,
-  "total_24h": 1997
+  "last_run_local": "10:08",
+  "ok_24h": 1526,
+  "total_24h": 2011
  },
  "track": {
   "days_running": 29,
-  "alerts_sent": 66,
+  "alerts_sent": 67,
   "best_model": "ICON",
   "best_mae": 1.99
  },
@@ -598,9 +605,9 @@
    "level_m": 0.65,
    "time_local": "20/12 10:00",
    "stale": false,
-   "delta_7d_cm": 7,
-   "delta_30d_cm": 11,
-   "trend": "sube",
+   "delta_7d_cm": null,
+   "delta_30d_cm": null,
+   "trend": "sin datos suficientes",
    "daily": [
     {
      "date": "2026-10-21",
@@ -954,8 +961,8 @@
     "available": true,
     "mm_24h": 0.0,
     "mm_7d": 1.8,
-    "mm_30d": 38.4,
-    "since_local": "21/11 09:40",
+    "mm_30d": 38.2,
+    "since_local": "21/11 10:10",
     "partial_30d": false,
     "time_local": "20/12 16:20"
    },
@@ -967,7 +974,7 @@
     "mm_24h": 0.0,
     "mm_7d": 5.0,
     "mm_30d": 47.6,
-    "since_local": "21/11 09:40",
+    "since_local": "21/11 10:10",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    },
@@ -977,7 +984,7 @@
     "place": "Termas de Río Hondo",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 3.5,
+    "mm_7d": 3.0,
     "mm_30d": 18.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
@@ -989,9 +996,9 @@
     "place": "Mar de Ansenuza",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 2.4,
+    "mm_7d": 2.2,
     "mm_30d": 47.0,
-    "since_local": "21/11 09:40",
+    "since_local": "21/11 10:10",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    }
@@ -1003,7 +1010,7 @@
      "name": "Ladera del Aconquija",
      "past_7d": 99.4,
      "past_30d": 372.2,
-     "next_7d": 102.5,
+     "next_7d": 86.9,
      "available": true,
      "daily": [
       {
@@ -1136,19 +1143,19 @@
       },
       {
        "date": "2026-12-23",
-       "mm": 0.4
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 26.5
+       "mm": 22.0
       },
       {
        "date": "2026-12-25",
-       "mm": 10.5
+       "mm": 18.0
       },
       {
        "date": "2026-12-26",
-       "mm": 64.8
+       "mm": 46.6
       },
       {
        "date": "2026-12-27",
@@ -1165,7 +1172,7 @@
      "name": "San Miguel de Tucumán",
      "past_7d": 57.1,
      "past_30d": 219.7,
-     "next_7d": 59.7,
+     "next_7d": 40.7,
      "available": true,
      "daily": [
       {
@@ -1290,7 +1297,7 @@
       },
       {
        "date": "2026-12-21",
-       "mm": 0.0
+       "mm": 0.1
       },
       {
        "date": "2026-12-22",
@@ -1302,15 +1309,15 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 5.3
-      },
-      {
-       "date": "2026-12-25",
        "mm": 4.6
       },
       {
+       "date": "2026-12-25",
+       "mm": 4.8
+      },
+      {
        "date": "2026-12-26",
-       "mm": 49.8
+       "mm": 31.2
       },
       {
        "date": "2026-12-27",
@@ -1327,7 +1334,7 @@
      "name": "Termas de Río Hondo",
      "past_7d": 19.9,
      "past_30d": 102.9,
-     "next_7d": 13.0,
+     "next_7d": 13.4,
      "available": true,
      "daily": [
       {
@@ -1452,7 +1459,7 @@
       },
       {
        "date": "2026-12-21",
-       "mm": 0.0
+       "mm": 0.3
       },
       {
        "date": "2026-12-22",
@@ -1468,11 +1475,11 @@
       },
       {
        "date": "2026-12-25",
-       "mm": 1.7
+       "mm": 3.5
       },
       {
        "date": "2026-12-26",
-       "mm": 9.9
+       "mm": 8.2
       },
       {
        "date": "2026-12-27",
@@ -1489,7 +1496,7 @@
      "name": "Santiago del Estero",
      "past_7d": 21.6,
      "past_30d": 69.5,
-     "next_7d": 22.8,
+     "next_7d": 10.9,
      "available": true,
      "daily": [
       {
@@ -1626,15 +1633,15 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 3.2
+       "mm": 0.3
       },
       {
        "date": "2026-12-25",
-       "mm": 3.4
+       "mm": 5.6
       },
       {
        "date": "2026-12-26",
-       "mm": 16.2
+       "mm": 5.0
       },
       {
        "date": "2026-12-27",
@@ -1650,11 +1657,11 @@
    "today": "2026-12-21",
    "avg_past_7d": 49.5,
    "avg_past_30d": 191.1,
-   "avg_next_7d": 49.5
+   "avg_next_7d": 38.0
   },
   "headline": {
-   "title": "La laguna sube: 0,65 m",
-   "sub": "En la cuenca alta del río Dulce llovieron ~50 mm en 7 días y se esperan ~50 mm esta semana."
+   "title": "Laguna: 0,65 m",
+   "sub": "En la cuenca alta del río Dulce llovieron ~50 mm en 7 días y se esperan ~38 mm esta semana."
   }
  }
 }

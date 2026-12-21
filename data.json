@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T14:38:19Z",
- "generated_local": "lun 21 dic · 11:38",
+ "generated_at": "2026-12-21T14:55:58Z",
+ "generated_local": "lun 21 dic · 11:55",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -26,7 +26,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: mañana casi todo el día · 67 % · ~13,9 mm."
+  "sub": "Próxima lluvia: mañana casi todo el día · 68 % · ~13,9 mm."
  },
  "scene": "cloudy",
  "night": false,
@@ -40,7 +40,7 @@
    "tmax": 36,
    "date": "21 dic",
    "mm": 0.9,
-   "prob": 29,
+   "prob": 30,
    "gust": 67,
    "wind_kmh": 20,
    "wind_dir_deg": 51,
@@ -61,7 +61,7 @@
    "tmax": 34,
    "date": "22 dic",
    "mm": 13.9,
-   "prob": 67,
+   "prob": 68,
    "gust": 60,
    "wind_kmh": 15,
    "wind_dir_deg": 96,
@@ -103,7 +103,7 @@
    "tmax": 31,
    "date": "24 dic",
    "mm": 17.2,
-   "prob": 78,
+   "prob": 76,
    "gust": 44,
    "wind_kmh": 20,
    "wind_dir_deg": 167,
@@ -161,27 +161,27 @@
   {
    "hour": "19",
    "mm": 0.06,
-   "prob": 2
+   "prob": 3
   },
   {
    "hour": "20",
    "mm": 0.07,
-   "prob": 8
+   "prob": 10
   },
   {
    "hour": "21",
    "mm": 0.15,
-   "prob": 12
+   "prob": 16
   },
   {
    "hour": "22",
    "mm": 0.31,
-   "prob": 20
+   "prob": 23
   },
   {
    "hour": "23",
    "mm": 0.36,
-   "prob": 28
+   "prob": 29
   },
   {
    "hour": "00",
@@ -196,47 +196,47 @@
   {
    "hour": "02",
    "mm": 1.65,
-   "prob": 54
+   "prob": 56
   },
   {
    "hour": "03",
    "mm": 0.9,
-   "prob": 60
+   "prob": 63
   },
   {
    "hour": "04",
    "mm": 1.01,
-   "prob": 58
+   "prob": 61
   },
   {
    "hour": "05",
    "mm": 1.45,
-   "prob": 59
+   "prob": 60
   },
   {
    "hour": "06",
    "mm": 1.46,
-   "prob": 49
+   "prob": 50
   },
   {
    "hour": "07",
    "mm": 0.4,
-   "prob": 47
+   "prob": 48
   },
   {
    "hour": "08",
    "mm": 0.33,
-   "prob": 41
+   "prob": 42
   },
   {
    "hour": "09",
    "mm": 0.29,
-   "prob": 36
+   "prob": 37
   },
   {
    "hour": "10",
    "mm": 0.94,
-   "prob": 30
+   "prob": 31
   }
  ],
  "wind_hours": [
@@ -416,7 +416,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 15,
-   "wind_dir_deg": 13,
+   "wind_dir_deg": 12,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -438,7 +438,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 15,
-   "wind_dir_deg": 8,
+   "wind_dir_deg": 6,
    "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
@@ -536,9 +536,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "11:38",
-  "ok_24h": 1543,
-  "total_24h": 2028
+  "last_run_local": "11:55",
+  "ok_24h": 1582,
+  "total_24h": 2067
  },
  "track": {
   "days_running": 29,
@@ -969,11 +969,11 @@
     "place": "Tucumán",
     "available": true,
     "mm_24h": 0.2,
-    "mm_7d": 2.0,
+    "mm_7d": 1.8,
     "mm_30d": 38.0,
-    "since_local": "21/11 11:40",
+    "since_local": "21/11 12:00",
     "partial_30d": false,
-    "time_local": "21/12 11:30"
+    "time_local": "21/12 11:40"
    },
    {
     "code": 220274,
@@ -983,9 +983,9 @@
     "mm_24h": 0.0,
     "mm_7d": 4.6,
     "mm_30d": 47.6,
-    "since_local": "21/11 11:40",
+    "since_local": "21/11 12:00",
     "partial_30d": false,
-    "time_local": "21/12 11:30"
+    "time_local": "21/12 11:40"
    },
    {
     "code": 10802,
@@ -1007,9 +1007,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 47.0,
-    "since_local": "21/11 11:40",
+    "since_local": "21/11 12:00",
     "partial_30d": false,
-    "time_local": "21/12 11:30"
+    "time_local": "21/12 11:40"
    }
   ],
   "basin": {

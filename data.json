@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T13:38:10Z",
- "generated_local": "lun 21 dic · 10:38",
+ "generated_at": "2026-12-21T14:08:16Z",
+ "generated_local": "lun 21 dic · 11:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,16 +8,21 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 16,
+  "wind_kmh": 15,
   "gust_kmh": 31,
-  "temp_c": 29,
-  "wind_dir_deg": 23,
+  "temp_c": 30,
+  "wind_dir_deg": 26,
   "wind_from": "NNE"
  },
  "next12": {
-  "total_mm": 0.0,
-  "prob": 0,
-  "spread": []
+  "total_mm": 0.3,
+  "prob": 49,
+  "spread": [
+   0.0,
+   0.0,
+   0.3,
+   1.5
+  ]
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
@@ -38,7 +43,7 @@
    "prob": 29,
    "gust": 67,
    "wind_kmh": 20,
-   "wind_dir_deg": 48,
+   "wind_dir_deg": 51,
    "wind_from": "NE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -113,11 +118,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "10",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "11",
    "mm": 0.0,
@@ -232,16 +232,14 @@
    "hour": "09",
    "mm": 0.29,
    "prob": 36
+  },
+  {
+   "hour": "10",
+   "mm": 0.94,
+   "prob": 30
   }
  ],
  "wind_hours": [
-  {
-   "hour": "10",
-   "wind_kmh": 18,
-   "gust_kmh": 35,
-   "wind_dir_deg": 16,
-   "wind_from": "NNE"
-  },
   {
    "hour": "11",
    "wind_kmh": 19,
@@ -402,6 +400,13 @@
    "gust_kmh": 29,
    "wind_dir_deg": 56,
    "wind_from": "ENE"
+  },
+  {
+   "hour": "10",
+   "wind_kmh": 15,
+   "gust_kmh": 28,
+   "wind_dir_deg": 44,
+   "wind_from": "NE"
   }
  ],
  "neighbors": [
@@ -411,7 +416,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 15,
-   "wind_dir_deg": 16,
+   "wind_dir_deg": 15,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -421,8 +426,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 15,
-   "wind_dir_deg": 21,
+   "wind_kmh": 16,
+   "wind_dir_deg": 23,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -433,7 +438,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 15,
-   "wind_dir_deg": 14,
+   "wind_dir_deg": 12,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -531,9 +536,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "10:38",
-  "ok_24h": 1540,
-  "total_24h": 2025
+  "last_run_local": "11:08",
+  "ok_24h": 1554,
+  "total_24h": 2039
  },
  "track": {
   "days_running": 29,
@@ -881,7 +886,7 @@
     "time_local": "21/12 10:00",
     "stale": false,
     "delta_24h_cm": 0,
-    "delta_7d_cm": 44,
+    "delta_7d_cm": 39,
     "trend": "sube"
    },
    {
@@ -904,7 +909,7 @@
     "level_m": 2.74,
     "time_local": "21/12 08:00",
     "stale": false,
-    "delta_24h_cm": 1,
+    "delta_24h_cm": 0,
     "delta_7d_cm": 52,
     "trend": "sube"
    },
@@ -916,7 +921,7 @@
     "level_m": 3.57,
     "time_local": "21/12 08:00",
     "stale": false,
-    "delta_24h_cm": 4,
+    "delta_24h_cm": 2,
     "delta_7d_cm": 57,
     "trend": "sube"
    },
@@ -966,9 +971,9 @@
     "mm_24h": 0.2,
     "mm_7d": 2.0,
     "mm_30d": 38.2,
-    "since_local": "21/11 10:40",
+    "since_local": "21/11 11:10",
     "partial_30d": false,
-    "time_local": "21/12 10:30"
+    "time_local": "21/12 11:00"
    },
    {
     "code": 220274,
@@ -976,11 +981,11 @@
     "place": "Tucumán",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 5.0,
+    "mm_7d": 4.6,
     "mm_30d": 47.6,
-    "since_local": "21/11 10:40",
+    "since_local": "21/11 11:10",
     "partial_30d": false,
-    "time_local": "21/12 10:30"
+    "time_local": "21/12 11:00"
    },
    {
     "code": 10802,
@@ -1002,9 +1007,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 47.0,
-    "since_local": "21/11 10:40",
+    "since_local": "21/11 11:10",
     "partial_30d": false,
-    "time_local": "21/12 10:30"
+    "time_local": "21/12 11:00"
    }
   ],
   "basin": {

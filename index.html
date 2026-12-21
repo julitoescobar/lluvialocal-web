@@ -8,7 +8,7 @@
 <meta property="og:site_name" content="LluviaLocal">
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Llueve desde las 22 h · Miramar de Ansenuza">
-<meta property="og:description" content="Hasta mañana a las 06 h aprox. Total esperado: 5,6 mm. Ahora 33 °C. Actualizado lun 21 dic · 18:08.">
+<meta property="og:description" content="Hasta mañana a las 06 h aprox. Total esperado: 6,5 mm. Ahora 33 °C. Actualizado lun 21 dic · 18:26.">
 <meta property="og:url" content="https://julitoescobar.github.io/lluvialocal-web/">
 <meta property="og:image" content="https://julitoescobar.github.io/lluvialocal-web/photos/laguna-seed.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -1192,6 +1192,61 @@ html { scroll-behavior: smooth; }
 .sat-proj { position: absolute; top: 96px; right: 16px; z-index: 3; font: 600 10px var(--font-mono); letter-spacing: 0.14em; color: #000; background: var(--accent-warm); padding: 4px 8px; border-radius: 4px; cursor: help; }
 .radar-viz.projected::after { content: ''; position: absolute; inset: 6px; border: 2px dashed var(--accent-warm); border-radius: 12px; z-index: 2; pointer-events: none; }
 .alert-list { margin-top: 6px; font-size: 12px; color: var(--fg-muted); }
+/* Radar OHMC */
+#ohmcSection { margin-top: 18px; }
+.ohmc-map { position: absolute; inset: 0; overflow: hidden; }
+.ohmc-map img { position: absolute; display: block; max-width: none; user-select: none; }
+#ohmcBase { z-index: 0; background: #0E1016; }
+#ohmcBase img { filter: invert(1) hue-rotate(180deg) brightness(0.62) contrast(1.15) saturate(0.55); }
+#ohmcEcho { z-index: 1; opacity: 0.85; }
+#ohmcOverlay { z-index: 2; }
+.ohmc-legend { position: absolute; left: 12px; bottom: 30px; z-index: 3; display: flex; flex-wrap: wrap; gap: 4px 10px; max-width: calc(100% - 24px); font: 500 10.5px var(--font-body); color: var(--fg-dim); background: rgba(0,0,0,0.6); padding: 6px 9px; border-radius: 8px; }
+.ohmc-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.ohmc-credit { position: absolute; left: 12px; right: 12px; bottom: 9px; z-index: 3; font: 400 10px var(--font-body); color: var(--fg-muted); text-shadow: 0 1px 2px #000; }
+.ohmc-sum { padding: 14px 20px 18px; font-size: 13.5px; line-height: 1.55; color: var(--fg-dim); }
+.ohmc-sum p { margin: 0 0 6px; }
+.ohmc-sum strong { color: var(--fg); font-weight: 600; }
+.ohmc-sum .hot { color: var(--crit); }
+.ohmc-sum .note { font-size: 12px; color: var(--fg-muted); margin-top: 8px; }
+/* Señales del lugar: botones de un toque, separados del pronóstico */
+#senales { margin-top: 18px; padding: 18px 20px 16px; }
+.sen-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.sen-ask { margin: 8px 0 0; font-size: 14px; color: var(--fg-dim); }
+.sen-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+.sen-btns button { font: 600 15px var(--font-body); color: var(--fg); background: var(--bg-elev-2); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 14px 8px; cursor: pointer; touch-action: manipulation; }
+.sen-btns button:hover { border-color: var(--gold); }
+.sen-btns button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.sen-btns button[disabled] { opacity: 0.55; cursor: wait; }
+.sen-recent { margin-top: 12px; font-size: 13px; color: var(--fg-dim); line-height: 1.55; }
+.sen-recent strong { color: var(--fg); font-weight: 600; }
+.sen-hist { margin-top: 8px; font-size: 12.5px; color: var(--fg-muted); line-height: 1.55; }
+.sen-hist p { margin: 0 0 4px; }
+.sen-note { margin-top: 8px; font-size: 11.5px; color: var(--fg-muted); }
+.sen-toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 50; display: flex; align-items: center; gap: 14px; max-width: calc(100% - 32px); padding: 12px 14px 12px 18px; border-radius: 12px; background: #F4F1E8; color: #111; font: 500 14px var(--font-body); box-shadow: 0 8px 30px rgba(0,0,0,0.45); }
+.sen-toast[hidden] { display: none; }
+.sen-toast span { white-space: nowrap; }
+.sen-toast button { font: 700 13px var(--font-body); color: #111; background: transparent; border: 1px solid rgba(0,0,0,0.3); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+/* Red provincial: tarjetas del portal, recortadas a la parte de arriba */
+#redSection { margin-top: 18px; }
+.red-card { padding: 18px 20px 16px; }
+.red-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.red-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
+.red-st { display: block; text-decoration: none; color: inherit; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid rgba(255,255,255,0.08); }
+.red-st .crop { position: relative; aspect-ratio: 930 / 1078; overflow: hidden; background: #F4F4F6; }
+.red-st .crop::before { content: 'Cargando…'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 500 12px var(--font-body); color: #888; }
+.red-st .crop img { position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block; }
+.red-st .crop .miss { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 16px; text-align: center; font: 500 13px var(--font-body); color: #555; }
+.red-st .cap { display: flex; justify-content: space-between; gap: 8px; padding: 8px 12px; background: var(--bg-elev-2); color: var(--fg-dim); font: 500 12px var(--font-body); }
+.red-st .cap strong { color: var(--fg); font-weight: 600; }
+@media (max-width: 600px) {
+  .red-card { padding: 16px 14px 14px; }
+  .red-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 74%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
+  .red-st { scroll-snap-align: start; }
+}
+.red-more { margin-top: 12px; font-size: 12.5px; color: var(--fg-muted); line-height: 1.6; }
+.red-more a { color: var(--fg-dim); }
+.red-note { margin-top: 10px; font-size: 11.5px; color: var(--fg-muted); }
+#ohmc .radar-viz { border-radius: 16px 16px 0 0; }
 
 /* Encabezado: el número manda, titular más chico, mm enorme */
 .hero-head { display: flex; align-items: center; gap: 18px; margin-top: 14px; }
@@ -1626,6 +1681,20 @@ html { scroll-behavior: smooth; }
       </div>
     </section>
 
+    <!-- Señales del lugar: un toque por botón. Solo aparece si data.json trae "senales"
+         (LLUVIA_SENALES_URL). No entra en el pronóstico de lluvia. -->
+    <section class="card" id="senales" aria-label="Señales del lugar" hidden>
+      <div class="sen-head">
+        <div class="loc-sub info-anchor" style="color: var(--fg-dim);">Señales del lugar<button class="info-btn" data-info="senales">i</button></div>
+        <div class="loc-sub" style="color: var(--fg-muted);">no cambian el pronóstico</div>
+      </div>
+      <p class="sen-ask">¿Viste muchos de estos hoy en Miramar? Tocá una vez.</p>
+      <div class="sen-btns" id="senBtns"></div>
+      <div class="sen-recent" id="senRecent"></div>
+      <div class="sen-hist" id="senHist"></div>
+    </section>
+    <div class="sen-toast" id="senToast" role="status" aria-live="polite" hidden><span id="senToastTxt"></span><button type="button" id="senUndo">Deshacer</button></div>
+
     <!-- Instrumentos: pluviómetro + veleta + timeline fusionada -->
     <section class="instruments" id="instrumentos" aria-label="Instrumentos">
       <div class="inst inst-tube">
@@ -1741,6 +1810,53 @@ html { scroll-behavior: smooth; }
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Radar RMA1 del OHMC. Solo aparece si data.json trae "radar" (LLUVIA_RADAR_PUBLICO=1). -->
+    <section class="radar-standalone" id="ohmcSection" aria-label="Radar" hidden>
+      <div class="card radar" id="ohmc">
+        <div class="radar-head">
+          <div class="info-anchor" style="pointer-events: auto;">
+            <div class="loc-sub" style="color: var(--fg-dim);">Radar Córdoba · OHMC<button class="info-btn" data-info="ohmc">i</button></div>
+            <div class="sat-controls">
+              <div class="sat-toggle" role="group" aria-label="Animación">
+                <button type="button" id="ohmcLoop">Ver la última hora</button>
+              </div>
+            </div>
+          </div>
+          <div class="loc-sub sat-time" id="ohmcTime"></div>
+        </div>
+        <div class="radar-viz">
+          <div class="ohmc-map" id="ohmcBase" aria-hidden="true"></div>
+          <div class="ohmc-map" id="ohmcEcho" role="img" aria-label="Lluvia en el radar alrededor de Miramar"></div>
+          <svg class="sat-overlay" id="ohmcOverlay" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div class="sat-status" id="ohmcStatus">Cargando el radar…</div>
+          <div class="ohmc-legend" aria-label="Escala de colores">
+            <span><i style="background:#00E68A"></i>llovizna</span>
+            <span><i style="background:#00AD5A"></i>leve</span>
+            <span><i style="background:#EAF328"></i>moderada</span>
+            <span><i style="background:#f7a600"></i>intensa</span>
+            <span><i style="background:#FF2A0C"></i>muy intensa</span>
+            <span><i style="background:#FF2A98"></i>granizo</span>
+          </div>
+          <div class="ohmc-credit">Radar RMA1 · OHMC · mapa © colaboradores de OpenStreetMap</div>
+        </div>
+        <div class="ohmc-sum" id="ohmcSum"></div>
+      </div>
+    </section>
+
+    <!-- Red provincial de estaciones. Solo aparece si data.json trae "red_provincial"
+         (LLUVIA_RED_PROVINCIAL_PUBLICO=1). Las tarjetas son imágenes del portal. -->
+    <section id="redSection" aria-label="Estaciones vecinas" hidden>
+      <div class="card red-card" id="red">
+        <div class="red-head">
+          <div class="loc-sub info-anchor" style="color: var(--fg-dim);">Estaciones vecinas · red provincial<button class="info-btn" data-info="red">i</button></div>
+          <div class="loc-sub" style="color: var(--fg-muted);">se actualizan cada 10 min</div>
+        </div>
+        <div class="red-grid" id="redGrid"></div>
+        <div class="red-more" id="redMore"></div>
+        <div class="red-note" id="redNote"></div>
       </div>
     </section>
 
@@ -1891,7 +2007,7 @@ html { scroll-behavior: smooth; }
   </div>
 </div>
 
-<script>window.LLUVIA = {"generated_at": "2026-12-21T21:08:24Z", "generated_local": "lun 21 dic · 18:08", "location": {"name": "Miramar de Ansenuza", "code": "mir"}, "now": {"precip_mm": 0.0, "raining": false, "wind_kmh": 23, "gust_kmh": 37, "temp_c": 33, "wind_dir_deg": 18, "wind_from": "NNE"}, "next12": {"total_mm": 5.6, "prob": 90, "spread": [0.4, 3.0, 5.6, 18.8]}, "headline": {"title": "Llueve desde las 22 h", "sub": "Hasta mañana a las 06 h aprox. Total esperado: 5,6 mm."}, "scene": "soon", "night": false, "ground": null, "days": [{"code": "hoy", "label": "Hoy", "short": "Hoy", "tmin": 28, "tmax": 35, "date": "21 dic", "mm": 1.6, "prob": 37, "gust": 39, "wind_kmh": 17, "wind_dir_deg": 82, "wind_from": "E", "rain_from_hour": 22, "rain_to_hour": 23, "peak_hour": 23, "cond": "Lluvia débil", "state": "rain", "status": "Lluvia · pico 23 h", "partial": true}, {"code": "d+1", "label": "Martes", "short": "Mañana", "tmin": 24, "tmax": 33, "date": "22 dic", "mm": 8.2, "prob": 70, "gust": 47, "wind_kmh": 14, "wind_dir_deg": 107, "wind_from": "ESE", "rain_from_hour": 0, "rain_to_hour": 23, "peak_hour": 0, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 00 h", "partial": false}, {"code": "d+2", "label": "Miércoles", "short": "Miércoles", "tmin": 24, "tmax": 33, "date": "23 dic", "mm": 10.2, "prob": 52, "gust": 57, "wind_kmh": 16, "wind_dir_deg": 140, "wind_from": "SE", "rain_from_hour": 0, "rain_to_hour": 23, "peak_hour": 1, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 01 h", "partial": false}, {"code": "d+3", "label": "Jueves", "short": "Jueves", "tmin": 24, "tmax": 31, "date": "24 dic", "mm": 13.2, "prob": 81, "gust": 46, "wind_kmh": 19, "wind_dir_deg": 167, "wind_from": "SSE", "rain_from_hour": 0, "rain_to_hour": 14, "peak_hour": 0, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 00 h", "partial": false}], "hourly": [{"hour": "18", "mm": 0.0, "prob": 2}, {"hour": "19", "mm": 0.05, "prob": 5}, {"hour": "20", "mm": 0.09, "prob": 13}, {"hour": "21", "mm": 0.15, "prob": 17}, {"hour": "22", "mm": 0.5, "prob": 27}, {"hour": "23", "mm": 0.79, "prob": 37}, {"hour": "00", "mm": 1.3, "prob": 50}, {"hour": "01", "mm": 0.48, "prob": 59}, {"hour": "02", "mm": 0.67, "prob": 61}, {"hour": "03", "mm": 0.45, "prob": 64}, {"hour": "04", "mm": 0.65, "prob": 67}, {"hour": "05", "mm": 0.77, "prob": 63}, {"hour": "06", "mm": 0.45, "prob": 55}, {"hour": "07", "mm": 0.37, "prob": 47}, {"hour": "08", "mm": 0.32, "prob": 43}, {"hour": "09", "mm": 0.22, "prob": 33}, {"hour": "10", "mm": 0.36, "prob": 34}, {"hour": "11", "mm": 0.33, "prob": 34}, {"hour": "12", "mm": 0.26, "prob": 32}, {"hour": "13", "mm": 0.18, "prob": 28}, {"hour": "14", "mm": 0.18, "prob": 21}, {"hour": "15", "mm": 0.17, "prob": 16}, {"hour": "16", "mm": 0.01, "prob": 13}, {"hour": "17", "mm": 0.01, "prob": 9}], "wind_hours": [{"hour": "18", "wind_kmh": 18, "gust_kmh": 34, "wind_dir_deg": 36, "wind_from": "NE"}, {"hour": "19", "wind_kmh": 15, "gust_kmh": 34, "wind_dir_deg": 60, "wind_from": "ENE"}, {"hour": "20", "wind_kmh": 14, "gust_kmh": 30, "wind_dir_deg": 84, "wind_from": "E"}, {"hour": "21", "wind_kmh": 16, "gust_kmh": 28, "wind_dir_deg": 96, "wind_from": "E"}, {"hour": "22", "wind_kmh": 18, "gust_kmh": 34, "wind_dir_deg": 107, "wind_from": "ESE"}, {"hour": "23", "wind_kmh": 18, "gust_kmh": 39, "wind_dir_deg": 142, "wind_from": "SE"}, {"hour": "00", "wind_kmh": 14, "gust_kmh": 47, "wind_dir_deg": 107, "wind_from": "ESE"}, {"hour": "01", "wind_kmh": 10, "gust_kmh": 33, "wind_dir_deg": 135, "wind_from": "SE"}, {"hour": "02", "wind_kmh": 15, "gust_kmh": 44, "wind_dir_deg": 148, "wind_from": "SSE"}, {"hour": "03", "wind_kmh": 19, "gust_kmh": 37, "wind_dir_deg": 147, "wind_from": "SSE"}, {"hour": "04", "wind_kmh": 18, "gust_kmh": 37, "wind_dir_deg": 150, "wind_from": "SSE"}, {"hour": "05", "wind_kmh": 17, "gust_kmh": 45, "wind_dir_deg": 121, "wind_from": "ESE"}, {"hour": "06", "wind_kmh": 17, "gust_kmh": 47, "wind_dir_deg": 109, "wind_from": "ESE"}, {"hour": "07", "wind_kmh": 15, "gust_kmh": 46, "wind_dir_deg": 93, "wind_from": "E"}, {"hour": "08", "wind_kmh": 15, "gust_kmh": 35, "wind_dir_deg": 98, "wind_from": "E"}, {"hour": "09", "wind_kmh": 13, "gust_kmh": 26, "wind_dir_deg": 101, "wind_from": "E"}, {"hour": "10", "wind_kmh": 12, "gust_kmh": 26, "wind_dir_deg": 91, "wind_from": "E"}, {"hour": "11", "wind_kmh": 12, "gust_kmh": 25, "wind_dir_deg": 111, "wind_from": "ESE"}, {"hour": "12", "wind_kmh": 13, "gust_kmh": 26, "wind_dir_deg": 84, "wind_from": "E"}, {"hour": "13", "wind_kmh": 13, "gust_kmh": 26, "wind_dir_deg": 72, "wind_from": "ENE"}, {"hour": "14", "wind_kmh": 11, "gust_kmh": 26, "wind_dir_deg": 73, "wind_from": "ENE"}, {"hour": "15", "wind_kmh": 11, "gust_kmh": 29, "wind_dir_deg": 62, "wind_from": "ENE"}, {"hour": "16", "wind_kmh": 11, "gust_kmh": 28, "wind_dir_deg": 65, "wind_from": "ENE"}, {"hour": "17", "wind_kmh": 9, "gust_kmh": 26, "wind_dir_deg": 66, "wind_from": "ENE"}], "neighbors": [{"name": "Balnearia", "code": "bal", "distance_km": 10.9, "direction": "S", "wind_kmh": 18, "wind_dir_deg": 9, "wind_from": "N", "precip_mm": 0, "eta_min": null}, {"name": "Marull", "code": "mar", "distance_km": 16.8, "direction": "OSO", "wind_kmh": 15, "wind_dir_deg": 19, "wind_from": "NNE", "precip_mm": 0, "eta_min": null}, {"name": "Altos de Chipión", "code": "chp", "distance_km": 32.4, "direction": "E", "wind_kmh": 20, "wind_dir_deg": 358, "wind_from": "N", "precip_mm": 0, "eta_min": null}], "weights": [{"model": "ICON", "pct": 32.0, "mae": 1.99}, {"model": "GFS", "pct": 28.1, "mae": 2.34}, {"model": "ECMWF", "pct": 24.0, "mae": 2.83}, {"model": "WEATHERNEXT3", "pct": 15.9, "mae": 4.51}], "shadow": [], "photos": [{"key": "laguna", "label": "Laguna", "hint": "Norte", "src": "photos/20261208T203304-laguna.jpg", "updated": "08-12 17:33", "caption": "Laguna", "vision": {"octas": 2, "types": ["cirrus", "stratocumulus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cielo mayormente despejado con un banco blanco alargado y plano de stratocumulus y algunos cirros finos y estriados hacia el norte; sin desarrollo vertical ni precipitación visible, así que el riesgo de tormenta es bajo."}}, {"key": "chipion", "label": "Chipión", "hint": "Este", "src": "photos/chipion-seed.jpg", "updated": null, "caption": "", "vision": null}, {"key": "balnearia", "label": "Balnearia", "hint": "Sur", "src": "photos/20261208T160902-S.jpg", "updated": "08-12 13:09", "caption": "Sur", "vision": {"octas": 4, "types": ["cirrus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cirros fibrosos y uncinus en largas bandas que cubren buena parte del cielo, con sol y cielo azul entre ellos, sin desarrollo vertical ni precipitación visible. Indicarían una corriente en altura de viento del oeste/suroeste, con posible cambio de tiempo más adelante si el velo se espesa."}}, {"key": "pueblo", "label": "Pueblo", "hint": "Sudeste", "src": "photos/pueblo-seed.jpg", "updated": null, "caption": "", "vision": null}], "alerts": {"recent": [{"time": "16:08", "sent_at": "2026-12-21T19:08:20Z", "title": "🌧️ Miramar de Ansenuza: llueve desde las 22 h", "body": "🌧️ Miramar de Ansenuza: llueve desde las 22 h\nHasta mañana a las 04 h aprox. Total esperado: 5,2 mm.\nConfianza baja: los modelos no coinciden (entre 0,4 y 13,5 mm). Puede llover bastante menos.\nLo más intenso de 00 h a 04 h: cae de forma débil (hasta 1,3 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▃ 0,5\n23 h  ▅ 0,8\n00 h  █ 1,3\n01 h  ▅ 0,8\n02 h  ▆ 1,0\n03 h  ▅ 0,8\n\nProbabilidad de lluvia: 86 %"}, {"time": "10:08", "sent_at": "2026-12-21T13:08:47Z", "title": "🧊 Riesgo de granizo alto en Miramar de Ansenuza", "body": "🧊 Riesgo de granizo alto en Miramar de Ansenuza\nDesde las 21 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."}], "event_open": true}, "pipeline": {"last_run_local": "18:08", "ok_24h": 1632, "total_24h": 2078}, "track": {"days_running": 29, "alerts_sent": 68, "best_model": "ICON", "best_mae": 1.99}, "verify_daily": [{"date": "2026-12-14", "fc_mm": 1.6, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 1.6}, {"date": "2026-12-13", "fc_mm": 29.4, "obs_mm": 27.1, "obs_source": "era5", "err_mm": 2.3}, {"date": "2026-12-12", "fc_mm": 3.1, "obs_mm": 0.2, "obs_source": "era5", "err_mm": 2.9}, {"date": "2026-12-11", "fc_mm": 0.9, "obs_mm": 0.7, "obs_source": "era5", "err_mm": 0.2}, {"date": "2026-12-10", "fc_mm": 0.1, "obs_mm": 0.1, "obs_source": "era5", "err_mm": -0.0}, {"date": "2026-12-09", "fc_mm": 14.4, "obs_mm": 7.2, "obs_source": "era5", "err_mm": 7.2}, {"date": "2026-12-08", "fc_mm": 2.9, "obs_mm": 3.9, "obs_source": "manual", "err_mm": -1.0}, {"date": "2026-12-07", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}], "cuenca": {"lagoon": {"available": true, "level_m": 0.68, "time_local": "21/12 17:00", "stale": false, "delta_7d_cm": 10, "delta_30d_cm": 14, "trend": "sube", "daily": [{"date": "2026-10-21", "m": 0.525}, {"date": "2026-10-22", "m": 0.51}, {"date": "2026-10-23", "m": 0.41}, {"date": "2026-10-24", "m": 0.345}, {"date": "2026-10-25", "m": 0.41}, {"date": "2026-10-26", "m": 0.53}, {"date": "2026-10-27", "m": 0.545}, {"date": "2026-10-28", "m": 0.52}, {"date": "2026-10-29", "m": 0.55}, {"date": "2026-10-30", "m": 0.54}, {"date": "2026-10-31", "m": 0.53}, {"date": "2026-11-01", "m": 0.54}, {"date": "2026-11-02", "m": 0.54}, {"date": "2026-11-03", "m": 0.54}, {"date": "2026-11-04", "m": 0.405}, {"date": "2026-11-05", "m": 0.535}, {"date": "2026-11-06", "m": 0.555}, {"date": "2026-11-07", "m": 0.235}, {"date": "2026-11-08", "m": 0.49}, {"date": "2026-11-09", "m": 0.57}, {"date": "2026-11-10", "m": 0.515}, {"date": "2026-11-11", "m": 0.49}, {"date": "2026-11-12", "m": 0.49}, {"date": "2026-11-13", "m": 0.5}, {"date": "2026-11-14", "m": 0.47}, {"date": "2026-11-15", "m": 0.52}, {"date": "2026-11-16", "m": 0.53}, {"date": "2026-11-17", "m": 0.52}, {"date": "2026-11-18", "m": 0.55}, {"date": "2026-11-19", "m": 0.58}, {"date": "2026-11-20", "m": 0.545}, {"date": "2026-11-21", "m": 0.54}, {"date": "2026-11-22", "m": 0.5}, {"date": "2026-11-23", "m": 0.55}, {"date": "2026-11-24", "m": 0.53}, {"date": "2026-11-25", "m": 0.57}, {"date": "2026-11-26", "m": 0.57}, {"date": "2026-11-27", "m": 0.585}, {"date": "2026-11-28", "m": 0.56}, {"date": "2026-11-29", "m": 0.57}, {"date": "2026-11-30", "m": 0.565}, {"date": "2026-12-01", "m": 0.58}, {"date": "2026-12-02", "m": 0.42}, {"date": "2026-12-03", "m": 0.575}, {"date": "2026-12-04", "m": 0.605}, {"date": "2026-12-05", "m": 0.61}, {"date": "2026-12-06", "m": 0.585}, {"date": "2026-12-07", "m": 0.575}, {"date": "2026-12-08", "m": 0.565}, {"date": "2026-12-09", "m": 0.53}, {"date": "2026-12-10", "m": 0.58}, {"date": "2026-12-11", "m": 0.575}, {"date": "2026-12-12", "m": 0.6}, {"date": "2026-12-13", "m": 0.61}, {"date": "2026-12-14", "m": 0.585}, {"date": "2026-12-15", "m": 0.65}, {"date": "2026-12-16", "m": 0.68}, {"date": "2026-12-17", "m": 0.7}, {"date": "2026-12-18", "m": 0.625}, {"date": "2026-12-19", "m": 0.63}, {"date": "2026-12-20", "m": 0.65}, {"date": "2026-12-21", "m": 0.68}]}, "satellite": {"available": true, "last_m": 69.16, "last_date": "20/11/2026", "age_days": 31, "max": {"m": 72.34, "date": "06/2003"}, "min": {"m": 67.28, "date": "11/2023"}, "above_min_m": 1.88, "below_max_m": 3.19, "vs_year_ago_m": 1.46, "first_year": 2002, "n": 622, "yearly": [{"y": 2002, "m": 71.73}, {"y": 2003, "m": 72.08}, {"y": 2004, "m": 71.54}, {"y": 2005, "m": 71.07}, {"y": 2006, "m": 70.5}, {"y": 2007, "m": 70.62}, {"y": 2008, "m": 70.2}, {"y": 2009, "m": 69.4}, {"y": 2010, "m": 69.17}, {"y": 2011, "m": 68.88}, {"y": 2012, "m": 68.16}, {"y": 2013, "m": 68.0}, {"y": 2014, "m": 68.56}, {"y": 2015, "m": 69.36}, {"y": 2016, "m": 69.89}, {"y": 2017, "m": 70.18}, {"y": 2018, "m": 69.58}, {"y": 2019, "m": 69.76}, {"y": 2020, "m": 69.58}, {"y": 2021, "m": 69.09}, {"y": 2022, "m": 68.45}, {"y": 2023, "m": 67.56}, {"y": 2024, "m": 67.77}, {"y": 2025, "m": 67.61}, {"y": 2026, "m": 68.74}], "series": [["2002-01-26", 71.61], ["2002-02-15", 71.52], ["2002-02-25", 71.58], ["2002-03-07", 71.67], ["2002-03-27", 71.49], ["2002-04-05", 71.6], ["2002-04-25", 71.79], ["2002-05-25", 71.86], ["2002-06-04", 71.91], ["2002-06-14", 71.74], ["2002-06-24", 71.92], ["2002-07-11", 71.72], ["2002-07-14", 71.89], ["2002-07-24", 71.8], ["2002-08-02", 71.74], ["2002-08-15", 71.72], ["2002-08-22", 71.9], ["2002-09-01", 71.82], ["2002-09-11", 71.76], ["2002-10-01", 71.84], ["2002-10-11", 71.73], ["2002-10-31", 71.75], ["2002-11-15", 71.66], ["2002-11-20", 71.69], ["2002-12-20", 71.59], ["2002-12-29", 71.81], ["2003-01-02", 71.63], ["2003-01-18", 71.74], ["2003-01-24", 71.74], ["2003-02-06", 71.87], ["2003-02-07", 71.89], ["2003-02-17", 71.93], ["2003-02-27", 71.88], ["2003-03-09", 72.0], ["2003-03-13", 71.87], ["2003-03-19", 72.02], ["2003-04-07", 72.08], ["2003-04-27", 72.11], ["2003-05-07", 72.28], ["2003-05-09", 72.25], ["2003-05-17", 72.12], ["2003-06-13", 72.34], ["2003-06-16", 72.17], ["2003-06-26", 72.28], ["2003-07-06", 72.26], ["2003-07-15", 72.21], ["2003-07-18", 72.25], ["2003-07-31", 72.14], ["2003-08-04", 72.26], ["2003-08-14", 72.29], ["2003-08-22", 72.08], ["2003-08-24", 72.21], ["2003-09-03", 72.24], ["2003-09-04", 72.18], ["2003-09-13", 72.14], ["2003-09-23", 72.18], ["2003-09-26", 72.15], ["2003-10-09", 72.01], ["2003-10-13", 72.27], ["2003-10-23", 72.15], ["2003-10-31", 71.95], ["2003-11-02", 72.02], ["2003-12-01", 72.09], ["2003-12-18", 71.87], ["2003-12-21", 72.05], ["2004-01-09", 71.98], ["2004-01-22", 71.77], ["2004-01-30", 71.92], ["2004-02-09", 71.89], ["2004-03-09", 71.75], ["2004-03-19", 71.7], ["2004-03-29", 71.67], ["2004-04-01", 71.53], ["2004-04-18", 71.54], ["2004-04-23", 71.56], ["2004-04-28", 71.7], ["2004-05-06", 71.56], ["2004-05-08", 71.76], ["2004-05-28", 71.62], ["2004-06-07", 71.66], ["2004-06-27", 71.77], ["2004-07-02", 71.64], ["2004-07-06", 71.68], ["2004-07-15", 71.47], ["2004-07-16", 71.54], ["2004-08-05", 71.38], ["2004-08-06", 71.42], ["2004-08-15", 71.46], ["2004-08-19", 71.39], ["2004-09-10", 71.46], ["2004-09-23", 71.32], ["2004-09-24", 71.5], ["2004-10-15", 71.44], ["2004-10-24", 71.3], ["2004-10-28", 71.33], ["2004-11-12", 71.33], ["2004-11-19", 71.22], ["2004-12-02", 71.15], ["2004-12-12", 71.28], ["2004-12-22", 71.31], ["2005-01-06", 71.17], ["2005-01-11", 71.28], ["2005-01-21", 71.18], ["2005-01-28", 71.09], ["2005-02-20", 71.16], ["2005-03-04", 71.04], ["2005-03-17", 71.1], ["2005-03-31", 71.25], ["2005-04-08", 71.11], ["2005-04-10", 71.32], ["2005-04-20", 71.28], ["2005-04-21", 71.1], ["2005-04-30", 71.23], ["2005-05-10", 71.37], ["2005-05-13", 71.08], ["2005-05-26", 71.13], ["2005-05-30", 71.11], ["2005-06-17", 71.19], ["2005-06-28", 71.11], ["2005-06-30", 71.07], ["2005-07-08", 71.11], ["2005-07-18", 71.17], ["2005-07-22", 71.02], ["2005-07-28", 71.02], ["2005-08-04", 71.04], ["2005-08-07", 71.05], ["2005-08-17", 71.07], ["2005-08-26", 71.09], ["2005-09-08", 71.01], ["2005-09-16", 71.08], ["2005-09-30", 70.97], ["2005-10-15", 70.92], ["2005-11-14", 70.84], ["2005-11-17", 70.78], ["2005-11-24", 70.96], ["2005-12-04", 70.82], ["2005-12-09", 70.75], ["2005-12-22", 70.78], ["2005-12-24", 70.88], ["2006-01-03", 70.73], ["2006-01-13", 70.67], ["2006-01-26", 70.62], ["2006-02-02", 70.69], ["2006-02-17", 70.61], ["2006-02-21", 70.68], ["2006-03-23", 70.73], ["2006-03-24", 70.6], ["2006-04-28", 70.5], ["2006-05-11", 70.52], ["2006-05-22", 70.61], ["2006-06-02", 70.52], ["2006-06-10", 70.6], ["2006-07-07", 70.65], ["2006-07-10", 70.69], ["2006-07-20", 70.49], ["2006-07-30", 70.51], ["2006-08-09", 70.42], ["2006-08-11", 70.51], ["2006-08-19", 70.64], ["2006-08-24", 70.45], ["2006-08-29", 70.46], ["2006-09-08", 70.55], ["2006-09-15", 70.4], ["2006-09-28", 70.32], ["2006-10-20", 70.26], ["2006-11-02", 70.1], ["2006-11-24", 70.11], ["2006-12-07", 70.15], ["2006-12-29", 70.24], ["2007-01-11", 70.13], ["2007-01-25", 70.19], ["2007-02-02", 70.09], ["2007-03-09", 70.22], ["2007-03-22", 70.17], ["2007-04-26", 70.63], ["2007-05-18", 70.83], ["2007-05-24", 70.86], ["2007-05-31", 70.69], ["2007-06-02", 70.81], ["2007-06-22", 70.83], ["2007-07-02", 70.9], ["2007-07-05", 70.83], ["2007-07-12", 70.81], ["2007-07-22", 70.63], ["2007-07-27", 70.62], ["2007-08-09", 70.64], ["2007-08-31", 70.79], ["2007-09-13", 70.69], ["2007-09-20", 70.86], ["2007-09-29", 70.75], ["2007-10-05", 70.79], ["2007-10-09", 70.77], ["2007-10-18", 70.69], ["2007-10-19", 70.87], ["2007-10-29", 70.65], ["2007-11-09", 70.65], ["2007-11-18", 70.49], ["2007-11-22", 70.46], ["2007-11-28", 70.6], ["2007-12-14", 70.15], ["2008-01-16", 70.06], ["2008-01-18", 70.02], ["2008-01-31", 70.13], ["2008-02-15", 70.17], ["2008-03-06", 70.32], ["2008-03-26", 70.52], ["2008-03-28", 70.36], ["2008-04-05", 70.37], ["2008-04-10", 70.3], ["2008-04-15", 70.33], ["2008-05-02", 70.33], ["2008-05-15", 70.28], ["2008-05-24", 70.22], ["2008-06-06", 70.21], ["2008-06-13", 70.27], ["2008-06-19", 70.14], ["2008-07-03", 70.27], ["2008-07-11", 70.32], ["2008-07-13", 70.17], ["2008-07-23", 70.27], ["2008-07-24", 70.22], ["2008-08-02", 70.28], ["2008-08-15", 70.25], ["2008-08-22", 70.13], ["2008-09-01", 70.16], ["2008-09-19", 70.01], ["2008-09-30", 70.09], ["2008-10-10", 70.09], ["2008-10-20", 70.11], ["2008-10-24", 70.01], ["2008-11-06", 70.05], ["2008-11-28", 69.85], ["2009-01-02", 69.84], ["2009-01-07", 69.98], ["2009-01-15", 69.79], ["2009-02-06", 69.78], ["2009-02-16", 69.62], ["2009-02-19", 69.56], ["2009-03-13", 69.75], ["2009-03-28", 69.6], ["2009-04-17", 69.62], ["2009-04-30", 69.47], ["2009-05-06", 69.6], ["2009-05-22", 69.59], ["2009-06-04", 69.45], ["2009-06-05", 69.25], ["2009-06-26", 69.45], ["2009-07-09", 69.34], ["2009-07-15", 69.36], ["2009-07-31", 69.38], ["2009-08-13", 69.39], ["2009-08-14", 69.18], ["2009-08-24", 69.17], ["2009-09-04", 69.25], ["2009-09-12", 69.08], ["2009-09-17", 69.14], ["2009-10-02", 69.18], ["2009-10-09", 69.22], ["2009-11-13", 69.12], ["2009-11-21", 69.0], ["2009-12-21", 68.85], ["2009-12-31", 68.89], ["2010-01-22", 69.21], ["2010-02-04", 69.11], ["2010-02-26", 69.35], ["2010-03-11", 69.28], ["2010-04-02", 69.21], ["2010-04-15", 69.21], ["2010-05-07", 69.24], ["2010-05-18", 69.14], ["2010-06-11", 69.27], ["2010-06-24", 69.27], ["2010-07-16", 69.14], ["2010-07-27", 69.08], ["2010-07-29", 69.16], ["2010-08-06", 69.06], ["2010-08-15", 69.13], ["2010-08-20", 69.12], ["2010-08-25", 69.12], ["2010-09-24", 69.06], ["2010-10-07", 69.13], ["2011-04-01", 68.74], ["2011-05-30", 68.81], ["2011-06-19", 69.11], ["2011-08-07", 69.37], ["2011-08-27", 68.81], ["2011-09-06", 68.69], ["2011-09-26", 68.62], ["2012-04-11", 68.3], ["2012-05-31", 68.0], ["2012-06-10", 68.26], ["2012-06-30", 68.14], ["2012-07-10", 68.17], ["2012-07-19", 68.19], ["2012-07-29", 68.1], ["2013-03-24", 68.23], ["2013-04-06", 68.23], ["2013-04-28", 68.22], ["2013-05-11", 68.13], ["2013-06-02", 68.2], ["2013-06-15", 68.06], ["2013-07-02", 68.05], ["2013-07-07", 68.06], ["2013-07-20", 68.03], ["2013-08-20", 67.79], ["2013-08-24", 67.88], ["2013-08-30", 67.78], ["2013-09-15", 67.91], ["2013-09-28", 67.89], ["2013-10-20", 67.79], ["2013-11-02", 67.81], ["2013-11-24", 68.05], ["2013-12-07", 67.91], ["2013-12-29", 68.02], ["2014-01-11", 67.89], ["2014-02-02", 67.87], ["2014-02-15", 67.67], ["2014-03-22", 68.24], ["2014-03-26", 68.13], ["2014-04-26", 68.66], ["2014-05-18", 68.89], ["2014-05-31", 68.92], ["2014-06-23", 68.77], ["2014-07-03", 68.8], ["2014-07-05", 68.84], ["2014-07-13", 68.75], ["2014-08-09", 68.79], ["2014-08-22", 68.63], ["2014-08-31", 68.81], ["2014-09-13", 68.78], ["2014-10-05", 68.79], ["2014-10-18", 68.62], ["2014-10-30", 68.61], ["2014-11-22", 68.66], ["2014-12-14", 68.65], ["2014-12-27", 68.56], ["2015-01-18", 68.81], ["2015-01-31", 68.73], ["2015-02-22", 68.92], ["2015-03-07", 69.25], ["2015-03-29", 69.44], ["2015-04-11", 69.42], ["2015-04-27", 69.46], ["2015-05-03", 69.53], ["2015-05-16", 69.44], ["2015-06-07", 69.41], ["2015-06-20", 69.51], ["2015-07-12", 69.45], ["2015-08-16", 69.67], ["2015-08-29", 69.59], ["2015-09-20", 69.64], ["2015-10-22", 69.43], ["2015-10-25", 69.53], ["2015-11-07", 69.41], ["2015-11-11", 69.33], ["2015-12-01", 69.28], ["2015-12-12", 69.37], ["2016-01-03", 69.22], ["2016-01-16", 69.3], ["2016-02-07", 69.34], ["2016-02-20", 69.4], ["2016-03-13", 69.47], ["2016-03-26", 69.43], ["2016-04-25", 69.66], ["2016-05-22", 70.06], ["2016-05-28", 69.91], ["2016-06-04", 69.96], ["2016-06-16", 70.01], ["2016-06-18", 70.14], ["2016-06-26", 69.98], ["2016-07-06", 70.13], ["2016-08-15", 70.17], ["2016-09-07", 70.31], ["2016-10-04", 70.29], ["2016-10-13", 70.16], ["2016-10-31", 70.3], ["2016-11-27", 70.14], ["2016-12-24", 70.31], ["2017-01-11", 70.15], ["2017-01-20", 70.4], ["2017-02-09", 70.12], ["2017-02-16", 70.37], ["2017-03-01", 70.22], ["2017-03-15", 70.37], ["2017-04-11", 70.39], ["2017-05-08", 70.19], ["2017-05-19", 70.04], ["2017-06-08", 69.99], ["2017-07-08", 70.01], ["2017-08-07", 70.15], ["2017-09-06", 70.14], ["2017-09-15", 70.0], ["2017-09-25", 70.05], ["2017-10-17", 70.22], ["2017-11-13", 70.3], ["2017-12-10", 70.12], ["2018-01-03", 69.9], ["2018-01-06", 70.02], ["2018-02-01", 69.85], ["2018-02-02", 69.93], ["2018-03-01", 69.79], ["2018-03-23", 69.48], ["2018-03-28", 69.67], ["2018-04-12", 69.42], ["2018-04-22", 69.49], ["2018-04-24", 69.67], ["2018-05-21", 69.7], ["2018-06-17", 69.69], ["2018-06-20", 69.51], ["2018-06-30", 69.54], ["2018-07-14", 69.65], ["2018-07-30", 69.5], ["2018-08-10", 69.59], ["2018-08-29", 69.4], ["2018-09-06", 69.58], ["2018-09-07", 69.41], ["2018-09-17", 69.37], ["2018-10-03", 69.49], ["2018-10-07", 69.31], ["2018-10-17", 69.28], ["2018-10-30", 69.5], ["2018-12-14", 69.52], ["2018-12-23", 69.37], ["2019-01-10", 69.51], ["2019-01-19", 69.42], ["2019-02-06", 69.52], ["2019-02-15", 69.42], ["2019-03-05", 69.53], ["2019-03-14", 69.47], ["2019-04-01", 69.52], ["2019-04-10", 69.48], ["2019-04-28", 69.57], ["2019-05-07", 69.71], ["2019-06-02", 69.92], ["2019-06-03", 69.87], ["2019-06-12", 69.83], ["2019-06-21", 70.01], ["2019-06-30", 69.87], ["2019-07-27", 69.91], ["2019-08-14", 70.05], ["2019-08-23", 69.98], ["2019-09-10", 69.91], ["2019-09-19", 69.93], ["2019-09-29", 69.82], ["2019-10-07", 69.96], ["2019-10-16", 69.78], ["2019-11-03", 69.9], ["2019-11-12", 69.88], ["2019-11-30", 69.9], ["2019-12-09", 69.8], ["2019-12-27", 69.86], ["2020-01-05", 69.81], ["2020-01-23", 69.81], ["2020-02-01", 69.75], ["2020-02-19", 69.89], ["2020-02-28", 69.85], ["2020-03-17", 69.85], ["2020-03-26", 69.69], ["2020-04-13", 69.77], ["2020-04-22", 69.69], ["2020-05-19", 69.72], ["2020-06-06", 69.73], ["2020-06-15", 69.67], ["2020-07-03", 69.74], ["2020-07-12", 69.69], ["2020-07-30", 69.71], ["2020-08-02", 69.63], ["2020-08-08", 69.58], ["2020-08-21", 69.43], ["2020-08-26", 69.44], ["2020-08-31", 69.22], ["2020-09-10", 69.28], ["2020-10-01", 69.28], ["2020-10-28", 69.28], ["2020-11-15", 69.42], ["2020-11-24", 69.32], ["2020-12-12", 69.31], ["2020-12-21", 69.21], ["2021-01-08", 69.19], ["2021-01-17", 69.04], ["2021-02-04", 69.17], ["2021-02-13", 69.14], ["2021-03-03", 69.23], ["2021-03-12", 69.06], ["2021-03-30", 69.1], ["2021-04-06", 69.11], ["2021-04-08", 69.28], ["2021-05-05", 69.12], ["2021-05-06", 69.09], ["2021-05-16", 69.17], ["2021-05-23", 69.18], ["2021-06-19", 69.29], ["2021-06-28", 69.09], ["2021-07-05", 69.06], ["2021-07-16", 69.08], ["2021-07-25", 69.13], ["2021-08-03", 69.06], ["2021-08-12", 69.0], ["2021-08-13", 69.06], ["2021-08-21", 69.14], ["2021-09-08", 69.15], ["2021-09-12", 69.07], ["2021-09-17", 69.04], ["2021-10-05", 69.09], ["2021-10-14", 68.98], ["2021-11-10", 68.92], ["2021-11-28", 68.94], ["2021-12-07", 68.93], ["2021-12-25", 68.86], ["2022-01-03", 68.8], ["2022-01-09", 68.66], ["2022-01-21", 68.78], ["2022-01-30", 68.67], ["2022-02-17", 68.72], ["2022-02-26", 68.51], ["2022-03-25", 68.46], ["2022-04-12", 68.63], ["2022-04-21", 68.56], ["2022-05-09", 68.66], ["2022-05-18", 68.46], ["2022-06-05", 68.41], ["2022-06-14", 68.5], ["2022-07-07", 68.35], ["2022-07-16", 68.33], ["2022-07-26", 68.44], ["2022-07-29", 68.53], ["2022-08-07", 68.42], ["2022-08-25", 68.49], ["2022-09-03", 68.36], ["2022-09-21", 68.42], ["2022-09-30", 68.3], ["2022-10-18", 68.32], ["2022-10-27", 68.21], ["2022-11-14", 68.21], ["2022-11-23", 68.16], ["2022-12-11", 68.16], ["2022-12-20", 68.05], ["2023-01-07", 68.0], ["2023-01-16", 67.87], ["2023-02-03", 67.87], ["2023-02-12", 67.8], ["2023-03-02", 67.78], ["2023-03-11", 67.72], ["2023-03-29", 67.8], ["2023-04-07", 67.6], ["2023-04-25", 67.42], ["2023-05-04", 67.5], ["2023-05-22", 67.68], ["2023-05-31", 67.64], ["2023-06-18", 67.49], ["2023-06-27", 67.6], ["2023-06-28", 67.6], ["2023-07-15", 67.69], ["2023-07-24", 67.6], ["2023-08-20", 67.54], ["2023-09-07", 67.58], ["2023-09-16", 67.5], ["2023-09-26", 67.39], ["2023-10-04", 67.45], ["2023-10-13", 67.38], ["2023-10-16", 67.29], ["2023-10-31", 67.37], ["2023-11-09", 67.28], ["2023-11-24", 67.33], ["2023-11-27", 67.42], ["2023-12-06", 67.33], ["2023-12-24", 67.41], ["2024-01-29", 67.48], ["2024-02-25", 67.69], ["2024-03-14", 67.86], ["2024-03-23", 67.72], ["2024-04-10", 67.8], ["2024-04-19", 67.8], ["2024-05-07", 67.88], ["2024-05-16", 67.84], ["2024-06-03", 67.87], ["2024-06-30", 67.66], ["2024-07-27", 67.89], ["2024-08-23", 67.84], ["2024-09-19", 67.89], ["2024-12-09", 67.52], ["2025-01-05", 67.51], ["2025-02-01", 67.44], ["2025-02-28", 67.3], ["2025-03-27", 67.42], ["2025-04-23", 67.58], ["2025-05-03", 67.5], ["2025-05-20", 67.68], ["2025-06-16", 67.67], ["2025-07-13", 67.73], ["2025-08-09", 67.75], ["2025-09-05", 67.83], ["2025-10-02", 67.81], ["2025-10-29", 67.66], ["2025-11-25", 67.7], ["2025-12-22", 67.62], ["2026-01-18", 67.78], ["2026-01-27", 67.6], ["2026-02-14", 67.67], ["2026-02-23", 67.68], ["2026-03-13", 67.91], ["2026-03-22", 67.91], ["2026-04-09", 68.16], ["2026-04-18", 68.34], ["2026-05-06", 68.76], ["2026-05-15", 68.88], ["2026-06-02", 69.06], ["2026-06-03", 69.01], ["2026-06-11", 69.02], ["2026-06-23", 69.17], ["2026-06-29", 69.24], ["2026-07-08", 69.19], ["2026-07-26", 69.28], ["2026-08-04", 69.19], ["2026-08-22", 69.26], ["2026-08-31", 69.19], ["2026-09-18", 69.26], ["2026-09-27", 69.31], ["2026-10-15", 69.03], ["2026-10-24", 69.0], ["2026-11-11", 69.18], ["2026-11-20", 69.16]], "gauge_offset": {"m": 68.65, "n": 3, "spread_cm": 9, "level_msnm_est": 69.33}}, "river": [{"code": 10475, "name": "Simoca", "place": "Río Salí · Tucumán (entra al embalse)", "available": true, "level_m": 2.46, "time_local": "21/12 07:00", "stale": false, "delta_24h_cm": -15, "delta_7d_cm": -6, "trend": "baja"}, {"code": 10802, "name": "Río Hondo – La Escuela", "place": "Río Dulce · Termas de Río Hondo", "available": true, "level_m": 2.73, "time_local": "21/12 17:00", "stale": false, "delta_24h_cm": 0, "delta_7d_cm": 39, "trend": "sube"}, {"code": 10820, "name": "Dique Los Quiroga", "place": "Río Dulce · Santiago del Estero", "available": true, "level_m": 2.78, "time_local": "21/12 08:00", "stale": false, "delta_24h_cm": 0, "delta_7d_cm": 19, "trend": "sube"}, {"code": 10817, "name": "Tuhama", "place": "Río Dulce · Silípica", "available": true, "level_m": 2.73, "time_local": "21/12 16:00", "stale": false, "delta_24h_cm": 0, "delta_7d_cm": 52, "trend": "sube"}, {"code": 10821, "name": "Villa San Martín", "place": "Río Dulce · Loreto", "available": true, "level_m": 3.58, "time_local": "21/12 16:00", "stale": false, "delta_24h_cm": 4, "delta_7d_cm": 58, "trend": "sube"}, {"code": 10823, "name": "Paso de los Oscares", "place": "Río Dulce · bañados", "available": true, "level_m": 2.47, "time_local": "21/12 16:00", "stale": false, "delta_24h_cm": 12, "delta_7d_cm": null, "trend": "sin datos suficientes"}, {"code": 10852, "name": "Paso de la Cina", "place": "Río Dulce · última antes de la laguna", "available": true, "level_m": 7.6, "time_local": "21/12 08:00", "stale": false, "delta_24h_cm": -2, "delta_7d_cm": -2, "trend": "estable"}], "gauges": [{"code": 10453, "name": "Piedra Grande", "place": "Aconquija · 500 m · Tucumán", "available": true, "mm_24h": 0.0, "mm_7d": 13.8, "mm_30d": 330.2, "since_local": "21/11 20:00", "partial_30d": false, "time_local": "21/12 16:00"}, {"code": 220273, "name": "Concepción", "place": "Tucumán", "available": true, "mm_24h": 0.2, "mm_7d": 1.8, "mm_30d": 38.0, "since_local": "21/11 18:10", "partial_30d": false, "time_local": "21/12 18:00"}, {"code": 220274, "name": "Lamadrid", "place": "Tucumán", "available": true, "mm_24h": 0.0, "mm_7d": 0.4, "mm_30d": 47.6, "since_local": "21/11 18:10", "partial_30d": false, "time_local": "21/12 18:00"}, {"code": 10802, "name": "Río Hondo – La Escuela", "place": "Termas de Río Hondo", "available": true, "mm_24h": 0.0, "mm_7d": 2.5, "mm_30d": 18.8, "since_local": "10/12 14:00", "partial_30d": true, "time_local": "21/12 17:00"}, {"code": 220231, "name": "Miramar", "place": "Mar de Ansenuza", "available": true, "mm_24h": 0.0, "mm_7d": 1.8, "mm_30d": 47.0, "since_local": "21/11 18:10", "partial_30d": false, "time_local": "21/12 18:00"}], "basin": {"points": [{"key": "aconquija", "name": "Ladera del Aconquija", "past_7d": 99.4, "past_30d": 372.2, "next_7d": 119.8, "available": true, "daily": [{"date": "2026-11-21", "mm": 21.9}, {"date": "2026-11-22", "mm": 14.3}, {"date": "2026-11-23", "mm": 4.0}, {"date": "2026-11-24", "mm": 31.2}, {"date": "2026-11-25", "mm": 21.9}, {"date": "2026-11-26", "mm": 13.0}, {"date": "2026-11-27", "mm": 2.8}, {"date": "2026-11-28", "mm": 0.1}, {"date": "2026-11-29", "mm": 0.5}, {"date": "2026-11-30", "mm": 1.8}, {"date": "2026-12-01", "mm": 3.7}, {"date": "2026-12-02", "mm": 26.7}, {"date": "2026-12-03", "mm": 10.6}, {"date": "2026-12-04", "mm": 2.7}, {"date": "2026-12-05", "mm": 1.1}, {"date": "2026-12-06", "mm": 0.4}, {"date": "2026-12-07", "mm": 4.1}, {"date": "2026-12-08", "mm": 4.7}, {"date": "2026-12-09", "mm": 8.0}, {"date": "2026-12-10", "mm": 30.6}, {"date": "2026-12-11", "mm": 11.0}, {"date": "2026-12-12", "mm": 0.3}, {"date": "2026-12-13", "mm": 57.4}, {"date": "2026-12-14", "mm": 57.5}, {"date": "2026-12-15", "mm": 2.4}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 28.1}, {"date": "2026-12-19", "mm": 11.4}, {"date": "2026-12-20", "mm": 0.0}, {"date": "2026-12-21", "mm": 0.3}, {"date": "2026-12-22", "mm": 0.0}, {"date": "2026-12-23", "mm": 0.1}, {"date": "2026-12-24", "mm": 42.1}, {"date": "2026-12-25", "mm": 10.7}, {"date": "2026-12-26", "mm": 66.6}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}, {"key": "tucuman", "name": "San Miguel de Tucumán", "past_7d": 57.1, "past_30d": 219.7, "next_7d": 114.9, "available": true, "daily": [{"date": "2026-11-21", "mm": 18.4}, {"date": "2026-11-22", "mm": 11.0}, {"date": "2026-11-23", "mm": 3.3}, {"date": "2026-11-24", "mm": 10.8}, {"date": "2026-11-25", "mm": 15.7}, {"date": "2026-11-26", "mm": 3.6}, {"date": "2026-11-27", "mm": 0.0}, {"date": "2026-11-28", "mm": 0.4}, {"date": "2026-11-29", "mm": 1.0}, {"date": "2026-11-30", "mm": 1.8}, {"date": "2026-12-01", "mm": 9.8}, {"date": "2026-12-02", "mm": 34.8}, {"date": "2026-12-03", "mm": 7.9}, {"date": "2026-12-04", "mm": 0.0}, {"date": "2026-12-05", "mm": 0.0}, {"date": "2026-12-06", "mm": 0.0}, {"date": "2026-12-07", "mm": 1.3}, {"date": "2026-12-08", "mm": 2.2}, {"date": "2026-12-09", "mm": 2.3}, {"date": "2026-12-10", "mm": 22.4}, {"date": "2026-12-11", "mm": 8.0}, {"date": "2026-12-12", "mm": 0.2}, {"date": "2026-12-13", "mm": 7.7}, {"date": "2026-12-14", "mm": 36.0}, {"date": "2026-12-15", "mm": 4.1}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 15.7}, {"date": "2026-12-19", "mm": 1.2}, {"date": "2026-12-20", "mm": 0.1}, {"date": "2026-12-21", "mm": 0.0}, {"date": "2026-12-22", "mm": 0.2}, {"date": "2026-12-23", "mm": 0.1}, {"date": "2026-12-24", "mm": 7.4}, {"date": "2026-12-25", "mm": 6.4}, {"date": "2026-12-26", "mm": 100.8}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}, {"key": "termas", "name": "Termas de Río Hondo", "past_7d": 19.9, "past_30d": 102.9, "next_7d": 34.0, "available": true, "daily": [{"date": "2026-11-21", "mm": 0.1}, {"date": "2026-11-22", "mm": 3.4}, {"date": "2026-11-23", "mm": 0.2}, {"date": "2026-11-24", "mm": 4.6}, {"date": "2026-11-25", "mm": 4.5}, {"date": "2026-11-26", "mm": 1.0}, {"date": "2026-11-27", "mm": 0.8}, {"date": "2026-11-28", "mm": 0.0}, {"date": "2026-11-29", "mm": 1.1}, {"date": "2026-11-30", "mm": 6.2}, {"date": "2026-12-01", "mm": 0.5}, {"date": "2026-12-02", "mm": 6.3}, {"date": "2026-12-03", "mm": 0.0}, {"date": "2026-12-04", "mm": 0.0}, {"date": "2026-12-05", "mm": 0.0}, {"date": "2026-12-06", "mm": 0.0}, {"date": "2026-12-07", "mm": 4.2}, {"date": "2026-12-08", "mm": 3.5}, {"date": "2026-12-09", "mm": 1.3}, {"date": "2026-12-10", "mm": 29.9}, {"date": "2026-12-11", "mm": 3.0}, {"date": "2026-12-12", "mm": 2.1}, {"date": "2026-12-13", "mm": 10.3}, {"date": "2026-12-14", "mm": 11.8}, {"date": "2026-12-15", "mm": 3.6}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 4.0}, {"date": "2026-12-19", "mm": 0.4}, {"date": "2026-12-20", "mm": 0.1}, {"date": "2026-12-21", "mm": 0.0}, {"date": "2026-12-22", "mm": 0.0}, {"date": "2026-12-23", "mm": 0.0}, {"date": "2026-12-24", "mm": 5.7}, {"date": "2026-12-25", "mm": 4.3}, {"date": "2026-12-26", "mm": 24.0}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}, {"key": "santiago", "name": "Santiago del Estero", "past_7d": 21.6, "past_30d": 69.5, "next_7d": 29.5, "available": true, "daily": [{"date": "2026-11-21", "mm": 0.0}, {"date": "2026-11-22", "mm": 1.2}, {"date": "2026-11-23", "mm": 0.0}, {"date": "2026-11-24", "mm": 6.6}, {"date": "2026-11-25", "mm": 1.6}, {"date": "2026-11-26", "mm": 0.1}, {"date": "2026-11-27", "mm": 0.1}, {"date": "2026-11-28", "mm": 0.0}, {"date": "2026-11-29", "mm": 0.1}, {"date": "2026-11-30", "mm": 4.3}, {"date": "2026-12-01", "mm": 5.0}, {"date": "2026-12-02", "mm": 1.2}, {"date": "2026-12-03", "mm": 0.0}, {"date": "2026-12-04", "mm": 0.0}, {"date": "2026-12-05", "mm": 0.0}, {"date": "2026-12-06", "mm": 0.1}, {"date": "2026-12-07", "mm": 0.5}, {"date": "2026-12-08", "mm": 10.2}, {"date": "2026-12-09", "mm": 0.3}, {"date": "2026-12-10", "mm": 8.7}, {"date": "2026-12-11", "mm": 2.3}, {"date": "2026-12-12", "mm": 2.5}, {"date": "2026-12-13", "mm": 3.1}, {"date": "2026-12-14", "mm": 2.7}, {"date": "2026-12-15", "mm": 0.0}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 12.0}, {"date": "2026-12-19", "mm": 6.9}, {"date": "2026-12-20", "mm": 0.0}, {"date": "2026-12-21", "mm": 0.0}, {"date": "2026-12-22", "mm": 0.0}, {"date": "2026-12-23", "mm": 0.0}, {"date": "2026-12-24", "mm": 1.7}, {"date": "2026-12-25", "mm": 3.2}, {"date": "2026-12-26", "mm": 24.6}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}], "today": "2026-12-21", "avg_past_7d": 49.5, "avg_past_30d": 191.1, "avg_next_7d": 74.5}, "headline": {"title": "La laguna sube: 0,68 m", "sub": "En la cuenca alta del río Dulce llovieron ~50 mm en 7 días y se esperan ~74 mm esta semana."}}};</script>
+<script>window.LLUVIA = {"generated_at": "2026-12-21T21:26:10Z", "generated_local": "lun 21 dic · 18:26", "location": {"name": "Miramar de Ansenuza", "code": "mir"}, "now": {"precip_mm": 0.0, "raining": false, "wind_kmh": 23, "gust_kmh": 37, "temp_c": 33, "wind_dir_deg": 16, "wind_from": "NNE"}, "next12": {"total_mm": 6.5, "prob": 90, "spread": [0.4, 3.0, 5.6, 24.4]}, "headline": {"title": "Llueve desde las 22 h", "sub": "Hasta mañana a las 06 h aprox. Total esperado: 6,5 mm."}, "scene": "soon", "night": false, "ground": null, "days": [{"code": "hoy", "label": "Hoy", "short": "Hoy", "tmin": 28, "tmax": 35, "date": "21 dic", "mm": 1.7, "prob": 39, "gust": 39, "wind_kmh": 17, "wind_dir_deg": 81, "wind_from": "E", "rain_from_hour": 22, "rain_to_hour": 23, "peak_hour": 23, "cond": "Lluvia débil", "state": "rain", "status": "Lluvia · pico 23 h", "partial": true}, {"code": "d+1", "label": "Martes", "short": "Mañana", "tmin": 24, "tmax": 33, "date": "22 dic", "mm": 8.4, "prob": 71, "gust": 47, "wind_kmh": 14, "wind_dir_deg": 107, "wind_from": "ESE", "rain_from_hour": 0, "rain_to_hour": 23, "peak_hour": 0, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 00 h", "partial": false}, {"code": "d+2", "label": "Miércoles", "short": "Miércoles", "tmin": 24, "tmax": 33, "date": "23 dic", "mm": 9.0, "prob": 53, "gust": 57, "wind_kmh": 16, "wind_dir_deg": 141, "wind_from": "SE", "rain_from_hour": 0, "rain_to_hour": 23, "peak_hour": 1, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 01 h", "partial": false}, {"code": "d+3", "label": "Jueves", "short": "Jueves", "tmin": 24, "tmax": 31, "date": "24 dic", "mm": 14.6, "prob": 81, "gust": 46, "wind_kmh": 19, "wind_dir_deg": 166, "wind_from": "SSE", "rain_from_hour": 0, "rain_to_hour": 14, "peak_hour": 0, "cond": "Lluvia moderada", "state": "rain", "status": "Lluvia · pico 00 h", "partial": false}], "hourly": [{"hour": "18", "mm": 0.0, "prob": 2}, {"hour": "19", "mm": 0.01, "prob": 4}, {"hour": "20", "mm": 0.02, "prob": 9}, {"hour": "21", "mm": 0.05, "prob": 12}, {"hour": "22", "mm": 0.63, "prob": 31}, {"hour": "23", "mm": 1.0, "prob": 39}, {"hour": "00", "mm": 1.57, "prob": 52}, {"hour": "01", "mm": 0.69, "prob": 60}, {"hour": "02", "mm": 0.83, "prob": 62}, {"hour": "03", "mm": 0.59, "prob": 64}, {"hour": "04", "mm": 0.53, "prob": 66}, {"hour": "05", "mm": 0.67, "prob": 62}, {"hour": "06", "mm": 0.4, "prob": 53}, {"hour": "07", "mm": 0.32, "prob": 47}, {"hour": "08", "mm": 0.3, "prob": 43}, {"hour": "09", "mm": 0.21, "prob": 33}, {"hour": "10", "mm": 0.28, "prob": 35}, {"hour": "11", "mm": 0.3, "prob": 35}, {"hour": "12", "mm": 0.28, "prob": 32}, {"hour": "13", "mm": 0.2, "prob": 28}, {"hour": "14", "mm": 0.17, "prob": 22}, {"hour": "15", "mm": 0.15, "prob": 17}, {"hour": "16", "mm": 0.05, "prob": 16}, {"hour": "17", "mm": 0.05, "prob": 11}], "wind_hours": [{"hour": "18", "wind_kmh": 18, "gust_kmh": 34, "wind_dir_deg": 36, "wind_from": "NE"}, {"hour": "19", "wind_kmh": 15, "gust_kmh": 34, "wind_dir_deg": 60, "wind_from": "ENE"}, {"hour": "20", "wind_kmh": 14, "gust_kmh": 30, "wind_dir_deg": 84, "wind_from": "E"}, {"hour": "21", "wind_kmh": 16, "gust_kmh": 28, "wind_dir_deg": 96, "wind_from": "E"}, {"hour": "22", "wind_kmh": 18, "gust_kmh": 34, "wind_dir_deg": 107, "wind_from": "ESE"}, {"hour": "23", "wind_kmh": 18, "gust_kmh": 39, "wind_dir_deg": 142, "wind_from": "SE"}, {"hour": "00", "wind_kmh": 14, "gust_kmh": 47, "wind_dir_deg": 107, "wind_from": "ESE"}, {"hour": "01", "wind_kmh": 10, "gust_kmh": 33, "wind_dir_deg": 135, "wind_from": "SE"}, {"hour": "02", "wind_kmh": 15, "gust_kmh": 44, "wind_dir_deg": 148, "wind_from": "SSE"}, {"hour": "03", "wind_kmh": 19, "gust_kmh": 37, "wind_dir_deg": 147, "wind_from": "SSE"}, {"hour": "04", "wind_kmh": 18, "gust_kmh": 37, "wind_dir_deg": 150, "wind_from": "SSE"}, {"hour": "05", "wind_kmh": 17, "gust_kmh": 45, "wind_dir_deg": 121, "wind_from": "ESE"}, {"hour": "06", "wind_kmh": 17, "gust_kmh": 47, "wind_dir_deg": 109, "wind_from": "ESE"}, {"hour": "07", "wind_kmh": 15, "gust_kmh": 46, "wind_dir_deg": 93, "wind_from": "E"}, {"hour": "08", "wind_kmh": 15, "gust_kmh": 35, "wind_dir_deg": 98, "wind_from": "E"}, {"hour": "09", "wind_kmh": 13, "gust_kmh": 26, "wind_dir_deg": 101, "wind_from": "E"}, {"hour": "10", "wind_kmh": 12, "gust_kmh": 26, "wind_dir_deg": 91, "wind_from": "E"}, {"hour": "11", "wind_kmh": 12, "gust_kmh": 25, "wind_dir_deg": 111, "wind_from": "ESE"}, {"hour": "12", "wind_kmh": 13, "gust_kmh": 26, "wind_dir_deg": 84, "wind_from": "E"}, {"hour": "13", "wind_kmh": 13, "gust_kmh": 26, "wind_dir_deg": 72, "wind_from": "ENE"}, {"hour": "14", "wind_kmh": 11, "gust_kmh": 26, "wind_dir_deg": 73, "wind_from": "ENE"}, {"hour": "15", "wind_kmh": 11, "gust_kmh": 29, "wind_dir_deg": 62, "wind_from": "ENE"}, {"hour": "16", "wind_kmh": 11, "gust_kmh": 28, "wind_dir_deg": 65, "wind_from": "ENE"}, {"hour": "17", "wind_kmh": 9, "gust_kmh": 26, "wind_dir_deg": 66, "wind_from": "ENE"}], "neighbors": [{"name": "Balnearia", "code": "bal", "distance_km": 10.9, "direction": "S", "wind_kmh": 16, "wind_dir_deg": 8, "wind_from": "N", "precip_mm": 0, "eta_min": null}, {"name": "Marull", "code": "mar", "distance_km": 16.8, "direction": "OSO", "wind_kmh": 14, "wind_dir_deg": 17, "wind_from": "NNE", "precip_mm": 0, "eta_min": null}, {"name": "Altos de Chipión", "code": "chp", "distance_km": 32.4, "direction": "E", "wind_kmh": 20, "wind_dir_deg": 359, "wind_from": "N", "precip_mm": 0, "eta_min": null}], "weights": [{"model": "ICON", "pct": 32.0, "mae": 1.99}, {"model": "GFS", "pct": 28.1, "mae": 2.34}, {"model": "ECMWF", "pct": 24.0, "mae": 2.83}, {"model": "WEATHERNEXT3", "pct": 15.9, "mae": 4.51}], "shadow": [], "photos": [{"key": "laguna", "label": "Laguna", "hint": "Norte", "src": "photos/20261208T203304-laguna.jpg", "updated": "08-12 17:33", "caption": "Laguna", "vision": {"octas": 2, "types": ["cirrus", "stratocumulus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cielo mayormente despejado con un banco blanco alargado y plano de stratocumulus y algunos cirros finos y estriados hacia el norte; sin desarrollo vertical ni precipitación visible, así que el riesgo de tormenta es bajo."}}, {"key": "chipion", "label": "Chipión", "hint": "Este", "src": "photos/chipion-seed.jpg", "updated": null, "caption": "", "vision": null}, {"key": "balnearia", "label": "Balnearia", "hint": "Sur", "src": "photos/20261208T160902-S.jpg", "updated": "08-12 13:09", "caption": "Sur", "vision": {"octas": 4, "types": ["cirrus"], "vertical": "none", "precip": "none", "risk": "low", "notes": "Cirros fibrosos y uncinus en largas bandas que cubren buena parte del cielo, con sol y cielo azul entre ellos, sin desarrollo vertical ni precipitación visible. Indicarían una corriente en altura de viento del oeste/suroeste, con posible cambio de tiempo más adelante si el velo se espesa."}}, {"key": "pueblo", "label": "Pueblo", "hint": "Sudeste", "src": "photos/pueblo-seed.jpg", "updated": null, "caption": "", "vision": null}], "alerts": {"recent": [{"time": "16:08", "sent_at": "2026-12-21T19:08:20Z", "title": "🌧️ Miramar de Ansenuza: llueve desde las 22 h", "body": "🌧️ Miramar de Ansenuza: llueve desde las 22 h\nHasta mañana a las 04 h aprox. Total esperado: 5,2 mm.\nConfianza baja: los modelos no coinciden (entre 0,4 y 13,5 mm). Puede llover bastante menos.\nLo más intenso de 00 h a 04 h: cae de forma débil (hasta 1,3 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▃ 0,5\n23 h  ▅ 0,8\n00 h  █ 1,3\n01 h  ▅ 0,8\n02 h  ▆ 1,0\n03 h  ▅ 0,8\n\nProbabilidad de lluvia: 86 %"}, {"time": "10:08", "sent_at": "2026-12-21T13:08:47Z", "title": "🧊 Riesgo de granizo alto en Miramar de Ansenuza", "body": "🧊 Riesgo de granizo alto en Miramar de Ansenuza\nDesde las 21 h aprox. Lo marcan: ECMWF.\nSi podés, guardá el auto bajo techo."}], "event_open": true}, "pipeline": {"last_run_local": "18:26", "ok_24h": 1661, "total_24h": 2107}, "track": {"days_running": 29, "alerts_sent": 68, "best_model": "ICON", "best_mae": 1.99}, "verify_daily": [{"date": "2026-12-14", "fc_mm": 1.6, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 1.6}, {"date": "2026-12-13", "fc_mm": 29.4, "obs_mm": 27.1, "obs_source": "era5", "err_mm": 2.3}, {"date": "2026-12-12", "fc_mm": 3.1, "obs_mm": 0.2, "obs_source": "era5", "err_mm": 2.9}, {"date": "2026-12-11", "fc_mm": 0.9, "obs_mm": 0.7, "obs_source": "era5", "err_mm": 0.2}, {"date": "2026-12-10", "fc_mm": 0.1, "obs_mm": 0.1, "obs_source": "era5", "err_mm": -0.0}, {"date": "2026-12-09", "fc_mm": 14.4, "obs_mm": 7.2, "obs_source": "era5", "err_mm": 7.2}, {"date": "2026-12-08", "fc_mm": 2.9, "obs_mm": 3.9, "obs_source": "manual", "err_mm": -1.0}, {"date": "2026-12-07", "fc_mm": 0.0, "obs_mm": 0.0, "obs_source": "era5", "err_mm": 0.0}], "cuenca": {"lagoon": {"available": true, "level_m": 0.68, "time_local": "21/12 18:00", "stale": false, "delta_7d_cm": 10, "delta_30d_cm": 14, "trend": "sube", "daily": [{"date": "2026-10-21", "m": 0.525}, {"date": "2026-10-22", "m": 0.51}, {"date": "2026-10-23", "m": 0.41}, {"date": "2026-10-24", "m": 0.345}, {"date": "2026-10-25", "m": 0.41}, {"date": "2026-10-26", "m": 0.53}, {"date": "2026-10-27", "m": 0.545}, {"date": "2026-10-28", "m": 0.52}, {"date": "2026-10-29", "m": 0.55}, {"date": "2026-10-30", "m": 0.54}, {"date": "2026-10-31", "m": 0.53}, {"date": "2026-11-01", "m": 0.54}, {"date": "2026-11-02", "m": 0.54}, {"date": "2026-11-03", "m": 0.54}, {"date": "2026-11-04", "m": 0.405}, {"date": "2026-11-05", "m": 0.535}, {"date": "2026-11-06", "m": 0.555}, {"date": "2026-11-07", "m": 0.235}, {"date": "2026-11-08", "m": 0.49}, {"date": "2026-11-09", "m": 0.57}, {"date": "2026-11-10", "m": 0.515}, {"date": "2026-11-11", "m": 0.49}, {"date": "2026-11-12", "m": 0.49}, {"date": "2026-11-13", "m": 0.5}, {"date": "2026-11-14", "m": 0.47}, {"date": "2026-11-15", "m": 0.52}, {"date": "2026-11-16", "m": 0.53}, {"date": "2026-11-17", "m": 0.52}, {"date": "2026-11-18", "m": 0.55}, {"date": "2026-11-19", "m": 0.58}, {"date": "2026-11-20", "m": 0.545}, {"date": "2026-11-21", "m": 0.54}, {"date": "2026-11-22", "m": 0.5}, {"date": "2026-11-23", "m": 0.55}, {"date": "2026-11-24", "m": 0.53}, {"date": "2026-11-25", "m": 0.57}, {"date": "2026-11-26", "m": 0.57}, {"date": "2026-11-27", "m": 0.585}, {"date": "2026-11-28", "m": 0.56}, {"date": "2026-11-29", "m": 0.57}, {"date": "2026-11-30", "m": 0.565}, {"date": "2026-12-01", "m": 0.58}, {"date": "2026-12-02", "m": 0.42}, {"date": "2026-12-03", "m": 0.575}, {"date": "2026-12-04", "m": 0.605}, {"date": "2026-12-05", "m": 0.61}, {"date": "2026-12-06", "m": 0.585}, {"date": "2026-12-07", "m": 0.575}, {"date": "2026-12-08", "m": 0.565}, {"date": "2026-12-09", "m": 0.53}, {"date": "2026-12-10", "m": 0.58}, {"date": "2026-12-11", "m": 0.575}, {"date": "2026-12-12", "m": 0.6}, {"date": "2026-12-13", "m": 0.61}, {"date": "2026-12-14", "m": 0.585}, {"date": "2026-12-15", "m": 0.65}, {"date": "2026-12-16", "m": 0.68}, {"date": "2026-12-17", "m": 0.7}, {"date": "2026-12-18", "m": 0.625}, {"date": "2026-12-19", "m": 0.63}, {"date": "2026-12-20", "m": 0.65}, {"date": "2026-12-21", "m": 0.68}]}, "satellite": {"available": true, "last_m": 69.16, "last_date": "20/11/2026", "age_days": 31, "max": {"m": 72.34, "date": "06/2003"}, "min": {"m": 67.28, "date": "11/2023"}, "above_min_m": 1.88, "below_max_m": 3.19, "vs_year_ago_m": 1.46, "first_year": 2002, "n": 622, "yearly": [{"y": 2002, "m": 71.73}, {"y": 2003, "m": 72.08}, {"y": 2004, "m": 71.54}, {"y": 2005, "m": 71.07}, {"y": 2006, "m": 70.5}, {"y": 2007, "m": 70.62}, {"y": 2008, "m": 70.2}, {"y": 2009, "m": 69.4}, {"y": 2010, "m": 69.17}, {"y": 2011, "m": 68.88}, {"y": 2012, "m": 68.16}, {"y": 2013, "m": 68.0}, {"y": 2014, "m": 68.56}, {"y": 2015, "m": 69.36}, {"y": 2016, "m": 69.89}, {"y": 2017, "m": 70.18}, {"y": 2018, "m": 69.58}, {"y": 2019, "m": 69.76}, {"y": 2020, "m": 69.58}, {"y": 2021, "m": 69.09}, {"y": 2022, "m": 68.45}, {"y": 2023, "m": 67.56}, {"y": 2024, "m": 67.77}, {"y": 2025, "m": 67.61}, {"y": 2026, "m": 68.74}], "series": [["2002-01-26", 71.61], ["2002-02-15", 71.52], ["2002-02-25", 71.58], ["2002-03-07", 71.67], ["2002-03-27", 71.49], ["2002-04-05", 71.6], ["2002-04-25", 71.79], ["2002-05-25", 71.86], ["2002-06-04", 71.91], ["2002-06-14", 71.74], ["2002-06-24", 71.92], ["2002-07-11", 71.72], ["2002-07-14", 71.89], ["2002-07-24", 71.8], ["2002-08-02", 71.74], ["2002-08-15", 71.72], ["2002-08-22", 71.9], ["2002-09-01", 71.82], ["2002-09-11", 71.76], ["2002-10-01", 71.84], ["2002-10-11", 71.73], ["2002-10-31", 71.75], ["2002-11-15", 71.66], ["2002-11-20", 71.69], ["2002-12-20", 71.59], ["2002-12-29", 71.81], ["2003-01-02", 71.63], ["2003-01-18", 71.74], ["2003-01-24", 71.74], ["2003-02-06", 71.87], ["2003-02-07", 71.89], ["2003-02-17", 71.93], ["2003-02-27", 71.88], ["2003-03-09", 72.0], ["2003-03-13", 71.87], ["2003-03-19", 72.02], ["2003-04-07", 72.08], ["2003-04-27", 72.11], ["2003-05-07", 72.28], ["2003-05-09", 72.25], ["2003-05-17", 72.12], ["2003-06-13", 72.34], ["2003-06-16", 72.17], ["2003-06-26", 72.28], ["2003-07-06", 72.26], ["2003-07-15", 72.21], ["2003-07-18", 72.25], ["2003-07-31", 72.14], ["2003-08-04", 72.26], ["2003-08-14", 72.29], ["2003-08-22", 72.08], ["2003-08-24", 72.21], ["2003-09-03", 72.24], ["2003-09-04", 72.18], ["2003-09-13", 72.14], ["2003-09-23", 72.18], ["2003-09-26", 72.15], ["2003-10-09", 72.01], ["2003-10-13", 72.27], ["2003-10-23", 72.15], ["2003-10-31", 71.95], ["2003-11-02", 72.02], ["2003-12-01", 72.09], ["2003-12-18", 71.87], ["2003-12-21", 72.05], ["2004-01-09", 71.98], ["2004-01-22", 71.77], ["2004-01-30", 71.92], ["2004-02-09", 71.89], ["2004-03-09", 71.75], ["2004-03-19", 71.7], ["2004-03-29", 71.67], ["2004-04-01", 71.53], ["2004-04-18", 71.54], ["2004-04-23", 71.56], ["2004-04-28", 71.7], ["2004-05-06", 71.56], ["2004-05-08", 71.76], ["2004-05-28", 71.62], ["2004-06-07", 71.66], ["2004-06-27", 71.77], ["2004-07-02", 71.64], ["2004-07-06", 71.68], ["2004-07-15", 71.47], ["2004-07-16", 71.54], ["2004-08-05", 71.38], ["2004-08-06", 71.42], ["2004-08-15", 71.46], ["2004-08-19", 71.39], ["2004-09-10", 71.46], ["2004-09-23", 71.32], ["2004-09-24", 71.5], ["2004-10-15", 71.44], ["2004-10-24", 71.3], ["2004-10-28", 71.33], ["2004-11-12", 71.33], ["2004-11-19", 71.22], ["2004-12-02", 71.15], ["2004-12-12", 71.28], ["2004-12-22", 71.31], ["2005-01-06", 71.17], ["2005-01-11", 71.28], ["2005-01-21", 71.18], ["2005-01-28", 71.09], ["2005-02-20", 71.16], ["2005-03-04", 71.04], ["2005-03-17", 71.1], ["2005-03-31", 71.25], ["2005-04-08", 71.11], ["2005-04-10", 71.32], ["2005-04-20", 71.28], ["2005-04-21", 71.1], ["2005-04-30", 71.23], ["2005-05-10", 71.37], ["2005-05-13", 71.08], ["2005-05-26", 71.13], ["2005-05-30", 71.11], ["2005-06-17", 71.19], ["2005-06-28", 71.11], ["2005-06-30", 71.07], ["2005-07-08", 71.11], ["2005-07-18", 71.17], ["2005-07-22", 71.02], ["2005-07-28", 71.02], ["2005-08-04", 71.04], ["2005-08-07", 71.05], ["2005-08-17", 71.07], ["2005-08-26", 71.09], ["2005-09-08", 71.01], ["2005-09-16", 71.08], ["2005-09-30", 70.97], ["2005-10-15", 70.92], ["2005-11-14", 70.84], ["2005-11-17", 70.78], ["2005-11-24", 70.96], ["2005-12-04", 70.82], ["2005-12-09", 70.75], ["2005-12-22", 70.78], ["2005-12-24", 70.88], ["2006-01-03", 70.73], ["2006-01-13", 70.67], ["2006-01-26", 70.62], ["2006-02-02", 70.69], ["2006-02-17", 70.61], ["2006-02-21", 70.68], ["2006-03-23", 70.73], ["2006-03-24", 70.6], ["2006-04-28", 70.5], ["2006-05-11", 70.52], ["2006-05-22", 70.61], ["2006-06-02", 70.52], ["2006-06-10", 70.6], ["2006-07-07", 70.65], ["2006-07-10", 70.69], ["2006-07-20", 70.49], ["2006-07-30", 70.51], ["2006-08-09", 70.42], ["2006-08-11", 70.51], ["2006-08-19", 70.64], ["2006-08-24", 70.45], ["2006-08-29", 70.46], ["2006-09-08", 70.55], ["2006-09-15", 70.4], ["2006-09-28", 70.32], ["2006-10-20", 70.26], ["2006-11-02", 70.1], ["2006-11-24", 70.11], ["2006-12-07", 70.15], ["2006-12-29", 70.24], ["2007-01-11", 70.13], ["2007-01-25", 70.19], ["2007-02-02", 70.09], ["2007-03-09", 70.22], ["2007-03-22", 70.17], ["2007-04-26", 70.63], ["2007-05-18", 70.83], ["2007-05-24", 70.86], ["2007-05-31", 70.69], ["2007-06-02", 70.81], ["2007-06-22", 70.83], ["2007-07-02", 70.9], ["2007-07-05", 70.83], ["2007-07-12", 70.81], ["2007-07-22", 70.63], ["2007-07-27", 70.62], ["2007-08-09", 70.64], ["2007-08-31", 70.79], ["2007-09-13", 70.69], ["2007-09-20", 70.86], ["2007-09-29", 70.75], ["2007-10-05", 70.79], ["2007-10-09", 70.77], ["2007-10-18", 70.69], ["2007-10-19", 70.87], ["2007-10-29", 70.65], ["2007-11-09", 70.65], ["2007-11-18", 70.49], ["2007-11-22", 70.46], ["2007-11-28", 70.6], ["2007-12-14", 70.15], ["2008-01-16", 70.06], ["2008-01-18", 70.02], ["2008-01-31", 70.13], ["2008-02-15", 70.17], ["2008-03-06", 70.32], ["2008-03-26", 70.52], ["2008-03-28", 70.36], ["2008-04-05", 70.37], ["2008-04-10", 70.3], ["2008-04-15", 70.33], ["2008-05-02", 70.33], ["2008-05-15", 70.28], ["2008-05-24", 70.22], ["2008-06-06", 70.21], ["2008-06-13", 70.27], ["2008-06-19", 70.14], ["2008-07-03", 70.27], ["2008-07-11", 70.32], ["2008-07-13", 70.17], ["2008-07-23", 70.27], ["2008-07-24", 70.22], ["2008-08-02", 70.28], ["2008-08-15", 70.25], ["2008-08-22", 70.13], ["2008-09-01", 70.16], ["2008-09-19", 70.01], ["2008-09-30", 70.09], ["2008-10-10", 70.09], ["2008-10-20", 70.11], ["2008-10-24", 70.01], ["2008-11-06", 70.05], ["2008-11-28", 69.85], ["2009-01-02", 69.84], ["2009-01-07", 69.98], ["2009-01-15", 69.79], ["2009-02-06", 69.78], ["2009-02-16", 69.62], ["2009-02-19", 69.56], ["2009-03-13", 69.75], ["2009-03-28", 69.6], ["2009-04-17", 69.62], ["2009-04-30", 69.47], ["2009-05-06", 69.6], ["2009-05-22", 69.59], ["2009-06-04", 69.45], ["2009-06-05", 69.25], ["2009-06-26", 69.45], ["2009-07-09", 69.34], ["2009-07-15", 69.36], ["2009-07-31", 69.38], ["2009-08-13", 69.39], ["2009-08-14", 69.18], ["2009-08-24", 69.17], ["2009-09-04", 69.25], ["2009-09-12", 69.08], ["2009-09-17", 69.14], ["2009-10-02", 69.18], ["2009-10-09", 69.22], ["2009-11-13", 69.12], ["2009-11-21", 69.0], ["2009-12-21", 68.85], ["2009-12-31", 68.89], ["2010-01-22", 69.21], ["2010-02-04", 69.11], ["2010-02-26", 69.35], ["2010-03-11", 69.28], ["2010-04-02", 69.21], ["2010-04-15", 69.21], ["2010-05-07", 69.24], ["2010-05-18", 69.14], ["2010-06-11", 69.27], ["2010-06-24", 69.27], ["2010-07-16", 69.14], ["2010-07-27", 69.08], ["2010-07-29", 69.16], ["2010-08-06", 69.06], ["2010-08-15", 69.13], ["2010-08-20", 69.12], ["2010-08-25", 69.12], ["2010-09-24", 69.06], ["2010-10-07", 69.13], ["2011-04-01", 68.74], ["2011-05-30", 68.81], ["2011-06-19", 69.11], ["2011-08-07", 69.37], ["2011-08-27", 68.81], ["2011-09-06", 68.69], ["2011-09-26", 68.62], ["2012-04-11", 68.3], ["2012-05-31", 68.0], ["2012-06-10", 68.26], ["2012-06-30", 68.14], ["2012-07-10", 68.17], ["2012-07-19", 68.19], ["2012-07-29", 68.1], ["2013-03-24", 68.23], ["2013-04-06", 68.23], ["2013-04-28", 68.22], ["2013-05-11", 68.13], ["2013-06-02", 68.2], ["2013-06-15", 68.06], ["2013-07-02", 68.05], ["2013-07-07", 68.06], ["2013-07-20", 68.03], ["2013-08-20", 67.79], ["2013-08-24", 67.88], ["2013-08-30", 67.78], ["2013-09-15", 67.91], ["2013-09-28", 67.89], ["2013-10-20", 67.79], ["2013-11-02", 67.81], ["2013-11-24", 68.05], ["2013-12-07", 67.91], ["2013-12-29", 68.02], ["2014-01-11", 67.89], ["2014-02-02", 67.87], ["2014-02-15", 67.67], ["2014-03-22", 68.24], ["2014-03-26", 68.13], ["2014-04-26", 68.66], ["2014-05-18", 68.89], ["2014-05-31", 68.92], ["2014-06-23", 68.77], ["2014-07-03", 68.8], ["2014-07-05", 68.84], ["2014-07-13", 68.75], ["2014-08-09", 68.79], ["2014-08-22", 68.63], ["2014-08-31", 68.81], ["2014-09-13", 68.78], ["2014-10-05", 68.79], ["2014-10-18", 68.62], ["2014-10-30", 68.61], ["2014-11-22", 68.66], ["2014-12-14", 68.65], ["2014-12-27", 68.56], ["2015-01-18", 68.81], ["2015-01-31", 68.73], ["2015-02-22", 68.92], ["2015-03-07", 69.25], ["2015-03-29", 69.44], ["2015-04-11", 69.42], ["2015-04-27", 69.46], ["2015-05-03", 69.53], ["2015-05-16", 69.44], ["2015-06-07", 69.41], ["2015-06-20", 69.51], ["2015-07-12", 69.45], ["2015-08-16", 69.67], ["2015-08-29", 69.59], ["2015-09-20", 69.64], ["2015-10-22", 69.43], ["2015-10-25", 69.53], ["2015-11-07", 69.41], ["2015-11-11", 69.33], ["2015-12-01", 69.28], ["2015-12-12", 69.37], ["2016-01-03", 69.22], ["2016-01-16", 69.3], ["2016-02-07", 69.34], ["2016-02-20", 69.4], ["2016-03-13", 69.47], ["2016-03-26", 69.43], ["2016-04-25", 69.66], ["2016-05-22", 70.06], ["2016-05-28", 69.91], ["2016-06-04", 69.96], ["2016-06-16", 70.01], ["2016-06-18", 70.14], ["2016-06-26", 69.98], ["2016-07-06", 70.13], ["2016-08-15", 70.17], ["2016-09-07", 70.31], ["2016-10-04", 70.29], ["2016-10-13", 70.16], ["2016-10-31", 70.3], ["2016-11-27", 70.14], ["2016-12-24", 70.31], ["2017-01-11", 70.15], ["2017-01-20", 70.4], ["2017-02-09", 70.12], ["2017-02-16", 70.37], ["2017-03-01", 70.22], ["2017-03-15", 70.37], ["2017-04-11", 70.39], ["2017-05-08", 70.19], ["2017-05-19", 70.04], ["2017-06-08", 69.99], ["2017-07-08", 70.01], ["2017-08-07", 70.15], ["2017-09-06", 70.14], ["2017-09-15", 70.0], ["2017-09-25", 70.05], ["2017-10-17", 70.22], ["2017-11-13", 70.3], ["2017-12-10", 70.12], ["2018-01-03", 69.9], ["2018-01-06", 70.02], ["2018-02-01", 69.85], ["2018-02-02", 69.93], ["2018-03-01", 69.79], ["2018-03-23", 69.48], ["2018-03-28", 69.67], ["2018-04-12", 69.42], ["2018-04-22", 69.49], ["2018-04-24", 69.67], ["2018-05-21", 69.7], ["2018-06-17", 69.69], ["2018-06-20", 69.51], ["2018-06-30", 69.54], ["2018-07-14", 69.65], ["2018-07-30", 69.5], ["2018-08-10", 69.59], ["2018-08-29", 69.4], ["2018-09-06", 69.58], ["2018-09-07", 69.41], ["2018-09-17", 69.37], ["2018-10-03", 69.49], ["2018-10-07", 69.31], ["2018-10-17", 69.28], ["2018-10-30", 69.5], ["2018-12-14", 69.52], ["2018-12-23", 69.37], ["2019-01-10", 69.51], ["2019-01-19", 69.42], ["2019-02-06", 69.52], ["2019-02-15", 69.42], ["2019-03-05", 69.53], ["2019-03-14", 69.47], ["2019-04-01", 69.52], ["2019-04-10", 69.48], ["2019-04-28", 69.57], ["2019-05-07", 69.71], ["2019-06-02", 69.92], ["2019-06-03", 69.87], ["2019-06-12", 69.83], ["2019-06-21", 70.01], ["2019-06-30", 69.87], ["2019-07-27", 69.91], ["2019-08-14", 70.05], ["2019-08-23", 69.98], ["2019-09-10", 69.91], ["2019-09-19", 69.93], ["2019-09-29", 69.82], ["2019-10-07", 69.96], ["2019-10-16", 69.78], ["2019-11-03", 69.9], ["2019-11-12", 69.88], ["2019-11-30", 69.9], ["2019-12-09", 69.8], ["2019-12-27", 69.86], ["2020-01-05", 69.81], ["2020-01-23", 69.81], ["2020-02-01", 69.75], ["2020-02-19", 69.89], ["2020-02-28", 69.85], ["2020-03-17", 69.85], ["2020-03-26", 69.69], ["2020-04-13", 69.77], ["2020-04-22", 69.69], ["2020-05-19", 69.72], ["2020-06-06", 69.73], ["2020-06-15", 69.67], ["2020-07-03", 69.74], ["2020-07-12", 69.69], ["2020-07-30", 69.71], ["2020-08-02", 69.63], ["2020-08-08", 69.58], ["2020-08-21", 69.43], ["2020-08-26", 69.44], ["2020-08-31", 69.22], ["2020-09-10", 69.28], ["2020-10-01", 69.28], ["2020-10-28", 69.28], ["2020-11-15", 69.42], ["2020-11-24", 69.32], ["2020-12-12", 69.31], ["2020-12-21", 69.21], ["2021-01-08", 69.19], ["2021-01-17", 69.04], ["2021-02-04", 69.17], ["2021-02-13", 69.14], ["2021-03-03", 69.23], ["2021-03-12", 69.06], ["2021-03-30", 69.1], ["2021-04-06", 69.11], ["2021-04-08", 69.28], ["2021-05-05", 69.12], ["2021-05-06", 69.09], ["2021-05-16", 69.17], ["2021-05-23", 69.18], ["2021-06-19", 69.29], ["2021-06-28", 69.09], ["2021-07-05", 69.06], ["2021-07-16", 69.08], ["2021-07-25", 69.13], ["2021-08-03", 69.06], ["2021-08-12", 69.0], ["2021-08-13", 69.06], ["2021-08-21", 69.14], ["2021-09-08", 69.15], ["2021-09-12", 69.07], ["2021-09-17", 69.04], ["2021-10-05", 69.09], ["2021-10-14", 68.98], ["2021-11-10", 68.92], ["2021-11-28", 68.94], ["2021-12-07", 68.93], ["2021-12-25", 68.86], ["2022-01-03", 68.8], ["2022-01-09", 68.66], ["2022-01-21", 68.78], ["2022-01-30", 68.67], ["2022-02-17", 68.72], ["2022-02-26", 68.51], ["2022-03-25", 68.46], ["2022-04-12", 68.63], ["2022-04-21", 68.56], ["2022-05-09", 68.66], ["2022-05-18", 68.46], ["2022-06-05", 68.41], ["2022-06-14", 68.5], ["2022-07-07", 68.35], ["2022-07-16", 68.33], ["2022-07-26", 68.44], ["2022-07-29", 68.53], ["2022-08-07", 68.42], ["2022-08-25", 68.49], ["2022-09-03", 68.36], ["2022-09-21", 68.42], ["2022-09-30", 68.3], ["2022-10-18", 68.32], ["2022-10-27", 68.21], ["2022-11-14", 68.21], ["2022-11-23", 68.16], ["2022-12-11", 68.16], ["2022-12-20", 68.05], ["2023-01-07", 68.0], ["2023-01-16", 67.87], ["2023-02-03", 67.87], ["2023-02-12", 67.8], ["2023-03-02", 67.78], ["2023-03-11", 67.72], ["2023-03-29", 67.8], ["2023-04-07", 67.6], ["2023-04-25", 67.42], ["2023-05-04", 67.5], ["2023-05-22", 67.68], ["2023-05-31", 67.64], ["2023-06-18", 67.49], ["2023-06-27", 67.6], ["2023-06-28", 67.6], ["2023-07-15", 67.69], ["2023-07-24", 67.6], ["2023-08-20", 67.54], ["2023-09-07", 67.58], ["2023-09-16", 67.5], ["2023-09-26", 67.39], ["2023-10-04", 67.45], ["2023-10-13", 67.38], ["2023-10-16", 67.29], ["2023-10-31", 67.37], ["2023-11-09", 67.28], ["2023-11-24", 67.33], ["2023-11-27", 67.42], ["2023-12-06", 67.33], ["2023-12-24", 67.41], ["2024-01-29", 67.48], ["2024-02-25", 67.69], ["2024-03-14", 67.86], ["2024-03-23", 67.72], ["2024-04-10", 67.8], ["2024-04-19", 67.8], ["2024-05-07", 67.88], ["2024-05-16", 67.84], ["2024-06-03", 67.87], ["2024-06-30", 67.66], ["2024-07-27", 67.89], ["2024-08-23", 67.84], ["2024-09-19", 67.89], ["2024-12-09", 67.52], ["2025-01-05", 67.51], ["2025-02-01", 67.44], ["2025-02-28", 67.3], ["2025-03-27", 67.42], ["2025-04-23", 67.58], ["2025-05-03", 67.5], ["2025-05-20", 67.68], ["2025-06-16", 67.67], ["2025-07-13", 67.73], ["2025-08-09", 67.75], ["2025-09-05", 67.83], ["2025-10-02", 67.81], ["2025-10-29", 67.66], ["2025-11-25", 67.7], ["2025-12-22", 67.62], ["2026-01-18", 67.78], ["2026-01-27", 67.6], ["2026-02-14", 67.67], ["2026-02-23", 67.68], ["2026-03-13", 67.91], ["2026-03-22", 67.91], ["2026-04-09", 68.16], ["2026-04-18", 68.34], ["2026-05-06", 68.76], ["2026-05-15", 68.88], ["2026-06-02", 69.06], ["2026-06-03", 69.01], ["2026-06-11", 69.02], ["2026-06-23", 69.17], ["2026-06-29", 69.24], ["2026-07-08", 69.19], ["2026-07-26", 69.28], ["2026-08-04", 69.19], ["2026-08-22", 69.26], ["2026-08-31", 69.19], ["2026-09-18", 69.26], ["2026-09-27", 69.31], ["2026-10-15", 69.03], ["2026-10-24", 69.0], ["2026-11-11", 69.18], ["2026-11-20", 69.16]], "gauge_offset": {"m": 68.65, "n": 3, "spread_cm": 9, "level_msnm_est": 69.33}}, "river": [{"code": 10475, "name": "Simoca", "place": "Río Salí · Tucumán (entra al embalse)", "available": true, "level_m": 2.46, "time_local": "21/12 07:00", "stale": false, "delta_24h_cm": -15, "delta_7d_cm": -6, "trend": "baja"}, {"code": 10802, "name": "Río Hondo – La Escuela", "place": "Río Dulce · Termas de Río Hondo", "available": true, "level_m": 2.73, "time_local": "21/12 18:00", "stale": false, "delta_24h_cm": 0, "delta_7d_cm": 39, "trend": "sube"}, {"code": 10820, "name": "Dique Los Quiroga", "place": "Río Dulce · Santiago del Estero", "available": true, "level_m": 2.78, "time_local": "21/12 08:00", "stale": false, "delta_24h_cm": 0, "delta_7d_cm": 19, "trend": "sube"}, {"code": 10817, "name": "Tuhama", "place": "Río Dulce · Silípica", "available": true, "level_m": 2.73, "time_local": "21/12 16:00", "stale": false, "delta_24h_cm": 0, "delta_7d_cm": 52, "trend": "sube"}, {"code": 10821, "name": "Villa San Martín", "place": "Río Dulce · Loreto", "available": true, "level_m": 3.58, "time_local": "21/12 16:00", "stale": false, "delta_24h_cm": 4, "delta_7d_cm": 58, "trend": "sube"}, {"code": 10823, "name": "Paso de los Oscares", "place": "Río Dulce · bañados", "available": true, "level_m": 2.47, "time_local": "21/12 16:00", "stale": false, "delta_24h_cm": 12, "delta_7d_cm": null, "trend": "sin datos suficientes"}, {"code": 10852, "name": "Paso de la Cina", "place": "Río Dulce · última antes de la laguna", "available": true, "level_m": 7.6, "time_local": "21/12 08:00", "stale": false, "delta_24h_cm": -2, "delta_7d_cm": -2, "trend": "estable"}], "gauges": [{"code": 10453, "name": "Piedra Grande", "place": "Aconquija · 500 m · Tucumán", "available": true, "mm_24h": 0.0, "mm_7d": 13.8, "mm_30d": 330.2, "since_local": "21/11 20:00", "partial_30d": false, "time_local": "21/12 16:00"}, {"code": 220273, "name": "Concepción", "place": "Tucumán", "available": true, "mm_24h": 0.2, "mm_7d": 1.8, "mm_30d": 38.0, "since_local": "21/11 18:30", "partial_30d": false, "time_local": "21/12 18:10"}, {"code": 220274, "name": "Lamadrid", "place": "Tucumán", "available": true, "mm_24h": 0.0, "mm_7d": 0.4, "mm_30d": 47.6, "since_local": "21/11 18:30", "partial_30d": false, "time_local": "21/12 18:10"}, {"code": 10802, "name": "Río Hondo – La Escuela", "place": "Termas de Río Hondo", "available": true, "mm_24h": 0.0, "mm_7d": 2.5, "mm_30d": 18.8, "since_local": "10/12 14:00", "partial_30d": true, "time_local": "21/12 18:00"}, {"code": 220231, "name": "Miramar", "place": "Mar de Ansenuza", "available": true, "mm_24h": 0.0, "mm_7d": 1.8, "mm_30d": 47.0, "since_local": "21/11 18:30", "partial_30d": false, "time_local": "21/12 18:10"}], "basin": {"points": [{"key": "aconquija", "name": "Ladera del Aconquija", "past_7d": 99.4, "past_30d": 372.2, "next_7d": 119.8, "available": true, "daily": [{"date": "2026-11-21", "mm": 21.9}, {"date": "2026-11-22", "mm": 14.3}, {"date": "2026-11-23", "mm": 4.0}, {"date": "2026-11-24", "mm": 31.2}, {"date": "2026-11-25", "mm": 21.9}, {"date": "2026-11-26", "mm": 13.0}, {"date": "2026-11-27", "mm": 2.8}, {"date": "2026-11-28", "mm": 0.1}, {"date": "2026-11-29", "mm": 0.5}, {"date": "2026-11-30", "mm": 1.8}, {"date": "2026-12-01", "mm": 3.7}, {"date": "2026-12-02", "mm": 26.7}, {"date": "2026-12-03", "mm": 10.6}, {"date": "2026-12-04", "mm": 2.7}, {"date": "2026-12-05", "mm": 1.1}, {"date": "2026-12-06", "mm": 0.4}, {"date": "2026-12-07", "mm": 4.1}, {"date": "2026-12-08", "mm": 4.7}, {"date": "2026-12-09", "mm": 8.0}, {"date": "2026-12-10", "mm": 30.6}, {"date": "2026-12-11", "mm": 11.0}, {"date": "2026-12-12", "mm": 0.3}, {"date": "2026-12-13", "mm": 57.4}, {"date": "2026-12-14", "mm": 57.5}, {"date": "2026-12-15", "mm": 2.4}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 28.1}, {"date": "2026-12-19", "mm": 11.4}, {"date": "2026-12-20", "mm": 0.0}, {"date": "2026-12-21", "mm": 0.3}, {"date": "2026-12-22", "mm": 0.0}, {"date": "2026-12-23", "mm": 0.1}, {"date": "2026-12-24", "mm": 42.1}, {"date": "2026-12-25", "mm": 10.7}, {"date": "2026-12-26", "mm": 66.6}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}, {"key": "tucuman", "name": "San Miguel de Tucumán", "past_7d": 57.1, "past_30d": 219.7, "next_7d": 114.9, "available": true, "daily": [{"date": "2026-11-21", "mm": 18.4}, {"date": "2026-11-22", "mm": 11.0}, {"date": "2026-11-23", "mm": 3.3}, {"date": "2026-11-24", "mm": 10.8}, {"date": "2026-11-25", "mm": 15.7}, {"date": "2026-11-26", "mm": 3.6}, {"date": "2026-11-27", "mm": 0.0}, {"date": "2026-11-28", "mm": 0.4}, {"date": "2026-11-29", "mm": 1.0}, {"date": "2026-11-30", "mm": 1.8}, {"date": "2026-12-01", "mm": 9.8}, {"date": "2026-12-02", "mm": 34.8}, {"date": "2026-12-03", "mm": 7.9}, {"date": "2026-12-04", "mm": 0.0}, {"date": "2026-12-05", "mm": 0.0}, {"date": "2026-12-06", "mm": 0.0}, {"date": "2026-12-07", "mm": 1.3}, {"date": "2026-12-08", "mm": 2.2}, {"date": "2026-12-09", "mm": 2.3}, {"date": "2026-12-10", "mm": 22.4}, {"date": "2026-12-11", "mm": 8.0}, {"date": "2026-12-12", "mm": 0.2}, {"date": "2026-12-13", "mm": 7.7}, {"date": "2026-12-14", "mm": 36.0}, {"date": "2026-12-15", "mm": 4.1}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 15.7}, {"date": "2026-12-19", "mm": 1.2}, {"date": "2026-12-20", "mm": 0.1}, {"date": "2026-12-21", "mm": 0.0}, {"date": "2026-12-22", "mm": 0.2}, {"date": "2026-12-23", "mm": 0.1}, {"date": "2026-12-24", "mm": 7.4}, {"date": "2026-12-25", "mm": 6.4}, {"date": "2026-12-26", "mm": 100.8}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}, {"key": "termas", "name": "Termas de Río Hondo", "past_7d": 19.9, "past_30d": 102.9, "next_7d": 34.0, "available": true, "daily": [{"date": "2026-11-21", "mm": 0.1}, {"date": "2026-11-22", "mm": 3.4}, {"date": "2026-11-23", "mm": 0.2}, {"date": "2026-11-24", "mm": 4.6}, {"date": "2026-11-25", "mm": 4.5}, {"date": "2026-11-26", "mm": 1.0}, {"date": "2026-11-27", "mm": 0.8}, {"date": "2026-11-28", "mm": 0.0}, {"date": "2026-11-29", "mm": 1.1}, {"date": "2026-11-30", "mm": 6.2}, {"date": "2026-12-01", "mm": 0.5}, {"date": "2026-12-02", "mm": 6.3}, {"date": "2026-12-03", "mm": 0.0}, {"date": "2026-12-04", "mm": 0.0}, {"date": "2026-12-05", "mm": 0.0}, {"date": "2026-12-06", "mm": 0.0}, {"date": "2026-12-07", "mm": 4.2}, {"date": "2026-12-08", "mm": 3.5}, {"date": "2026-12-09", "mm": 1.3}, {"date": "2026-12-10", "mm": 29.9}, {"date": "2026-12-11", "mm": 3.0}, {"date": "2026-12-12", "mm": 2.1}, {"date": "2026-12-13", "mm": 10.3}, {"date": "2026-12-14", "mm": 11.8}, {"date": "2026-12-15", "mm": 3.6}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 4.0}, {"date": "2026-12-19", "mm": 0.4}, {"date": "2026-12-20", "mm": 0.1}, {"date": "2026-12-21", "mm": 0.0}, {"date": "2026-12-22", "mm": 0.0}, {"date": "2026-12-23", "mm": 0.0}, {"date": "2026-12-24", "mm": 5.7}, {"date": "2026-12-25", "mm": 4.3}, {"date": "2026-12-26", "mm": 24.0}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}, {"key": "santiago", "name": "Santiago del Estero", "past_7d": 21.6, "past_30d": 69.5, "next_7d": 29.5, "available": true, "daily": [{"date": "2026-11-21", "mm": 0.0}, {"date": "2026-11-22", "mm": 1.2}, {"date": "2026-11-23", "mm": 0.0}, {"date": "2026-11-24", "mm": 6.6}, {"date": "2026-11-25", "mm": 1.6}, {"date": "2026-11-26", "mm": 0.1}, {"date": "2026-11-27", "mm": 0.1}, {"date": "2026-11-28", "mm": 0.0}, {"date": "2026-11-29", "mm": 0.1}, {"date": "2026-11-30", "mm": 4.3}, {"date": "2026-12-01", "mm": 5.0}, {"date": "2026-12-02", "mm": 1.2}, {"date": "2026-12-03", "mm": 0.0}, {"date": "2026-12-04", "mm": 0.0}, {"date": "2026-12-05", "mm": 0.0}, {"date": "2026-12-06", "mm": 0.1}, {"date": "2026-12-07", "mm": 0.5}, {"date": "2026-12-08", "mm": 10.2}, {"date": "2026-12-09", "mm": 0.3}, {"date": "2026-12-10", "mm": 8.7}, {"date": "2026-12-11", "mm": 2.3}, {"date": "2026-12-12", "mm": 2.5}, {"date": "2026-12-13", "mm": 3.1}, {"date": "2026-12-14", "mm": 2.7}, {"date": "2026-12-15", "mm": 0.0}, {"date": "2026-12-16", "mm": 0.0}, {"date": "2026-12-17", "mm": 0.0}, {"date": "2026-12-18", "mm": 12.0}, {"date": "2026-12-19", "mm": 6.9}, {"date": "2026-12-20", "mm": 0.0}, {"date": "2026-12-21", "mm": 0.0}, {"date": "2026-12-22", "mm": 0.0}, {"date": "2026-12-23", "mm": 0.0}, {"date": "2026-12-24", "mm": 1.7}, {"date": "2026-12-25", "mm": 3.2}, {"date": "2026-12-26", "mm": 24.6}, {"date": "2026-12-27", "mm": 0.0}, {"date": "2026-12-28", "mm": 0.0}]}], "today": "2026-12-21", "avg_past_7d": 49.5, "avg_past_30d": 191.1, "avg_next_7d": 74.5}, "headline": {"title": "La laguna sube: 0,68 m", "sub": "En la cuenca alta del río Dulce llovieron ~50 mm en 7 días y se esperan ~74 mm esta semana."}}, "radar": null, "red_provincial": null, "senales": null};</script>
 <script>
 (function () {
   const D = window.LLUVIA;
@@ -2513,6 +2629,9 @@ html { scroll-behavior: smooth; }
     pronostico: ['Cómo leer el pronóstico', '<code>mm</code> son los milímetros esperados en el día; <code>prob</code> es la probabilidad de que llueva. "Hoy" cuenta solo desde ahora. El estado indica a qué hora pega más fuerte. 5 mm deja calles mojadas; 15 mm o más ya es abundante.'],
     hourly: ['Hora a hora', 'Las barras azules son la probabilidad de lluvia en cada hora; la línea dorada, cuántos milímetros se esperan. Menos de 2,5 mm en una hora es débil, de 2,5 a 7,5 es moderada y más es fuerte.'],
     viento: ['Viento próximas 24 h', 'Las barras azules son el <strong>viento sostenido</strong> y la línea dorada son las <strong>ráfagas</strong>. Debajo, las flechitas muestran <strong>hacia dónde</strong> va el viento en cada hora (la letra es desde dónde sopla). Hasta 20 km/h es flojo; de 20 a 40 es moderado; más de 50 ya empieza a mover ramas; más de 70 es ráfaga fuerte.'],
+    senales: ['Señales del lugar', 'Mucha gente de la zona dice que ciertos bichos anuncian lluvia: enjambres de libélulas, cascarudos de noche, ciempiés. Acá lo ponemos a prueba.<br><br>Si ves muchos, tocá el botón una vez. No hace falta escribir nada. Los toques de 3 horas seguidas cuentan como una sola vez, y sumamos cuántas personas lo vieron.<br><br>Después miramos si llovió en Miramar en las 6, 12, 24 y 48 horas siguientes. Cuando un bicho junte 20 veces verificadas, mostramos en cuántas llovió y lo comparamos con un día cualquiera del mismo mes.<br><br>Las señales <strong>no cambian</strong> el pronóstico de lluvia. No guardamos tu nombre ni tu número.'],
+    red: ['Estaciones vecinas', 'Mediciones de las estaciones de la <strong>red provincial de Córdoba</strong> más cercanas a Miramar. Cada tarjeta es la misma que muestra el mapa público de la red: temperatura, humedad, lluvia (ahora, del día, del mes y del año) y viento. Tocá una tarjeta para verla completa.<br><br>En Miramar no hay estación de esta red. Altos de Chipión tiene una, pero no mide lluvia.<br><br>Fuente: Sistema CLIMA (Omixom) para la Provincia de Córdoba.'],
+    ohmc: ['Radar Córdoba (OHMC)', 'Imagen del radar <strong>RMA1</strong> del Observatorio Hidro-Meteorológico de Córdoba. Muestra dónde está lloviendo ahora: llega una imagen cada 9 o 10 minutos. Los colores van de llovizna (verde claro) a granizo (rosa). Los círculos rojos o rosas son <strong>núcleos de tormenta</strong> que detecta el OHMC; rosa quiere decir 60 dBZ o más, donde puede haber granizo.<br><br>Los anillos marcan 25, 50 y 75 km desde Miramar. Con <strong>Ver la última hora</strong> se ve hacia dónde se mueve la lluvia.<br><br>Ojo: Miramar queda a 156 km del radar y el haz pasa alto. Una lluvia débil y baja puede no aparecer.'],
     radar: ['Satélite GOES-East', 'Imágenes reales del satélite GOES-East (NOAA), servidas por NASA. Llega una cada 10 minutos, con unos 40 a 60 minutos de atraso. El loop muestra las últimas 2 horas, en la <strong>zona</strong> (≈ 830 km) o la <strong>región</strong> (≈ 1650 km) alrededor de Miramar.<br><br>Para cubrir ese atraso, los últimos cuadros (marcados <strong>PROYECCIÓN</strong>, con borde punteado) mueven la última imagen real según hacia dónde y a qué velocidad venían las nubes, hasta ahora y 30 min más. Antes de mostrarla se valida contra las imágenes reales; si no mejora, no aparece. No adivina nubes que se forman o se deshacen.<br><br><strong>Color real</strong>: como se ve desde el espacio; de noche pasa a infrarrojo. <strong>Tormentas</strong>: infrarrojo, donde el verde, el azul y el amarillo marcan nubes muy altas y frías, las que suelen dar tormentas.<br><br>Ojo: el satélite muestra <strong>nubes, no lluvia</strong>. Una nube blanca puede no llover.'],
     track: ['Track record', 'La promesa es <strong>si digo que llueve, llueve</strong>, y por eso publicamos qué tan bien acertamos. El porcentaje de acierto se muestra recién con 30 días de datos, para no presumir con pocos casos.'],
     verify: ['Pronóstico vs medido', 'Cada fila es un día cerrado. <strong>Pronóstico</strong> es lo que dijo el ensemble ponderado 1 día antes; <strong>medido</strong> es lo que efectivamente cayó. La fuente <span class="mono">pluvi</span> es el dato que vos cargás al bot con <span class="mono">/lluvia</span> y tiene prioridad sobre ERA5. El error en verde es &lt; 2 mm, en ámbar entre 2 y 5 mm, en rojo si erramos por más de 5 mm.']
@@ -2799,6 +2918,376 @@ html { scroll-behavior: smooth; }
   bindGroup('satZoom', 'zoom', (v) => { zoom = v; });
   load();
   setInterval(load, 10 * 60 * 1000);
+})();
+
+// Radar RMA1 (OHMC). El navegador pide la imagen directo a la API del OHMC; data.json trae
+// solo el permiso de mostrarlo (LLUVIA_RADAR_PUBLICO) y el resumen de la última corrida.
+(function () {
+  const R = window.LLUVIA && window.LLUVIA.radar;
+  if (!R) return;
+  const $ = (id) => document.getElementById(id);
+  const API = 'https://webmet.ohmc.ar/api/v1';
+  const Q = 'radar_code=RMA1&product_key=COLMAX&vol_nr=01&vol_nr=02&strategy=0315';
+  const Z = 8, TILE = 256;
+  const VIEW_KM = 200;           // lo que entra en el lado más corto del cuadro
+  const CENTER = [-30.915, -62.675];
+  const MAX_AGE_MIN = 30;        // igual que el backend: más vieja no describe "ahora"
+  const LOOP_MIN = 60, REFRESH_MS = 5 * 60 * 1000;
+  // [nombre, lat, lon, tipo]: 'pin' = Miramar, 'far' = se oculta en pantallas angostas, 'below' = etiqueta abajo
+  const PLACES = [['Miramar', -30.915, -62.675, 'pin'], ['Balnearia', -31.013, -62.665, 'below'], ['Marull', -30.994, -62.825],
+    ['Altos de Chipión', -30.957, -62.338], ['La Para', -30.891, -63.0], ['Morteros', -30.711, -61.999],
+    ['Brinkmann', -30.866, -62.037, 'far'], ['La Puerta', -30.893, -63.252, 'far'], ['Arroyito', -31.42, -63.05, 'far'],
+    ['San Francisco', -31.428, -62.083], ['El Tío', -31.384, -62.829, 'far']];
+  const COMPASS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSO', 'SO', 'OSO', 'O', 'ONO', 'NO', 'NNO'];
+  const LEGEND = [[60, 'lluvia muy intensa o granizo'], [40, 'lluvia intensa'], [30, 'lluvia moderada'], [20, 'lluvia leve'], [10, 'llovizna']];
+  const section = $('ohmcSection'), viz = section.querySelector('.radar-viz');
+  const base = $('ohmcBase'), echo = $('ohmcEcho'), overlay = $('ohmcOverlay');
+  const status = $('ohmcStatus'), timeLbl = $('ohmcTime'), loopBtn = $('ohmcLoop');
+  section.hidden = false;
+
+  // Mercator en píxeles globales del zoom Z
+  const gx = (lon) => (lon + 180) / 360 * TILE * 2 ** Z;
+  const gy = (lat) => { const s = Math.sin(lat * Math.PI / 180); return (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * TILE * 2 ** Z; };
+  const kmPerPx = 40075 * Math.cos(CENTER[0] * Math.PI / 180) / (TILE * 2 ** Z);
+  const cx = gx(CENTER[1]), cy = gy(CENTER[0]);
+  const dist = (a, b, c, d) => { const r = Math.PI / 180, h = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
+  const bearing = (a, b, c, d) => { const r = Math.PI / 180, y = Math.sin((d - b) * r) * Math.cos(c * r), x = Math.cos(a * r) * Math.sin(c * r) - Math.sin(a * r) * Math.cos(c * r) * Math.cos((d - b) * r); return (Math.atan2(y, x) / r + 360) % 360; };
+  const compass = (deg) => COMPASS[Math.round(deg / 22.5) % 16];
+  const label = (dbz) => (LEGEND.find(([v]) => dbz >= v) || [0, 'nada'])[1];
+  const hhmm = (t) => t.toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Argentina/Cordoba' });
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  let frames = [], cores = [], loopTimer = null, looping = false;
+
+  // Geometría del cuadro: escala para que VIEW_KM entre en el lado más corto
+  function geom() {
+    const w = viz.clientWidth, h = viz.clientHeight;
+    const k = Math.min(w, h) / (VIEW_KM / kmPerPx);   // píxeles de pantalla por píxel de tesela
+    return { w, h, k, x0: cx - w / 2 / k, y0: cy - h / 2 / k };
+  }
+  const toScreen = (g, lat, lon) => [(gx(lon) - g.x0) * g.k, (gy(lat) - g.y0) * g.k];
+
+  function tileImgs(g, src) {
+    const out = [];
+    const tx0 = Math.floor(g.x0 / TILE), tx1 = Math.floor((g.x0 + g.w / g.k) / TILE);
+    const ty0 = Math.floor(g.y0 / TILE), ty1 = Math.floor((g.y0 + g.h / g.k) / TILE);
+    for (let tx = tx0; tx <= tx1; tx++) for (let ty = ty0; ty <= ty1; ty++) {
+      const im = new Image();
+      im.alt = '';
+      im.decoding = 'async';
+      im.style.left = ((tx * TILE - g.x0) * g.k) + 'px';
+      im.style.top = ((ty * TILE - g.y0) * g.k) + 'px';
+      im.style.width = im.style.height = (TILE * g.k + 0.5) + 'px';
+      im.src = src(tx, ty);
+      out.push(im);
+    }
+    return out;
+  }
+
+  function drawBase(g) {
+    // OpenStreetMap estándar, oscurecido con CSS (#ohmcBase img). CARTO ahora pide clave y
+    // las capas de la NASA no dibujan la laguna.
+    base.replaceChildren(...tileImgs(g, (x, y) => `https://tile.openstreetmap.org/${Z}/${x}/${y}.png`));
+  }
+
+  function drawOverlay(g) {
+    const rings = [25, 50, 75].map((km) => {
+      const r = km / kmPerPx * g.k;
+      return `<circle cx="${g.w / 2}" cy="${g.h / 2}" r="${r.toFixed(1)}" fill="none" stroke="#F2EEE2" stroke-opacity=".22" stroke-dasharray="3 5"/>` +
+        `<text x="${(g.w / 2 + r * 0.71 + 3).toFixed(0)}" y="${(g.h / 2 - r * 0.71 - 3).toFixed(0)}" font-family="Inter, sans-serif" font-size="10" fill="#B9BBC3" fill-opacity=".7">${km} km</text>`;
+    }).join('');
+    const places = PLACES.map(([n, lat, lon, kind]) => {
+      const [x, y] = toScreen(g, lat, lon);
+      if (x < 0 || y < 0 || x > g.w || y > g.h || (kind === 'far' && g.w < 520)) return '';
+      const [lx, ly] = kind === 'below' ? [x - 18, y + 15] : [x + 6, y + 4];
+      if (kind === 'pin') return `<circle cx="${x}" cy="${y}" r="5" fill="#E3B341" stroke="#000" stroke-width="1.5"/>` +
+        `<text x="${x + 9}" y="${y + 4}" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#F2EEE2" stroke="#000" stroke-width="3" paint-order="stroke">${n}</text>`;
+      return `<circle cx="${x}" cy="${y}" r="2.5" fill="#F2EEE2" stroke="#000" stroke-width="1"/>` +
+        `<text x="${lx}" y="${ly}" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#D8D6CE" stroke="#000" stroke-width="3" paint-order="stroke">${esc(n)}</text>`;
+    }).join('');
+    const cs = cores.map((c) => {
+      const [x, y] = toScreen(g, c.lat, c.lon);
+      const hot = (c.max || c.dbz || 0) >= 60;
+      return `<g><circle cx="${x}" cy="${y}" r="9" fill="none" stroke="${hot ? '#FF2A98' : '#FF2A0C'}" stroke-width="2.5"/>` +
+        `<circle cx="${x}" cy="${y}" r="2.5" fill="${hot ? '#FF2A98' : '#FF2A0C'}"/></g>`;
+    }).join('');
+    overlay.setAttribute('viewBox', `0 0 ${g.w} ${g.h}`);
+    overlay.innerHTML = rings + cs + places;
+  }
+
+  function showFrame(i) {
+    const f = frames[i];
+    if (!f) return;
+    echo.replaceChildren(...f.imgs);
+    const t = new Date(f.time);
+    const old = (Date.now() - t) / 60000 > MAX_AGE_MIN;
+    timeLbl.textContent = (looping ? `${i + 1}/${frames.length} · ` : '') + `imagen de las ${hhmm(t)}` + (old && i === frames.length - 1 ? ' · vieja' : '');
+  }
+
+  function layout() {
+    const g = geom();
+    if (!g.w || !g.h) return;
+    drawBase(g);
+    frames.forEach((f) => { f.imgs = tileImgs(g, (x, y) => `${API}/tiles/${f.id}/${Z}/${x}/${y}.png?colormap=OHMC_dBZ`); });
+    drawOverlay(g);
+    showFrame(looping ? 0 : frames.length - 1);
+  }
+
+  async function getJSON(path) {
+    const r = await fetch(API + path);
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.json();
+  }
+
+  async function loadCores(now) {
+    try {
+      const from = new Date(now - 30 * 60000).toISOString().slice(0, 19) + 'Z', to = new Date(now).toISOString().slice(0, 19) + 'Z';
+      const runs = (await getJSON(`/tops-cores?time_from=${from}&time_to=${to}&radar_codes=RMA1`) || []).filter((x) => x.status === 'available');
+      if (!runs.length) return [];
+      const last = runs.reduce((a, b) => (a.observation_time > b.observation_time ? a : b));
+      const feats = ((await getJSON(`/tops-cores/${last.id}/features`)) || {}).features || [];
+      const blobs = feats.filter((f) => (f.properties || {}).type === 'blob');
+      return feats.filter((f) => (f.properties || {}).type === 'core' && (f.geometry || {}).type === 'Point').map((f) => {
+        const [lon, lat] = f.geometry.coordinates, dbz = f.properties.intensity_dbz;
+        const max = Math.max(dbz || 0, ...blobs.filter((b) => b.properties.intensity_dbz === dbz).map((b) => b.properties.max_dbz || 0));
+        return { lat, lon, dbz, max, km: dist(CENTER[0], CENTER[1], lat, lon), from: compass(bearing(CENTER[0], CENTER[1], lat, lon)) };
+      }).filter((c) => c.km <= 120).sort((a, b) => a.km - b.km);
+    } catch (_) { return []; }   // los núcleos son un extra
+  }
+
+  function summary() {
+    const S = R.summary, parts = [];
+    if (S) {
+      parts.push(`<p><strong>Sobre Miramar:</strong> ${S.dbz_point == null ? 'el radar no ve lluvia' : `${esc(S.point_label)} (${S.dbz_point} dBZ)`}.</p>`);
+      parts.push(S.echo
+        ? `<p><strong>Lluvia moderada o más fuerte más cerca:</strong> a ${S.echo.km} km al ${S.echo.from} (${esc(S.echo.label)}, ${S.echo.dbz} dBZ).</p>`
+        : '<p><strong>Lluvia moderada o más fuerte:</strong> no hay a menos de 60 km.</p>');
+    }
+    const near = cores.filter((c) => c.km <= 60);
+    if (near.length) {
+      parts.push(near.slice(0, 3).map((c) => `<p class="${c.max >= 60 ? 'hot' : ''}"><strong>Núcleo de tormenta</strong> a ${Math.round(c.km)} km al ${c.from}, hasta ${Math.round(c.max)} dBZ${c.max >= 60 ? ': posible granizo' : ''}.</p>`).join(''));
+    } else if (S) {
+      parts.push('<p><strong>Núcleos de tormenta:</strong> ninguno a menos de 60 km.</p>');
+    }
+    if (S) parts.push(`<p class="note">Lo que dice sobre Miramar y la lluvia moderada más cerca se calculó con la imagen de las ${esc(S.time_local)}. Los núcleos y el mapa están al día.</p>`);
+    parts.push('<p class="note">Miramar está a 156 km del radar. A esa distancia el haz pasa a unos 2,8 km de altura: una lluvia débil y baja puede no verse.</p>');
+    $('ohmcSum').innerHTML = parts.join('');
+  }
+
+  async function load(withLoop) {
+    try {
+      const now = Date.now();
+      let list;
+      if (withLoop) {
+        const from = new Date(now - LOOP_MIN * 60000).toISOString().slice(0, 19) + 'Z', to = new Date(now).toISOString().slice(0, 19) + 'Z';
+        list = ((await getJSON(`/cogs?${Q}&start_time=${from}&end_time=${to}&page_size=20`)) || {}).cogs || [];
+      } else {
+        list = [await getJSON(`/cogs/latest?${Q}`)];
+      }
+      list = list.filter((c) => c && c.id).sort((a, b) => (a.observation_time < b.observation_time ? -1 : 1));
+      if (!list.length) throw new Error('sin imágenes');
+      frames = list.map((c) => ({ id: c.id, time: c.observation_time }));
+      cores = await loadCores(now);
+      status.hidden = true;
+      layout();
+      summary();
+    } catch (e) {
+      status.hidden = false;
+      status.textContent = 'No se pudo cargar el radar del OHMC. Probá de nuevo en unos minutos.';
+      timeLbl.textContent = '';
+      summary();
+    }
+  }
+
+  function stopLoop() {
+    clearInterval(loopTimer);
+    looping = false;
+    loopBtn.classList.remove('active');
+    loopBtn.textContent = 'Ver la última hora';
+  }
+  loopBtn.addEventListener('click', async () => {
+    if (looping) { stopLoop(); await load(false); return; }
+    loopBtn.textContent = 'Cargando…';
+    await load(true);
+    if (frames.length < 2) { stopLoop(); return; }
+    looping = true;
+    loopBtn.classList.add('active');
+    loopBtn.textContent = 'Parar';
+    let i = 0, hold = 0;
+    showFrame(0);
+    loopTimer = setInterval(() => {
+      if (i === frames.length - 1 && hold++ < 3) return;   // la última imagen queda un rato más
+      hold = 0;
+      i = (i + 1) % frames.length;
+      showFrame(i);
+    }, 700);
+  });
+
+  if ('ResizeObserver' in window) {
+    let last = '';
+    new ResizeObserver(() => {
+      const k = `${viz.clientWidth}x${viz.clientHeight}`;
+      if (k !== last && frames.length) { last = k; layout(); }
+    }).observe(viz);
+  }
+  load(false);
+  setInterval(() => { if (!looping && !document.hidden) load(false); }, REFRESH_MS);
+})();
+
+// Señales del lugar: un toque guarda el reporte; "Deshacer" dura 10 s
+(function () {
+  const sen = window.LLUVIA && window.LLUVIA.senales;
+  if (!sen || !sen.api || !sen.types || !sen.types.length) return;
+  const $ = (id) => document.getElementById(id);
+  const UNDO_MS = 10000;
+  const RECENT_MS = 5 * 60 * 1000;
+  const LABEL = Object.fromEntries(sen.types.map((t) => [t.key, t.label]));
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const hhmm = (iso) => new Date(iso).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Argentina/Cordoba' });
+
+  // Id al azar de este aparato: sirve para no duplicar toques. No dice quién sos.
+  function deviceId() {
+    const make = () => (crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, '0')).join(''));
+    try {
+      let d = localStorage.getItem('lluvia_device');
+      if (!d) { d = make(); localStorage.setItem('lluvia_device', d); }
+      return d;
+    } catch (e) {
+      if (!window.__lluviaDev) window.__lluviaDev = make();
+      return window.__lluviaDev;
+    }
+  }
+
+  const toast = $('senToast'), toastTxt = $('senToastTxt'), undoBtn = $('senUndo');
+  let toastTimer = null, lastReport = null;
+  function showToast(text, undoable) {
+    toastTxt.textContent = text;
+    undoBtn.hidden = !undoable;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; lastReport = null; }, undoable ? UNDO_MS : 4000);
+  }
+
+  async function post(path, body) {
+    const r = await fetch(sen.api + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  }
+
+  const btns = $('senBtns');
+  sen.types.forEach((t) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = t.label;
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      try {
+        const r = await post('/report', { type: t.key, device: deviceId() });
+        const name = t.label.toLowerCase();
+        if (r.dup) {
+          showToast(`Ya lo habías anotado: ${name}, ${hhmm(r.t)}`, false);
+        } else {
+          lastReport = { id: r.id };
+          showToast(`Anotado: ${name}, ${hhmm(r.t)}`, true);
+        }
+        loadRecent();
+      } catch (e) {
+        showToast(e.message === '429' ? 'Demasiados toques seguidos. Probá en un rato.' : 'No se pudo anotar. Probá de nuevo.', false);
+      } finally {
+        b.disabled = false;
+      }
+    });
+    btns.appendChild(b);
+  });
+
+  undoBtn.addEventListener('click', async () => {
+    if (!lastReport) return;
+    const rep = lastReport;
+    lastReport = null;
+    try {
+      const r = await post('/undo', { id: rep.id, device: deviceId() });
+      showToast(r.undone ? 'Listo, lo borramos.' : 'Ya no se puede deshacer.', false);
+      loadRecent();
+    } catch (e) {
+      showToast('No se pudo deshacer. Probá de nuevo.', false);
+    }
+  });
+
+  async function loadRecent() {
+    const box = $('senRecent');
+    try {
+      const r = await fetch(sen.api + '/recent', { cache: 'no-store' });
+      if (!r.ok) throw new Error(String(r.status));
+      const data = await r.json();
+      if (!data.events.length) { box.textContent = 'Nadie anotó señales en las últimas 24 horas.'; return; }
+      box.innerHTML = 'Últimas 24 h: ' + data.events.map((e) =>
+        `<strong>${esc(LABEL[e.type] || e.type)}</strong> ${hhmm(e.start)} · ${e.people} ${e.people === 1 ? 'persona' : 'personas'}`).join(' &nbsp;·&nbsp; ');
+    } catch (e) {
+      box.textContent = '';
+    }
+  }
+
+  const MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const month = MONTHS[Number(new Date().toLocaleString('en-US', { month: 'numeric', timeZone: 'America/Argentina/Cordoba' })) - 1];
+  const hist = (sen.stats || []).map((st) => {
+    const name = st.label.toLowerCase();
+    if (st.pct_24 != null) {
+      const base = st.base ? ` Un día cualquiera de ${month}: ${st.base.pct} %.` : '';
+      return `<p>De ${st.verified} veces con ${esc(name)}, llovió dentro de las 24 horas en ${st.hits_24} (${st.pct_24} %).${base}</p>`;
+    }
+    if (!st.events) return '';
+    return `<p>${esc(st.label)}: ${st.events} ${st.events === 1 ? 'vez anotada' : 'veces anotadas'}, ${st.verified} con lluvia medida para comparar. El porcentaje sale con ${sen.min_events}.</p>`;
+  }).join('');
+  $('senHist').innerHTML = hist;
+  $('senales').hidden = false;
+  loadRecent();
+  setInterval(() => { if (!document.hidden) loadRecent(); }, RECENT_MS);
+})();
+
+// Red provincial: tarjetas del portal (imágenes), recortadas a temperatura, humedad, lluvia y viento
+(function () {
+  const red = window.LLUVIA && window.LLUVIA.red_provincial;
+  if (!red || !red.featured || !red.featured.length) return;
+  const $ = (id) => document.getElementById(id);
+  const REFRESH_MS = 10 * 60 * 1000;
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const grid = $('redGrid');
+  const imgs = [];
+  red.featured.forEach((st) => {
+    const a = document.createElement('a');
+    a.className = 'red-st';
+    a.href = st.card_url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.title = `Ver la tarjeta completa de ${st.name}`;
+    a.innerHTML = `<div class="crop"><img alt="Última medición de la estación ${esc(st.name)}" loading="lazy" referrerpolicy="no-referrer"></div>`
+      + `<div class="cap"><strong>${esc(st.name)}</strong><span>${st.km} km al ${esc(st.from)}</span></div>`;
+    const img = a.querySelector('img');
+    img.addEventListener('error', () => {
+      if (a.querySelector('.miss')) return;
+      const m = document.createElement('div');
+      m.className = 'miss';
+      m.textContent = 'La estación no respondió. Probá más tarde.';
+      a.querySelector('.crop').appendChild(m);
+      img.hidden = true;
+    });
+    img.addEventListener('load', () => {
+      img.hidden = false;
+      const m = a.querySelector('.miss');
+      if (m) m.remove();
+    });
+    imgs.push([img, st.card_url]);
+    grid.appendChild(a);
+  });
+  const load = () => imgs.forEach(([img, url]) => { img.src = `${url}?t=${Math.floor(Date.now() / REFRESH_MS)}`; });
+  load();
+  setInterval(() => { if (!document.hidden) load(); }, REFRESH_MS);
+
+  const others = (red.others || []).map((st) =>
+    `<a href="${esc(st.card_url)}" target="_blank" rel="noopener">${esc(st.name)}</a> ${st.km} km ${esc(st.from)}${st.rain ? '' : ' (sin lluvia)'}`);
+  if (others.length) $('redMore').innerHTML = `Más estaciones: ${others.join(' · ')}`;
+  $('redNote').innerHTML = `Tarjetas del <a href="${esc(red.portal)}" target="_blank" rel="noopener" style="color: inherit;">Sistema CLIMA · Red de estaciones de la Provincia de Córdoba</a>.`;
+  $('redSection').hidden = false;
 })();
 
 // Sidebar: marca la sección en vista

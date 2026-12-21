@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T14:55:58Z",
- "generated_local": "lun 21 dic · 11:55",
+ "generated_at": "2026-12-21T15:08:10Z",
+ "generated_local": "lun 21 dic · 12:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -11,17 +11,17 @@
   "wind_kmh": 15,
   "gust_kmh": 31,
   "temp_c": 30,
-  "wind_dir_deg": 27,
+  "wind_dir_deg": 28,
   "wind_from": "NNE"
  },
  "next12": {
-  "total_mm": 0.3,
-  "prob": 49,
+  "total_mm": 0.7,
+  "prob": 58,
   "spread": [
    0.0,
    0.0,
-   0.3,
-   1.5
+   0.6,
+   3.3
   ]
  },
  "headline": {
@@ -43,7 +43,7 @@
    "prob": 30,
    "gust": 67,
    "wind_kmh": 20,
-   "wind_dir_deg": 51,
+   "wind_dir_deg": 55,
    "wind_from": "NE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -118,11 +118,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "11",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "12",
    "mm": 0.0,
@@ -237,16 +232,14 @@
    "hour": "10",
    "mm": 0.94,
    "prob": 31
+  },
+  {
+   "hour": "11",
+   "mm": 0.92,
+   "prob": 28
   }
  ],
  "wind_hours": [
-  {
-   "hour": "11",
-   "wind_kmh": 19,
-   "gust_kmh": 36,
-   "wind_dir_deg": 17,
-   "wind_from": "NNE"
-  },
   {
    "hour": "12",
    "wind_kmh": 19,
@@ -407,6 +400,13 @@
    "gust_kmh": 28,
    "wind_dir_deg": 44,
    "wind_from": "NE"
+  },
+  {
+   "hour": "11",
+   "wind_kmh": 13,
+   "gust_kmh": 31,
+   "wind_dir_deg": 66,
+   "wind_from": "ENE"
   }
  ],
  "neighbors": [
@@ -416,8 +416,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 15,
-   "wind_dir_deg": 12,
-   "wind_from": "NNE",
+   "wind_dir_deg": 11,
+   "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -438,7 +438,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 15,
-   "wind_dir_deg": 6,
+   "wind_dir_deg": 5,
    "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
@@ -536,9 +536,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "11:55",
-  "ok_24h": 1582,
-  "total_24h": 2067
+  "last_run_local": "12:08",
+  "ok_24h": 1583,
+  "total_24h": 2068
  },
  "track": {
   "days_running": 29,
@@ -921,7 +921,7 @@
     "level_m": 3.57,
     "time_local": "21/12 08:00",
     "stale": false,
-    "delta_24h_cm": 2,
+    "delta_24h_cm": 3,
     "delta_7d_cm": 57,
     "trend": "sube"
    },
@@ -933,7 +933,7 @@
     "level_m": 2.51,
     "time_local": "21/12 08:00",
     "stale": false,
-    "delta_24h_cm": 8,
+    "delta_24h_cm": 10,
     "delta_7d_cm": null,
     "trend": "sin datos suficientes"
    },
@@ -945,8 +945,8 @@
     "level_m": 7.61,
     "time_local": "20/12 16:00",
     "stale": false,
-    "delta_24h_cm": 0,
-    "delta_7d_cm": 0,
+    "delta_24h_cm": -1,
+    "delta_7d_cm": -1,
     "trend": "estable"
    }
   ],
@@ -957,9 +957,9 @@
     "place": "Aconquija · 500 m · Tucumán",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 76.2,
-    "mm_30d": 337.0,
-    "since_local": "21/11 12:00",
+    "mm_7d": 41.5,
+    "mm_30d": 330.8,
+    "since_local": "21/11 16:00",
     "partial_30d": false,
     "time_local": "21/12 08:00"
    },
@@ -971,9 +971,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.0,
-    "since_local": "21/11 12:00",
+    "since_local": "21/11 12:10",
     "partial_30d": false,
-    "time_local": "21/12 11:40"
+    "time_local": "21/12 12:00"
    },
    {
     "code": 220274,
@@ -983,9 +983,9 @@
     "mm_24h": 0.0,
     "mm_7d": 4.6,
     "mm_30d": 47.6,
-    "since_local": "21/11 12:00",
+    "since_local": "21/11 12:10",
     "partial_30d": false,
-    "time_local": "21/12 11:40"
+    "time_local": "21/12 11:50"
    },
    {
     "code": 10802,
@@ -1007,9 +1007,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 47.0,
-    "since_local": "21/11 12:00",
+    "since_local": "21/11 12:10",
     "partial_30d": false,
-    "time_local": "21/12 11:40"
+    "time_local": "21/12 12:00"
    }
   ],
   "basin": {

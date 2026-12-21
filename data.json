@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T06:38:49Z",
- "generated_local": "lun 21 dic · 03:38",
+ "generated_at": "2026-12-21T07:08:50Z",
+ "generated_local": "lun 21 dic · 04:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 13,
-  "gust_kmh": 24,
+  "wind_kmh": 14,
+  "gust_kmh": 23,
   "temp_c": 28,
-  "wind_dir_deg": 56,
+  "wind_dir_deg": 50,
   "wind_from": "NE"
  },
  "next12": {
@@ -37,8 +37,8 @@
    "mm": 1.0,
    "prob": 24,
    "gust": 58,
-   "wind_kmh": 18,
-   "wind_dir_deg": 37,
+   "wind_kmh": 19,
+   "wind_dir_deg": 36,
    "wind_from": "NE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -113,11 +113,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "03",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "04",
    "mm": 0.0,
@@ -232,16 +227,14 @@
    "hour": "02",
    "mm": 0.57,
    "prob": 50
+  },
+  {
+   "hour": "03",
+   "mm": 0.66,
+   "prob": 59
   }
  ],
  "wind_hours": [
-  {
-   "hour": "03",
-   "wind_kmh": 12,
-   "gust_kmh": 24,
-   "wind_dir_deg": 46,
-   "wind_from": "NE"
-  },
   {
    "hour": "04",
    "wind_kmh": 12,
@@ -402,6 +395,13 @@
    "gust_kmh": 42,
    "wind_dir_deg": 110,
    "wind_from": "ESE"
+  },
+  {
+   "hour": "03",
+   "wind_kmh": 17,
+   "gust_kmh": 40,
+   "wind_dir_deg": 126,
+   "wind_from": "SE"
   }
  ],
  "neighbors": [
@@ -411,7 +411,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 8,
-   "wind_dir_deg": 74,
+   "wind_dir_deg": 70,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -421,9 +421,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 59,
-   "wind_from": "ENE",
+   "wind_kmh": 10,
+   "wind_dir_deg": 53,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -432,8 +432,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 9,
-   "wind_dir_deg": 66,
+   "wind_kmh": 10,
+   "wind_dir_deg": 60,
    "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
@@ -524,9 +524,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "03:38",
-  "ok_24h": 1513,
-  "total_24h": 1829
+  "last_run_local": "04:08",
+  "ok_24h": 1514,
+  "total_24h": 1843
  },
  "track": {
   "days_running": 28,
@@ -894,7 +894,7 @@
     "time_local": "20/12 12:00",
     "stale": false,
     "delta_24h_cm": 2,
-    "delta_7d_cm": 55,
+    "delta_7d_cm": 54,
     "trend": "sube"
    },
    {
@@ -905,8 +905,8 @@
     "level_m": 3.54,
     "time_local": "20/12 16:00",
     "stale": false,
-    "delta_24h_cm": 5,
-    "delta_7d_cm": 57,
+    "delta_24h_cm": 4,
+    "delta_7d_cm": 56,
     "trend": "sube"
    },
    {
@@ -917,7 +917,7 @@
     "level_m": 2.37,
     "time_local": "20/12 12:00",
     "stale": false,
-    "delta_24h_cm": 3,
+    "delta_24h_cm": 4,
     "delta_7d_cm": null,
     "trend": "sin datos suficientes"
    },
@@ -929,9 +929,9 @@
     "level_m": 7.62,
     "time_local": "20/12 04:00",
     "stale": false,
-    "delta_24h_cm": 0,
-    "delta_7d_cm": 0,
-    "trend": "estable"
+    "delta_24h_cm": null,
+    "delta_7d_cm": null,
+    "trend": "sin datos suficientes"
    }
   ],
   "gauges": [
@@ -941,9 +941,9 @@
     "place": "Aconquija · 500 m · Tucumán",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 76.8,
-    "mm_30d": 358.5,
-    "since_local": "21/11 04:00",
+    "mm_7d": 76.2,
+    "mm_30d": 348.8,
+    "since_local": "21/11 08:00",
     "partial_30d": false,
     "time_local": "20/12 12:00"
    },
@@ -955,7 +955,7 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 40.6,
-    "since_local": "21/11 03:40",
+    "since_local": "21/11 04:10",
     "partial_30d": false,
     "time_local": "20/12 16:20"
    },
@@ -967,7 +967,7 @@
     "mm_24h": 0.0,
     "mm_7d": 5.0,
     "mm_30d": 47.6,
-    "since_local": "21/11 03:40",
+    "since_local": "21/11 04:10",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    },
@@ -991,7 +991,7 @@
     "mm_24h": 0.0,
     "mm_7d": 2.4,
     "mm_30d": 47.0,
-    "since_local": "21/11 03:40",
+    "since_local": "21/11 04:10",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    }

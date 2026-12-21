@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T16:38:16Z",
- "generated_local": "lun 21 dic · 13:38",
+ "generated_at": "2026-12-21T17:08:20Z",
+ "generated_local": "lun 21 dic · 14:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,25 +8,25 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 15,
+  "wind_kmh": 16,
   "gust_kmh": 31,
   "temp_c": 32,
-  "wind_dir_deg": 34,
+  "wind_dir_deg": 36,
   "wind_from": "NE"
  },
  "next12": {
-  "total_mm": 1.3,
-  "prob": 58,
+  "total_mm": 3.1,
+  "prob": 70,
   "spread": [
-   0.0,
-   0.0,
-   0.9,
-   6.7
+   0.8,
+   2.6,
+   2.6,
+   8.7
   ]
  },
  "headline": {
   "title": "Llueve desde las 22 h",
-  "sub": "Hasta mañana a las 01 h aprox. Total esperado: 1,3 mm."
+  "sub": "Hasta mañana a las 02 h aprox. Total esperado: 3,1 mm."
  },
  "scene": "soon",
  "night": false,
@@ -43,7 +43,7 @@
    "prob": 35,
    "gust": 67,
    "wind_kmh": 20,
-   "wind_dir_deg": 59,
+   "wind_dir_deg": 63,
    "wind_from": "ENE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -118,11 +118,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "13",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "14",
    "mm": 0.0,
@@ -237,16 +232,14 @@
    "hour": "12",
    "mm": 0.86,
    "prob": 28
+  },
+  {
+   "hour": "13",
+   "mm": 0.3,
+   "prob": 24
   }
  ],
  "wind_hours": [
-  {
-   "hour": "13",
-   "wind_kmh": 20,
-   "gust_kmh": 37,
-   "wind_dir_deg": 24,
-   "wind_from": "NNE"
-  },
   {
    "hour": "14",
    "wind_kmh": 21,
@@ -407,6 +400,13 @@
    "gust_kmh": 31,
    "wind_dir_deg": 54,
    "wind_from": "NE"
+  },
+  {
+   "hour": "13",
+   "wind_kmh": 15,
+   "gust_kmh": 29,
+   "wind_dir_deg": 42,
+   "wind_from": "NE"
   }
  ],
  "neighbors": [
@@ -416,7 +416,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 17,
-   "wind_dir_deg": 11,
+   "wind_dir_deg": 9,
    "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
@@ -427,7 +427,7 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 16,
-   "wind_dir_deg": 25,
+   "wind_dir_deg": 26,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -438,7 +438,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 17,
-   "wind_dir_deg": 4,
+   "wind_dir_deg": 5,
    "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
@@ -536,7 +536,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "13:38",
+  "last_run_local": "14:08",
   "ok_24h": 1623,
   "total_24h": 2108
  },
@@ -610,8 +610,8 @@
    "level_m": 0.67,
    "time_local": "21/12 13:00",
    "stale": false,
-   "delta_7d_cm": 8,
-   "delta_30d_cm": 12,
+   "delta_7d_cm": 9,
+   "delta_30d_cm": 13,
    "trend": "sube",
    "daily": [
     {
@@ -3588,9 +3588,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.0,
-    "since_local": "21/11 13:40",
+    "since_local": "21/11 14:10",
     "partial_30d": false,
-    "time_local": "21/12 13:20"
+    "time_local": "21/12 13:50"
    },
    {
     "code": 220274,
@@ -3598,11 +3598,11 @@
     "place": "Tucumán",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 4.6,
+    "mm_7d": 1.0,
     "mm_30d": 47.6,
-    "since_local": "21/11 13:40",
+    "since_local": "21/11 14:10",
     "partial_30d": false,
-    "time_local": "21/12 13:20"
+    "time_local": "21/12 14:00"
    },
    {
     "code": 10802,
@@ -3610,7 +3610,7 @@
     "place": "Termas de Río Hondo",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 2.8,
+    "mm_7d": 2.5,
     "mm_30d": 18.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
@@ -3624,9 +3624,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 47.0,
-    "since_local": "21/11 13:40",
+    "since_local": "21/11 14:10",
     "partial_30d": false,
-    "time_local": "21/12 13:20"
+    "time_local": "21/12 14:00"
    }
   ],
   "basin": {

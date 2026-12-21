@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T22:38:10Z",
- "generated_local": "lun 21 dic · 19:38",
+ "generated_at": "2026-12-21T23:08:17Z",
+ "generated_local": "lun 21 dic · 20:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,28 +8,28 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 18,
-  "gust_kmh": 36,
+  "wind_kmh": 14,
+  "gust_kmh": 34,
   "temp_c": 32,
-  "wind_dir_deg": 14,
+  "wind_dir_deg": 25,
   "wind_from": "NNE"
  },
  "next12": {
-  "total_mm": 6.9,
-  "prob": 90,
+  "total_mm": 7.2,
+  "prob": 93,
   "spread": [
    0.4,
-   3.5,
+   3.9,
    5.6,
-   26.1
+   27.5
   ]
  },
  "headline": {
   "title": "Llueve desde las 22 h",
-  "sub": "Hasta mañana a las 07 h aprox. Total esperado: 6,9 mm."
+  "sub": "Hasta mañana a las 08 h aprox. Total esperado: 7,2 mm."
  },
  "scene": "soon",
- "night": false,
+ "night": true,
  "ground": null,
  "days": [
   {
@@ -37,14 +37,14 @@
    "label": "Hoy",
    "short": "Hoy",
    "tmin": 28,
-   "tmax": 34,
+   "tmax": 33,
    "date": "21 dic",
    "mm": 1.7,
-   "prob": 39,
+   "prob": 44,
    "gust": 39,
    "wind_kmh": 17,
-   "wind_dir_deg": 91,
-   "wind_from": "E",
+   "wind_dir_deg": 102,
+   "wind_from": "ESE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
    "peak_hour": 23,
@@ -61,7 +61,7 @@
    "tmax": 33,
    "date": "22 dic",
    "mm": 8.4,
-   "prob": 71,
+   "prob": 72,
    "gust": 47,
    "wind_kmh": 14,
    "wind_dir_deg": 107,
@@ -82,7 +82,7 @@
    "tmax": 33,
    "date": "23 dic",
    "mm": 9.0,
-   "prob": 53,
+   "prob": 48,
    "gust": 57,
    "wind_kmh": 16,
    "wind_dir_deg": 141,
@@ -103,7 +103,7 @@
    "tmax": 31,
    "date": "24 dic",
    "mm": 14.6,
-   "prob": 81,
+   "prob": 82,
    "gust": 46,
    "wind_kmh": 19,
    "wind_dir_deg": 166,
@@ -119,64 +119,59 @@
  ],
  "hourly": [
   {
-   "hour": "19",
-   "mm": 0.01,
-   "prob": 4
-  },
-  {
    "hour": "20",
    "mm": 0.02,
-   "prob": 9
+   "prob": 8
   },
   {
    "hour": "21",
    "mm": 0.05,
-   "prob": 12
+   "prob": 11
   },
   {
    "hour": "22",
    "mm": 0.63,
-   "prob": 31
+   "prob": 33
   },
   {
    "hour": "23",
    "mm": 1.0,
-   "prob": 39
+   "prob": 44
   },
   {
    "hour": "00",
    "mm": 1.57,
-   "prob": 52
+   "prob": 59
   },
   {
    "hour": "01",
    "mm": 0.69,
-   "prob": 60
+   "prob": 65
   },
   {
    "hour": "02",
    "mm": 0.83,
-   "prob": 62
+   "prob": 65
   },
   {
    "hour": "03",
    "mm": 0.59,
-   "prob": 64
+   "prob": 65
   },
   {
    "hour": "04",
    "mm": 0.53,
-   "prob": 66
+   "prob": 67
   },
   {
    "hour": "05",
    "mm": 0.67,
-   "prob": 62
+   "prob": 63
   },
   {
    "hour": "06",
    "mm": 0.4,
-   "prob": 53
+   "prob": 54
   },
   {
    "hour": "07",
@@ -186,67 +181,65 @@
   {
    "hour": "08",
    "mm": 0.3,
-   "prob": 43
+   "prob": 42
   },
   {
    "hour": "09",
    "mm": 0.21,
-   "prob": 33
+   "prob": 31
   },
   {
    "hour": "10",
    "mm": 0.28,
-   "prob": 35
+   "prob": 33
   },
   {
    "hour": "11",
    "mm": 0.3,
-   "prob": 35
+   "prob": 32
   },
   {
    "hour": "12",
    "mm": 0.28,
-   "prob": 32
+   "prob": 30
   },
   {
    "hour": "13",
    "mm": 0.2,
-   "prob": 28
+   "prob": 27
   },
   {
    "hour": "14",
    "mm": 0.17,
-   "prob": 22
+   "prob": 23
   },
   {
    "hour": "15",
    "mm": 0.15,
-   "prob": 17
+   "prob": 20
   },
   {
    "hour": "16",
    "mm": 0.05,
-   "prob": 16
+   "prob": 19
   },
   {
    "hour": "17",
    "mm": 0.05,
-   "prob": 11
+   "prob": 15
   },
   {
    "hour": "18",
    "mm": 0.04,
-   "prob": 10
+   "prob": 13
+  },
+  {
+   "hour": "19",
+   "mm": 0.03,
+   "prob": 8
   }
  ],
  "wind_hours": [
-  {
-   "hour": "19",
-   "wind_kmh": 15,
-   "gust_kmh": 34,
-   "wind_dir_deg": 60,
-   "wind_from": "ENE"
-  },
   {
    "hour": "20",
    "wind_kmh": 14,
@@ -407,6 +400,13 @@
    "gust_kmh": 23,
    "wind_dir_deg": 78,
    "wind_from": "ENE"
+  },
+  {
+   "hour": "19",
+   "wind_kmh": 9,
+   "gust_kmh": 23,
+   "wind_dir_deg": 138,
+   "wind_from": "SE"
   }
  ],
  "neighbors": [
@@ -415,9 +415,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 26,
-   "wind_from": "NNE",
+   "wind_kmh": 7,
+   "wind_dir_deg": 65,
+   "wind_from": "ENE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -426,9 +426,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 21,
-   "wind_from": "NNE",
+   "wind_kmh": 8,
+   "wind_dir_deg": 37,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -437,9 +437,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 14,
-   "wind_dir_deg": 18,
-   "wind_from": "NNE",
+   "wind_kmh": 10,
+   "wind_dir_deg": 45,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -542,8 +542,8 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "19:38",
-  "ok_24h": 1749,
+  "last_run_local": "20:08",
+  "ok_24h": 1762,
   "total_24h": 2156
  },
  "track": {
@@ -3496,8 +3496,8 @@
     "level_m": 2.46,
     "time_local": "21/12 07:00",
     "stale": false,
-    "delta_24h_cm": -13,
-    "delta_7d_cm": -6,
+    "delta_24h_cm": -12,
+    "delta_7d_cm": -10,
     "trend": "baja"
    },
    {
@@ -3533,7 +3533,7 @@
     "time_local": "21/12 16:00",
     "stale": false,
     "delta_24h_cm": 0,
-    "delta_7d_cm": 52,
+    "delta_7d_cm": 54,
     "trend": "sube"
    },
    {
@@ -3556,7 +3556,7 @@
     "level_m": 2.47,
     "time_local": "21/12 16:00",
     "stale": false,
-    "delta_24h_cm": 11,
+    "delta_24h_cm": 10,
     "delta_7d_cm": null,
     "trend": "sin datos suficientes"
    },
@@ -3580,9 +3580,9 @@
     "place": "Aconquija · 500 m · Tucumán",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 13.8,
+    "mm_7d": 11.0,
     "mm_30d": 330.2,
-    "since_local": "21/11 20:00",
+    "since_local": "22/11 00:00",
     "partial_30d": false,
     "time_local": "21/12 16:00"
    },
@@ -3594,9 +3594,9 @@
     "mm_24h": 0.4,
     "mm_7d": 2.0,
     "mm_30d": 38.2,
-    "since_local": "21/11 19:40",
+    "since_local": "21/11 20:10",
     "partial_30d": false,
-    "time_local": "21/12 19:30"
+    "time_local": "21/12 19:50"
    },
    {
     "code": 220274,
@@ -3606,9 +3606,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 47.6,
-    "since_local": "21/11 19:40",
+    "since_local": "21/11 20:10",
     "partial_30d": false,
-    "time_local": "21/12 19:30"
+    "time_local": "21/12 19:50"
    },
    {
     "code": 10802,
@@ -3630,9 +3630,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 47.0,
-    "since_local": "21/11 19:40",
+    "since_local": "21/11 20:10",
     "partial_30d": false,
-    "time_local": "21/12 19:30"
+    "time_local": "21/12 19:50"
    }
   ],
   "basin": {

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T09:09:39Z",
- "generated_local": "lun 21 dic · 06:09",
+ "generated_at": "2026-12-21T09:38:51Z",
+ "generated_local": "lun 21 dic · 06:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -11,7 +11,7 @@
   "wind_kmh": 15,
   "gust_kmh": 27,
   "temp_c": 28,
-  "wind_dir_deg": 26,
+  "wind_dir_deg": 20,
   "wind_from": "NNE"
  },
  "next12": {
@@ -38,7 +38,7 @@
    "prob": 24,
    "gust": 58,
    "wind_kmh": 18,
-   "wind_dir_deg": 38,
+   "wind_dir_deg": 37,
    "wind_from": "NE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -59,7 +59,7 @@
    "prob": 66,
    "gust": 51,
    "wind_kmh": 15,
-   "wind_dir_deg": 99,
+   "wind_dir_deg": 98,
    "wind_from": "E",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
@@ -411,8 +411,8 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 10,
-   "wind_dir_deg": 34,
-   "wind_from": "NE",
+   "wind_dir_deg": 27,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -422,8 +422,8 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 11,
-   "wind_dir_deg": 17,
-   "wind_from": "NNE",
+   "wind_dir_deg": 7,
+   "wind_from": "N",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -432,7 +432,7 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 11,
+   "wind_kmh": 12,
    "wind_dir_deg": 37,
    "wind_from": "NE",
    "precip_mm": 0,
@@ -524,9 +524,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "06:09",
-  "ok_24h": 1493,
-  "total_24h": 1874
+  "last_run_local": "06:38",
+  "ok_24h": 1494,
+  "total_24h": 1888
  },
  "track": {
   "days_running": 28,
@@ -954,8 +954,8 @@
     "available": true,
     "mm_24h": 0.0,
     "mm_7d": 1.8,
-    "mm_30d": 40.2,
-    "since_local": "21/11 06:10",
+    "mm_30d": 39.8,
+    "since_local": "21/11 06:40",
     "partial_30d": false,
     "time_local": "20/12 16:20"
    },
@@ -967,7 +967,7 @@
     "mm_24h": 0.0,
     "mm_7d": 5.0,
     "mm_30d": 47.6,
-    "since_local": "21/11 06:10",
+    "since_local": "21/11 06:40",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    },
@@ -991,7 +991,7 @@
     "mm_24h": 0.0,
     "mm_7d": 2.4,
     "mm_30d": 47.0,
-    "since_local": "21/11 06:10",
+    "since_local": "21/11 06:40",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    }

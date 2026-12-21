@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T01:38:48Z",
- "generated_local": "dom 20 dic · 22:38",
+ "generated_at": "2026-12-21T02:09:31Z",
+ "generated_local": "dom 20 dic · 23:09",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -11,7 +11,7 @@
   "wind_kmh": 12,
   "gust_kmh": 20,
   "temp_c": 29,
-  "wind_dir_deg": 87,
+  "wind_dir_deg": 88,
   "wind_from": "E"
  },
  "next12": {
@@ -38,7 +38,7 @@
    "prob": 1,
    "gust": 30,
    "wind_kmh": 10,
-   "wind_dir_deg": 76,
+   "wind_dir_deg": 72,
    "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -113,11 +113,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "22",
-   "mm": 0.0,
-   "prob": 0
-  },
   {
    "hour": "23",
    "mm": 0.0,
@@ -232,16 +227,14 @@
    "hour": "21",
    "mm": 0.03,
    "prob": 10
+  },
+  {
+   "hour": "22",
+   "mm": 0.4,
+   "prob": 23
   }
  ],
  "wind_hours": [
-  {
-   "hour": "22",
-   "wind_kmh": 9,
-   "gust_kmh": 22,
-   "wind_dir_deg": 77,
-   "wind_from": "ENE"
-  },
   {
    "hour": "23",
    "wind_kmh": 9,
@@ -402,6 +395,13 @@
    "gust_kmh": 34,
    "wind_dir_deg": 81,
    "wind_from": "E"
+  },
+  {
+   "hour": "22",
+   "wind_kmh": 15,
+   "gust_kmh": 39,
+   "wind_dir_deg": 68,
+   "wind_from": "ENE"
   }
  ],
  "neighbors": [
@@ -411,7 +411,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 6,
-   "wind_dir_deg": 101,
+   "wind_dir_deg": 100,
    "wind_from": "E",
    "precip_mm": 0,
    "eta_min": null
@@ -421,8 +421,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 6,
-   "wind_dir_deg": 114,
+   "wind_kmh": 7,
+   "wind_dir_deg": 113,
    "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
@@ -524,9 +524,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "22:38",
-  "ok_24h": 1556,
-  "total_24h": 1725
+  "last_run_local": "23:08",
+  "ok_24h": 1532,
+  "total_24h": 1714
  },
  "track": {
   "days_running": 28,
@@ -606,7 +606,7 @@
    "time_local": "20/12 10:00",
    "stale": false,
    "delta_7d_cm": 4,
-   "delta_30d_cm": 10,
+   "delta_30d_cm": 11,
    "trend": "sube",
    "daily": [
     {
@@ -865,7 +865,7 @@
     "time_local": "20/12 09:00",
     "stale": false,
     "delta_24h_cm": 10,
-    "delta_7d_cm": 5,
+    "delta_7d_cm": 6,
     "trend": "sube"
    },
    {
@@ -912,7 +912,7 @@
     "level_m": 3.54,
     "time_local": "20/12 16:00",
     "stale": false,
-    "delta_24h_cm": 10,
+    "delta_24h_cm": 9,
     "delta_7d_cm": 57,
     "trend": "sube"
    },
@@ -959,10 +959,10 @@
     "name": "Concepción",
     "place": "Tucumán",
     "available": true,
-    "mm_24h": 0.2,
-    "mm_7d": 2.0,
-    "mm_30d": 42.0,
-    "since_local": "20/11 22:40",
+    "mm_24h": 0.0,
+    "mm_7d": 1.8,
+    "mm_30d": 41.8,
+    "since_local": "20/11 23:10",
     "partial_30d": false,
     "time_local": "20/12 16:20"
    },
@@ -974,7 +974,7 @@
     "mm_24h": 0.0,
     "mm_7d": 5.2,
     "mm_30d": 47.6,
-    "since_local": "20/11 22:40",
+    "since_local": "20/11 23:10",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    },
@@ -998,7 +998,7 @@
     "mm_24h": 0.0,
     "mm_7d": 2.4,
     "mm_30d": 47.0,
-    "since_local": "20/11 22:40",
+    "since_local": "20/11 23:10",
     "partial_30d": false,
     "time_local": "20/12 16:30"
    }

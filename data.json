@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T04:08:18Z",
- "generated_local": "mar 22 dic · 01:08",
+ "generated_at": "2026-12-22T04:38:15Z",
+ "generated_local": "mar 22 dic · 01:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.5,
+  "precip_mm": 1.4,
   "raining": true,
-  "wind_kmh": 16,
-  "gust_kmh": 24,
-  "temp_c": 24,
-  "wind_dir_deg": 181,
+  "wind_kmh": 14,
+  "gust_kmh": 27,
+  "temp_c": 23,
+  "wind_dir_deg": 186,
   "wind_from": "S"
  },
  "next12": {
@@ -415,21 +415,21 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 10,
-   "wind_dir_deg": 169,
+   "wind_kmh": 7,
+   "wind_dir_deg": 189,
    "wind_from": "S",
-   "precip_mm": 0.5,
-   "eta_min": 42
+   "precip_mm": 2.4,
+   "eta_min": 48
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 201,
-   "wind_from": "SSO",
-   "precip_mm": 0.1,
+   "wind_kmh": 11,
+   "wind_dir_deg": 178,
+   "wind_from": "S",
+   "precip_mm": 0.9,
    "eta_min": null
   },
   {
@@ -437,10 +437,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 188,
-   "wind_from": "S",
-   "precip_mm": 0.0,
+   "wind_kmh": 6,
+   "wind_dir_deg": 207,
+   "wind_from": "SSO",
+   "precip_mm": 1.0,
    "eta_min": null
   }
  ],
@@ -560,9 +560,9 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "01:08",
-  "ok_24h": 1909,
-  "total_24h": 2156
+  "last_run_local": "01:38",
+  "ok_24h": 1938,
+  "total_24h": 2185
  },
  "track": {
   "days_running": 29,
@@ -632,7 +632,7 @@
   "lagoon": {
    "available": true,
    "level_m": 0.65,
-   "time_local": "22/12 00:00",
+   "time_local": "22/12 01:00",
    "stale": false,
    "delta_7d_cm": 9,
    "delta_30d_cm": 14,
@@ -3516,10 +3516,10 @@
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
     "level_m": 2.42,
-    "time_local": "22/12 00:00",
+    "time_local": "22/12 01:00",
     "stale": false,
-    "delta_24h_cm": -6,
-    "delta_7d_cm": -29,
+    "delta_24h_cm": -8,
+    "delta_7d_cm": -30,
     "trend": "baja"
    },
    {
@@ -3528,7 +3528,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "22/12 00:00",
+    "time_local": "22/12 01:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 38,
@@ -3539,8 +3539,8 @@
     "name": "Dique Los Quiroga",
     "place": "Río Dulce · Santiago del Estero",
     "available": true,
-    "level_m": 2.78,
-    "time_local": "21/12 12:00",
+    "level_m": 2.77,
+    "time_local": "22/12 00:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 18,
@@ -3564,7 +3564,7 @@
     "place": "Río Dulce · Loreto",
     "available": true,
     "level_m": 3.59,
-    "time_local": "21/12 20:00",
+    "time_local": "22/12 00:00",
     "stale": false,
     "delta_24h_cm": 4,
     "delta_7d_cm": 58,
@@ -3575,8 +3575,8 @@
     "name": "Paso de los Oscares",
     "place": "Río Dulce · bañados",
     "available": true,
-    "level_m": 2.53,
-    "time_local": "21/12 20:00",
+    "level_m": 2.59,
+    "time_local": "22/12 00:00",
     "stale": false,
     "delta_24h_cm": 12,
     "delta_7d_cm": null,
@@ -3606,7 +3606,7 @@
     "mm_30d": 333.8,
     "since_local": "22/11 04:00",
     "partial_30d": false,
-    "time_local": "21/12 20:00"
+    "time_local": "22/12 00:00"
    },
    {
     "code": 220273,
@@ -3616,9 +3616,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.2,
-    "since_local": "22/11 01:10",
+    "since_local": "22/11 01:40",
     "partial_30d": false,
-    "time_local": "22/12 00:50"
+    "time_local": "22/12 01:30"
    },
    {
     "code": 220274,
@@ -3628,9 +3628,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 47.6,
-    "since_local": "22/11 01:10",
+    "since_local": "22/11 01:40",
     "partial_30d": false,
-    "time_local": "22/12 01:00"
+    "time_local": "22/12 01:30"
    },
    {
     "code": 10802,
@@ -3642,7 +3642,7 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "22/12 00:00"
+    "time_local": "22/12 01:00"
    },
    {
     "code": 220231,
@@ -3652,9 +3652,9 @@
     "mm_24h": 8.0,
     "mm_7d": 9.8,
     "mm_30d": 55.0,
-    "since_local": "22/11 01:10",
+    "since_local": "22/11 01:40",
     "partial_30d": false,
-    "time_local": "22/12 01:00"
+    "time_local": "22/12 01:30"
    }
   ],
   "basin": {

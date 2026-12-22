@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-22T08:38:13Z",
- "generated_local": "mar 22 dic · 05:38",
+ "generated_at": "2026-12-22T09:08:18Z",
+ "generated_local": "mar 22 dic · 06:08",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.1,
+  "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 9,
-  "gust_kmh": 24,
-  "temp_c": 23,
-  "wind_dir_deg": 166,
+  "wind_kmh": 10,
+  "gust_kmh": 18,
+  "temp_c": 24,
+  "wind_dir_deg": 167,
   "wind_from": "SSE"
  },
  "next12": {
-  "total_mm": 3.7,
-  "prob": 74,
+  "total_mm": 2.1,
+  "prob": 63,
   "spread": [
-   0.3,
+   0.2,
    1.5,
-   5.2,
-   7.4
+   2.7,
+   3.6
   ]
  },
  "headline": {
-  "title": "Llueve desde las 05 h",
-  "sub": "Hasta las 10 h aprox. Total esperado: 3,7 mm."
+  "title": "Llueve desde las 06 h",
+  "sub": "Hasta las 10 h aprox. Total esperado: 2,1 mm."
  },
  "scene": "soon",
  "night": true,
@@ -39,18 +39,18 @@
    "tmin": 24,
    "tmax": 35,
    "date": "22 dic",
-   "mm": 5.4,
-   "prob": 63,
+   "mm": 3.7,
+   "prob": 54,
    "gust": 37,
    "wind_kmh": 12,
-   "wind_dir_deg": 85,
+   "wind_dir_deg": 79,
    "wind_from": "E",
-   "rain_from_hour": 5,
+   "rain_from_hour": 6,
    "rain_to_hour": 23,
-   "peak_hour": 5,
-   "cond": "Lluvia moderada",
+   "peak_hour": 7,
+   "cond": "Lluvia débil",
    "state": "rain",
-   "status": "Lluvia · pico 05 h",
+   "status": "Lluvia · pico 07 h",
    "partial": true
   },
   {
@@ -60,7 +60,7 @@
    "tmin": 25,
    "tmax": 34,
    "date": "23 dic",
-   "mm": 7.4,
+   "mm": 7.6,
    "prob": 36,
    "gust": 53,
    "wind_kmh": 16,
@@ -81,18 +81,18 @@
    "tmin": 24,
    "tmax": 31,
    "date": "24 dic",
-   "mm": 15.0,
-   "prob": 82,
+   "mm": 16.0,
+   "prob": 80,
    "gust": 53,
    "wind_kmh": 18,
    "wind_dir_deg": 163,
    "wind_from": "SSE",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
-   "peak_hour": 0,
+   "peak_hour": 3,
    "cond": "Lluvia abundante",
    "state": "rain",
-   "status": "Lluvia · pico 00 h",
+   "status": "Lluvia · pico 03 h",
    "partial": false
   },
   {
@@ -102,14 +102,14 @@
    "tmin": 23,
    "tmax": 32,
    "date": "25 dic",
-   "mm": 7.9,
-   "prob": 69,
+   "mm": 8.7,
+   "prob": 71,
    "gust": 42,
    "wind_kmh": 9,
    "wind_dir_deg": 146,
    "wind_from": "SSE",
    "rain_from_hour": 0,
-   "rain_to_hour": 7,
+   "rain_to_hour": 8,
    "peak_hour": 1,
    "cond": "Lluvia moderada",
    "state": "rain",
@@ -119,43 +119,38 @@
  ],
  "hourly": [
   {
-   "hour": "05",
-   "mm": 1.39,
-   "prob": 61
-  },
-  {
    "hour": "06",
    "mm": 0.66,
-   "prob": 53
+   "prob": 51
   },
   {
    "hour": "07",
-   "mm": 0.84,
-   "prob": 43
+   "mm": 0.77,
+   "prob": 40
   },
   {
    "hour": "08",
-   "mm": 0.48,
-   "prob": 31
+   "mm": 0.37,
+   "prob": 30
   },
   {
    "hour": "09",
-   "mm": 0.33,
+   "mm": 0.26,
    "prob": 20
   },
   {
    "hour": "10",
-   "mm": 0.16,
+   "mm": 0.18,
    "prob": 21
   },
   {
    "hour": "11",
-   "mm": 0.09,
+   "mm": 0.13,
    "prob": 22
   },
   {
    "hour": "12",
-   "mm": 0.09,
+   "mm": 0.11,
    "prob": 20
   },
   {
@@ -165,8 +160,8 @@
   },
   {
    "hour": "14",
-   "mm": 0.04,
-   "prob": 13
+   "mm": 0.02,
+   "prob": 11
   },
   {
    "hour": "15",
@@ -175,8 +170,8 @@
   },
   {
    "hour": "16",
-   "mm": 0.05,
-   "prob": 8
+   "mm": 0.02,
+   "prob": 9
   },
   {
    "hour": "17",
@@ -190,63 +185,61 @@
   },
   {
    "hour": "19",
-   "mm": 0.03,
-   "prob": 3
+   "mm": 0.02,
+   "prob": 2
   },
   {
    "hour": "20",
-   "mm": 0.07,
+   "mm": 0.03,
    "prob": 4
   },
   {
    "hour": "21",
-   "mm": 0.12,
-   "prob": 7
+   "mm": 0.07,
+   "prob": 5
   },
   {
    "hour": "22",
-   "mm": 0.42,
+   "mm": 0.4,
    "prob": 12
   },
   {
    "hour": "23",
-   "mm": 0.48,
-   "prob": 19
+   "mm": 0.52,
+   "prob": 20
   },
   {
    "hour": "00",
-   "mm": 0.45,
-   "prob": 26
+   "mm": 0.43,
+   "prob": 24
   },
   {
    "hour": "01",
-   "mm": 0.37,
-   "prob": 28
+   "mm": 0.3,
+   "prob": 26
   },
   {
    "hour": "02",
-   "mm": 0.3,
+   "mm": 0.31,
    "prob": 28
   },
   {
    "hour": "03",
-   "mm": 0.26,
-   "prob": 26
+   "mm": 0.38,
+   "prob": 28
   },
   {
    "hour": "04",
-   "mm": 1.59,
-   "prob": 27
+   "mm": 1.76,
+   "prob": 30
+  },
+  {
+   "hour": "05",
+   "mm": 0.67,
+   "prob": 26
   }
  ],
  "wind_hours": [
-  {
-   "hour": "05",
-   "wind_kmh": 13,
-   "gust_kmh": 28,
-   "wind_dir_deg": 150,
-   "wind_from": "SSE"
-  },
   {
    "hour": "06",
    "wind_kmh": 12,
@@ -407,6 +400,13 @@
    "gust_kmh": 53,
    "wind_dir_deg": 136,
    "wind_from": "SE"
+  },
+  {
+   "hour": "05",
+   "wind_kmh": 14,
+   "gust_kmh": 40,
+   "wind_dir_deg": 150,
+   "wind_from": "SSE"
   }
  ],
  "neighbors": [
@@ -415,10 +415,10 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 7,
-   "wind_dir_deg": 160,
-   "wind_from": "SSE",
-   "precip_mm": 0.0,
+   "wind_kmh": 8,
+   "wind_dir_deg": 187,
+   "wind_from": "S",
+   "precip_mm": 0,
    "eta_min": null
   },
   {
@@ -426,10 +426,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 169,
+   "wind_kmh": 8,
+   "wind_dir_deg": 177,
    "wind_from": "S",
-   "precip_mm": 0.0,
+   "precip_mm": 0,
    "eta_min": null
   },
   {
@@ -437,10 +437,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 5,
-   "wind_dir_deg": 134,
+   "wind_kmh": 8,
+   "wind_dir_deg": 145,
    "wind_from": "SE",
-   "precip_mm": 0.1,
+   "precip_mm": 0,
    "eta_min": null
   }
  ],
@@ -527,6 +527,12 @@
  "alerts": {
   "recent": [
    {
+    "time": "06:08",
+    "sent_at": "2026-12-22T09:08:17Z",
+    "title": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado",
+    "body": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado\nCorrección: a las 00:08 avisamos 10,7 mm hasta las 10 h.\nAhora se esperan 2,1 mm hasta las 10 h."
+   },
+   {
     "time": "02:08",
     "sent_at": "2026-12-22T05:08:23Z",
     "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
@@ -549,24 +555,18 @@
     "sent_at": "2026-12-22T01:38:12Z",
     "title": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado",
     "body": "🌧️ Miramar de Ansenuza: viene más lluvia de lo avisado\nAhora se esperan 13,6 mm hasta mañana a las 09 h (antes 5,2 mm).\nConfianza baja: los modelos no coinciden (entre 0,6 y 28,7 mm). Puede llover bastante menos.\nLo más intenso de 00 h a 04 h: cae de forma débil (hasta 2,5 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▄ 1,3\n23 h  ▄ 1,4\n00 h  ▇ 2,5\n01 h  ▆ 2,0\n02 h  █ 2,5\n03 h  ▆ 2,0\n04 h  ▂ 0,5\n05 h  ▂ 0,5\n06 h  ▂ 0,5\n07 h  ▁ 0,3\n08 h  ▁ 0,2\n\nProbabilidad de lluvia: 93 %"
-   },
-   {
-    "time": "16:08",
-    "sent_at": "2026-12-21T19:08:20Z",
-    "title": "🌧️ Miramar de Ansenuza: llueve desde las 22 h",
-    "body": "🌧️ Miramar de Ansenuza: llueve desde las 22 h\nHasta mañana a las 04 h aprox. Total esperado: 5,2 mm.\nConfianza baja: los modelos no coinciden (entre 0,4 y 13,5 mm). Puede llover bastante menos.\nLo más intenso de 00 h a 04 h: cae de forma débil (hasta 1,3 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▃ 0,5\n23 h  ▅ 0,8\n00 h  █ 1,3\n01 h  ▅ 0,8\n02 h  ▆ 1,0\n03 h  ▅ 0,8\n\nProbabilidad de lluvia: 86 %"
    }
   ],
-  "event_open": true
+  "event_open": false
  },
  "pipeline": {
-  "last_run_local": "05:38",
-  "ok_24h": 2000,
+  "last_run_local": "06:08",
+  "ok_24h": 2013,
   "total_24h": 2117
  },
  "track": {
   "days_running": 29,
-  "alerts_sent": 75,
+  "alerts_sent": 76,
   "best_model": "ICON",
   "best_mae": 1.93
  },
@@ -3518,8 +3518,8 @@
     "level_m": 2.42,
     "time_local": "22/12 03:00",
     "stale": false,
-    "delta_24h_cm": -6,
-    "delta_7d_cm": -43,
+    "delta_24h_cm": -7,
+    "delta_7d_cm": -44,
     "trend": "baja"
    },
    {
@@ -3616,9 +3616,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.2,
-    "since_local": "22/11 05:40",
+    "since_local": "22/11 06:10",
     "partial_30d": false,
-    "time_local": "22/12 05:20"
+    "time_local": "22/12 05:50"
    },
    {
     "code": 220274,
@@ -3628,9 +3628,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 47.6,
-    "since_local": "22/11 05:40",
+    "since_local": "22/11 06:10",
     "partial_30d": false,
-    "time_local": "22/12 05:20"
+    "time_local": "22/12 06:00"
    },
    {
     "code": 10802,
@@ -3649,12 +3649,12 @@
     "name": "Miramar",
     "place": "Mar de Ansenuza",
     "available": true,
-    "mm_24h": 15.4,
-    "mm_7d": 17.2,
-    "mm_30d": 62.4,
-    "since_local": "22/11 05:40",
+    "mm_24h": 15.6,
+    "mm_7d": 17.4,
+    "mm_30d": 62.6,
+    "since_local": "22/11 06:10",
     "partial_30d": false,
-    "time_local": "22/12 05:20"
+    "time_local": "22/12 06:00"
    }
   ],
   "basin": {
@@ -3664,7 +3664,7 @@
      "name": "Ladera del Aconquija",
      "past_7d": 42.2,
      "past_30d": 350.6,
-     "next_7d": 74.3,
+     "next_7d": 91.1,
      "available": true,
      "daily": [
       {
@@ -3789,7 +3789,7 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 1.7
+       "mm": 1.0
       },
       {
        "date": "2026-12-23",
@@ -3797,19 +3797,19 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 30.2
+       "mm": 9.9
       },
       {
        "date": "2026-12-25",
-       "mm": 14.2
+       "mm": 22.9
       },
       {
        "date": "2026-12-26",
-       "mm": 28.2
+       "mm": 56.4
       },
       {
        "date": "2026-12-27",
-       "mm": 0.0
+       "mm": 0.9
       },
       {
        "date": "2026-12-28",
@@ -3826,7 +3826,7 @@
      "name": "San Miguel de Tucumán",
      "past_7d": 21.1,
      "past_30d": 201.3,
-     "next_7d": 75.9,
+     "next_7d": 55.1,
      "available": true,
      "daily": [
       {
@@ -3951,7 +3951,7 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.9
+       "mm": 0.2
       },
       {
        "date": "2026-12-23",
@@ -3959,19 +3959,19 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 6.6
+       "mm": 1.1
       },
       {
        "date": "2026-12-25",
-       "mm": 5.8
+       "mm": 11.3
       },
       {
        "date": "2026-12-26",
-       "mm": 62.6
+       "mm": 41.3
       },
       {
        "date": "2026-12-27",
-       "mm": 0.0
+       "mm": 1.2
       },
       {
        "date": "2026-12-28",
@@ -3988,7 +3988,7 @@
      "name": "Termas de Río Hondo",
      "past_7d": 8.1,
      "past_30d": 102.8,
-     "next_7d": 27.2,
+     "next_7d": 36.8,
      "available": true,
      "daily": [
       {
@@ -4113,7 +4113,7 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 1.2
+       "mm": 0.0
       },
       {
        "date": "2026-12-23",
@@ -4121,19 +4121,19 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 2.4
+       "mm": 0.1
       },
       {
        "date": "2026-12-25",
-       "mm": 5.3
+       "mm": 9.7
       },
       {
        "date": "2026-12-26",
-       "mm": 18.0
+       "mm": 26.1
       },
       {
        "date": "2026-12-27",
-       "mm": 0.3
+       "mm": 0.9
       },
       {
        "date": "2026-12-28",
@@ -4150,7 +4150,7 @@
      "name": "Santiago del Estero",
      "past_7d": 18.9,
      "past_30d": 69.5,
-     "next_7d": 16.9,
+     "next_7d": 31.9,
      "available": true,
      "daily": [
       {
@@ -4275,7 +4275,7 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.4
+       "mm": 0.0
       },
       {
        "date": "2026-12-23",
@@ -4283,19 +4283,19 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 3.9
+       "mm": 0.5
       },
       {
        "date": "2026-12-25",
-       "mm": 2.1
+       "mm": 6.3
       },
       {
        "date": "2026-12-26",
-       "mm": 10.5
+       "mm": 23.6
       },
       {
        "date": "2026-12-27",
-       "mm": 0.0
+       "mm": 1.5
       },
       {
        "date": "2026-12-28",
@@ -4311,11 +4311,11 @@
    "today": "2026-12-22",
    "avg_past_7d": 22.6,
    "avg_past_30d": 181.1,
-   "avg_next_7d": 48.6
+   "avg_next_7d": 53.7
   },
   "headline": {
    "title": "La laguna sube: 0,61 m",
-   "sub": "En la cuenca alta del río Dulce llovieron ~23 mm en 7 días y se esperan ~49 mm esta semana."
+   "sub": "En la cuenca alta del río Dulce llovieron ~23 mm en 7 días y se esperan ~54 mm esta semana."
   }
  },
  "radar": null,

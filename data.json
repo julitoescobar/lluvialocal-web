@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T02:08:47Z",
- "generated_local": "lun 21 dic · 23:08",
+ "generated_at": "2026-12-22T02:38:44Z",
+ "generated_local": "lun 21 dic · 23:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.0,
+  "precip_mm": 0.1,
   "raining": false,
-  "wind_kmh": 23,
-  "gust_kmh": 35,
+  "wind_kmh": 19,
+  "gust_kmh": 47,
   "temp_c": 25,
-  "wind_dir_deg": 106,
+  "wind_dir_deg": 103,
   "wind_from": "ESE"
  },
  "next12": {
@@ -415,10 +415,10 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 17,
-   "wind_dir_deg": 97,
+   "wind_kmh": 13,
+   "wind_dir_deg": 95,
    "wind_from": "E",
-   "precip_mm": 0.0,
+   "precip_mm": 0.3,
    "eta_min": null
   },
   {
@@ -426,10 +426,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 20,
-   "wind_dir_deg": 92,
+   "wind_kmh": 12,
+   "wind_dir_deg": 94,
    "wind_from": "E",
-   "precip_mm": 0.0,
+   "precip_mm": 0.3,
    "eta_min": null
   },
   {
@@ -438,10 +438,10 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 17,
-   "wind_dir_deg": 107,
-   "wind_from": "ESE",
-   "precip_mm": 0,
-   "eta_min": null
+   "wind_dir_deg": 100,
+   "wind_from": "E",
+   "precip_mm": 0.3,
+   "eta_min": 102
   }
  ],
  "weights": [
@@ -548,8 +548,8 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "23:08",
-  "ok_24h": 1805,
+  "last_run_local": "23:38",
+  "ok_24h": 1818,
   "total_24h": 2108
  },
  "track": {
@@ -3506,10 +3506,10 @@
     "name": "Simoca",
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
-    "level_m": 2.43,
-    "time_local": "21/12 22:00",
+    "level_m": 2.42,
+    "time_local": "21/12 23:00",
     "stale": false,
-    "delta_24h_cm": -9,
+    "delta_24h_cm": -10,
     "delta_7d_cm": -16,
     "trend": "baja"
    },
@@ -3519,7 +3519,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "21/12 22:00",
+    "time_local": "21/12 23:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 38,
@@ -3605,11 +3605,11 @@
     "place": "Tucumán",
     "available": true,
     "mm_24h": 0.2,
-    "mm_7d": 2.0,
+    "mm_7d": 1.8,
     "mm_30d": 38.2,
-    "since_local": "21/11 23:10",
+    "since_local": "21/11 23:40",
     "partial_30d": false,
-    "time_local": "21/12 22:50"
+    "time_local": "21/12 23:20"
    },
    {
     "code": 220274,
@@ -3619,9 +3619,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 47.6,
-    "since_local": "21/11 23:10",
+    "since_local": "21/11 23:40",
     "partial_30d": false,
-    "time_local": "21/12 23:00"
+    "time_local": "21/12 23:20"
    },
    {
     "code": 10802,
@@ -3633,7 +3633,7 @@
     "mm_30d": 18.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "21/12 22:00"
+    "time_local": "21/12 23:00"
    },
    {
     "code": 220231,
@@ -3643,9 +3643,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.8,
     "mm_30d": 47.0,
-    "since_local": "21/11 23:10",
+    "since_local": "21/11 23:40",
     "partial_30d": false,
-    "time_local": "21/12 23:00"
+    "time_local": "21/12 23:20"
    }
   ],
   "basin": {
@@ -3655,7 +3655,7 @@
      "name": "Ladera del Aconquija",
      "past_7d": 99.4,
      "past_30d": 372.2,
-     "next_7d": 119.8,
+     "next_7d": 74.6,
      "available": true,
      "daily": [
       {
@@ -3784,23 +3784,23 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.0
+       "mm": 1.7
       },
       {
        "date": "2026-12-23",
-       "mm": 0.1
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 42.1
+       "mm": 30.2
       },
       {
        "date": "2026-12-25",
-       "mm": 10.7
+       "mm": 14.2
       },
       {
        "date": "2026-12-26",
-       "mm": 66.6
+       "mm": 28.2
       },
       {
        "date": "2026-12-27",
@@ -3817,7 +3817,7 @@
      "name": "San Miguel de Tucumán",
      "past_7d": 57.1,
      "past_30d": 219.7,
-     "next_7d": 114.9,
+     "next_7d": 75.9,
      "available": true,
      "daily": [
       {
@@ -3946,23 +3946,23 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.2
+       "mm": 0.9
       },
       {
        "date": "2026-12-23",
-       "mm": 0.1
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 7.4
+       "mm": 6.6
       },
       {
        "date": "2026-12-25",
-       "mm": 6.4
+       "mm": 5.8
       },
       {
        "date": "2026-12-26",
-       "mm": 100.8
+       "mm": 62.6
       },
       {
        "date": "2026-12-27",
@@ -3979,7 +3979,7 @@
      "name": "Termas de Río Hondo",
      "past_7d": 19.9,
      "past_30d": 102.9,
-     "next_7d": 34.0,
+     "next_7d": 27.2,
      "available": true,
      "daily": [
       {
@@ -4108,7 +4108,7 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.0
+       "mm": 1.2
       },
       {
        "date": "2026-12-23",
@@ -4116,19 +4116,19 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 5.7
+       "mm": 2.4
       },
       {
        "date": "2026-12-25",
-       "mm": 4.3
+       "mm": 5.3
       },
       {
        "date": "2026-12-26",
-       "mm": 24.0
+       "mm": 18.0
       },
       {
        "date": "2026-12-27",
-       "mm": 0.0
+       "mm": 0.3
       },
       {
        "date": "2026-12-28",
@@ -4141,7 +4141,7 @@
      "name": "Santiago del Estero",
      "past_7d": 21.6,
      "past_30d": 69.5,
-     "next_7d": 29.5,
+     "next_7d": 16.9,
      "available": true,
      "daily": [
       {
@@ -4270,7 +4270,7 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.0
+       "mm": 0.4
       },
       {
        "date": "2026-12-23",
@@ -4278,15 +4278,15 @@
       },
       {
        "date": "2026-12-24",
-       "mm": 1.7
+       "mm": 3.9
       },
       {
        "date": "2026-12-25",
-       "mm": 3.2
+       "mm": 2.1
       },
       {
        "date": "2026-12-26",
-       "mm": 24.6
+       "mm": 10.5
       },
       {
        "date": "2026-12-27",
@@ -4302,11 +4302,11 @@
    "today": "2026-12-21",
    "avg_past_7d": 49.5,
    "avg_past_30d": 191.1,
-   "avg_next_7d": 74.5
+   "avg_next_7d": 48.6
   },
   "headline": {
    "title": "La laguna sube: 0,68 m",
-   "sub": "En la cuenca alta del río Dulce llovieron ~50 mm en 7 días y se esperan ~74 mm esta semana."
+   "sub": "En la cuenca alta del río Dulce llovieron ~50 mm en 7 días y se esperan ~49 mm esta semana."
   }
  },
  "radar": null,

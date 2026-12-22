@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T21:38:13Z",
- "generated_local": "mar 22 dic · 18:38",
+ "generated_at": "2026-12-22T22:09:03Z",
+ "generated_local": "mar 22 dic · 19:09",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,11 +8,11 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 4,
-  "gust_kmh": 13,
-  "temp_c": 31,
-  "wind_dir_deg": 178,
-  "wind_from": "S"
+  "wind_kmh": 2,
+  "gust_kmh": 15,
+  "temp_c": 30,
+  "wind_dir_deg": 210,
+  "wind_from": "SSW"
  },
  "next12": {
   "total_mm": 3.9,
@@ -37,20 +37,20 @@
    "label": "Hoy",
    "short": "Hoy",
    "tmin": 29,
-   "tmax": 33,
+   "tmax": 32,
    "date": "22 dic",
    "mm": 1.0,
    "prob": 17,
    "gust": 41,
    "wind_kmh": 13,
-   "wind_dir_deg": 91,
+   "wind_dir_deg": 99,
    "wind_from": "E",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
-   "peak_hour": 23,
-   "cond": "Lluvia débil",
-   "state": "rain",
-   "status": "Lluvia · pico 23 h",
+   "peak_hour": null,
+   "cond": "Lluvia posible",
+   "state": "maybe",
+   "status": "Posible",
    "partial": true
   },
   {
@@ -118,11 +118,6 @@
   }
  ],
  "hourly": [
-  {
-   "hour": "18",
-   "mm": 0.02,
-   "prob": 3
-  },
   {
    "hour": "19",
    "mm": 0.03,
@@ -237,16 +232,14 @@
    "hour": "17",
    "mm": 0.01,
    "prob": 1
+  },
+  {
+   "hour": "18",
+   "mm": 0.01,
+   "prob": 1
   }
  ],
  "wind_hours": [
-  {
-   "hour": "18",
-   "wind_kmh": 14,
-   "gust_kmh": 35,
-   "wind_dir_deg": 56,
-   "wind_from": "NE"
-  },
   {
    "hour": "19",
    "wind_kmh": 13,
@@ -407,6 +400,13 @@
    "gust_kmh": 35,
    "wind_dir_deg": 173,
    "wind_from": "S"
+  },
+  {
+   "hour": "18",
+   "wind_kmh": 17,
+   "gust_kmh": 35,
+   "wind_dir_deg": 169,
+   "wind_from": "S"
   }
  ],
  "neighbors": [
@@ -415,9 +415,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 4,
-   "wind_dir_deg": 273,
-   "wind_from": "O",
+   "wind_kmh": 5,
+   "wind_dir_deg": 250,
+   "wind_from": "OSO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -426,9 +426,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 2,
-   "wind_dir_deg": 322,
-   "wind_from": "NO",
+   "wind_kmh": 3,
+   "wind_dir_deg": 237,
+   "wind_from": "OSO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -438,8 +438,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 2,
-   "wind_dir_deg": 13,
-   "wind_from": "NNE",
+   "wind_dir_deg": 191,
+   "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -560,8 +560,8 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "18:38",
-  "ok_24h": 2010,
+  "last_run_local": "19:09",
+  "ok_24h": 2009,
   "total_24h": 2028
  },
  "track": {
@@ -635,7 +635,7 @@
    "time_local": "22/12 18:00",
    "stale": false,
    "delta_7d_cm": 6,
-   "delta_30d_cm": 21,
+   "delta_30d_cm": 20,
    "trend": "sube",
    "daily": [
     {
@@ -3519,7 +3519,7 @@
     "time_local": "22/12 08:00",
     "stale": false,
     "delta_24h_cm": -6,
-    "delta_7d_cm": -86,
+    "delta_7d_cm": -83,
     "trend": "baja"
    },
    {
@@ -3554,8 +3554,8 @@
     "level_m": 2.72,
     "time_local": "22/12 16:00",
     "stale": false,
-    "delta_24h_cm": -2,
-    "delta_7d_cm": 48,
+    "delta_24h_cm": -1,
+    "delta_7d_cm": 46,
     "trend": "sube"
    },
    {
@@ -3567,7 +3567,7 @@
     "time_local": "22/12 16:00",
     "stale": false,
     "delta_24h_cm": 2,
-    "delta_7d_cm": 58,
+    "delta_7d_cm": 57,
     "trend": "sube"
    },
    {
@@ -3587,10 +3587,10 @@
     "name": "Paso de la Cina",
     "place": "Río Dulce · última antes de la laguna",
     "available": true,
-    "level_m": 7.61,
-    "time_local": "22/12 04:00",
+    "level_m": 7.6,
+    "time_local": "22/12 08:00",
     "stale": false,
-    "delta_24h_cm": 2,
+    "delta_24h_cm": 1,
     "delta_7d_cm": 0,
     "trend": "estable"
    }
@@ -3616,9 +3616,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.6,
     "mm_30d": 38.2,
-    "since_local": "22/11 18:40",
+    "since_local": "22/11 19:10",
     "partial_30d": false,
-    "time_local": "22/12 18:20"
+    "time_local": "22/12 18:50"
    },
    {
     "code": 220274,
@@ -3628,9 +3628,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.2,
-    "since_local": "22/11 18:40",
+    "since_local": "22/11 19:10",
     "partial_30d": false,
-    "time_local": "22/12 18:30"
+    "time_local": "22/12 18:50"
    },
    {
     "code": 10802,
@@ -3652,9 +3652,9 @@
     "mm_24h": 22.6,
     "mm_7d": 24.4,
     "mm_30d": 64.2,
-    "since_local": "22/11 18:40",
+    "since_local": "22/11 19:10",
     "partial_30d": false,
-    "time_local": "22/12 18:30"
+    "time_local": "22/12 19:00"
    }
   ],
   "basin": {

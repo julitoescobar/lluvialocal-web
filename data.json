@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-22T06:08:10Z",
- "generated_local": "mar 22 dic · 03:08",
+ "generated_at": "2026-12-22T06:38:25Z",
+ "generated_local": "mar 22 dic · 03:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 5.9,
+  "precip_mm": 1.2,
   "raining": true,
   "wind_kmh": 16,
-  "gust_kmh": 27,
+  "gust_kmh": 29,
   "temp_c": 23,
-  "wind_dir_deg": 169,
-  "wind_from": "S"
+  "wind_dir_deg": 146,
+  "wind_from": "SE"
  },
  "next12": {
   "total_mm": 7.8,
@@ -28,7 +28,7 @@
   "title": "Está lloviendo",
   "sub": "Sigue hasta las 10 h aprox. Desde ahora caerían 7,8 mm más."
  },
- "scene": "storm",
+ "scene": "rain",
  "night": true,
  "ground": null,
  "days": [
@@ -416,10 +416,10 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 10,
-   "wind_dir_deg": 162,
+   "wind_dir_deg": 160,
    "wind_from": "SSE",
-   "precip_mm": 2.5,
-   "eta_min": 40
+   "precip_mm": 0.1,
+   "eta_min": null
   },
   {
    "name": "Marull",
@@ -427,9 +427,9 @@
    "distance_km": 16.8,
    "direction": "OSO",
    "wind_kmh": 14,
-   "wind_dir_deg": 152,
+   "wind_dir_deg": 150,
    "wind_from": "SSE",
-   "precip_mm": 1.7,
+   "precip_mm": 0.1,
    "eta_min": null
   },
   {
@@ -437,11 +437,11 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 18,
-   "wind_dir_deg": 217,
-   "wind_from": "SO",
-   "precip_mm": 5.0,
-   "eta_min": null
+   "wind_kmh": 9,
+   "wind_dir_deg": 211,
+   "wind_from": "SSO",
+   "precip_mm": 2.5,
+   "eta_min": 125
   }
  ],
  "weights": [
@@ -560,8 +560,8 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "03:08",
-  "ok_24h": 1935,
+  "last_run_local": "03:38",
+  "ok_24h": 1948,
   "total_24h": 2117
  },
  "track": {
@@ -631,8 +631,8 @@
  "cuenca": {
   "lagoon": {
    "available": true,
-   "level_m": 0.64,
-   "time_local": "22/12 02:00",
+   "level_m": 0.66,
+   "time_local": "22/12 03:00",
    "stale": false,
    "delta_7d_cm": 8,
    "delta_30d_cm": 14,
@@ -3506,7 +3506,7 @@
     "m": 68.65,
     "n": 3,
     "spread_cm": 9,
-    "level_msnm_est": 69.29
+    "level_msnm_est": 69.31
    }
   },
   "river": [
@@ -3516,7 +3516,7 @@
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
     "level_m": 2.42,
-    "time_local": "22/12 01:00",
+    "time_local": "22/12 03:00",
     "stale": false,
     "delta_24h_cm": -6,
     "delta_7d_cm": -40,
@@ -3528,7 +3528,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "22/12 02:00",
+    "time_local": "22/12 03:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 38,
@@ -3616,9 +3616,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.2,
-    "since_local": "22/11 03:10",
+    "since_local": "22/11 03:40",
     "partial_30d": false,
-    "time_local": "22/12 02:50"
+    "time_local": "22/12 03:20"
    },
    {
     "code": 220274,
@@ -3628,9 +3628,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 47.6,
-    "since_local": "22/11 03:10",
+    "since_local": "22/11 03:40",
     "partial_30d": false,
-    "time_local": "22/12 02:50"
+    "time_local": "22/12 03:20"
    },
    {
     "code": 10802,
@@ -3642,19 +3642,19 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "22/12 02:00"
+    "time_local": "22/12 03:00"
    },
    {
     "code": 220231,
     "name": "Miramar",
     "place": "Mar de Ansenuza",
     "available": true,
-    "mm_24h": 11.4,
-    "mm_7d": 13.2,
-    "mm_30d": 58.4,
-    "since_local": "22/11 03:10",
+    "mm_24h": 13.6,
+    "mm_7d": 15.4,
+    "mm_30d": 60.6,
+    "since_local": "22/11 03:40",
     "partial_30d": false,
-    "time_local": "22/12 03:00"
+    "time_local": "22/12 03:20"
    }
   ],
   "basin": {
@@ -4314,7 +4314,7 @@
    "avg_next_7d": 48.6
   },
   "headline": {
-   "title": "La laguna sube: 0,64 m",
+   "title": "La laguna sube: 0,66 m",
    "sub": "En la cuenca alta del río Dulce llovieron ~23 mm en 7 días y se esperan ~49 mm esta semana."
   }
  },

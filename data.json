@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T03:38:34Z",
- "generated_local": "mar 22 dic · 00:38",
+ "generated_at": "2026-12-22T03:50:06Z",
+ "generated_local": "mar 22 dic · 00:50",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,11 +8,11 @@
  "now": {
   "precip_mm": 0.5,
   "raining": true,
-  "wind_kmh": 12,
-  "gust_kmh": 28,
+  "wind_kmh": 14,
+  "gust_kmh": 25,
   "temp_c": 24,
-  "wind_dir_deg": 149,
-  "wind_from": "SSE"
+  "wind_dir_deg": 170,
+  "wind_from": "S"
  },
  "next12": {
   "total_mm": 10.7,
@@ -415,19 +415,19 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 8,
-   "wind_dir_deg": 142,
-   "wind_from": "SE",
+   "wind_kmh": 9,
+   "wind_dir_deg": 159,
+   "wind_from": "SSE",
    "precip_mm": 0.5,
-   "eta_min": 53
+   "eta_min": 47
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 7,
-   "wind_dir_deg": 196,
+   "wind_kmh": 8,
+   "wind_dir_deg": 203,
    "wind_from": "SSO",
    "precip_mm": 0.1,
    "eta_min": null
@@ -438,8 +438,8 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 11,
-   "wind_dir_deg": 137,
-   "wind_from": "SE",
+   "wind_dir_deg": 169,
+   "wind_from": "S",
    "precip_mm": 0.0,
    "eta_min": null
   }
@@ -560,9 +560,9 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "00:38",
-  "ok_24h": 1844,
-  "total_24h": 2108
+  "last_run_local": "00:50",
+  "ok_24h": 1882,
+  "total_24h": 2146
  },
  "track": {
   "days_running": 29,
@@ -3616,7 +3616,7 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.2,
-    "since_local": "22/11 00:40",
+    "since_local": "22/11 01:00",
     "partial_30d": false,
     "time_local": "22/12 00:30"
    },
@@ -3628,9 +3628,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 47.6,
-    "since_local": "22/11 00:40",
+    "since_local": "22/11 01:00",
     "partial_30d": false,
-    "time_local": "22/12 00:30"
+    "time_local": "22/12 00:40"
    },
    {
     "code": 10802,
@@ -3652,9 +3652,9 @@
     "mm_24h": 8.0,
     "mm_7d": 9.8,
     "mm_30d": 55.0,
-    "since_local": "22/11 00:40",
+    "since_local": "22/11 01:00",
     "partial_30d": false,
-    "time_local": "22/12 00:30"
+    "time_local": "22/12 00:40"
    }
   ],
   "basin": {

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T00:21:39Z",
- "generated_local": "mar 22 dic · 21:21",
+ "generated_at": "2026-12-23T00:38:13Z",
+ "generated_local": "mar 22 dic · 21:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,14 +8,14 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 12,
+  "wind_kmh": 10,
   "gust_kmh": 20,
   "temp_c": 28,
-  "wind_dir_deg": 169,
-  "wind_from": "S"
+  "wind_dir_deg": 165,
+  "wind_from": "SSE"
  },
  "next12": {
-  "total_mm": 9.5,
+  "total_mm": 9.6,
   "prob": 80,
   "spread": [
    0.0,
@@ -26,7 +26,7 @@
  },
  "headline": {
   "title": "Llueve desde las 22 h",
-  "sub": "Hasta mañana a las 06 h aprox. Total esperado: 9,5 mm."
+  "sub": "Hasta mañana a las 06 h aprox. Total esperado: 9,6 mm."
  },
  "scene": "soon",
  "night": true,
@@ -43,7 +43,7 @@
    "prob": 24,
    "gust": 35,
    "wind_kmh": 15,
-   "wind_dir_deg": 127,
+   "wind_dir_deg": 126,
    "wind_from": "SE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -65,7 +65,7 @@
    "gust": 53,
    "wind_kmh": 14,
    "wind_dir_deg": 124,
-   "wind_from": "SE",
+   "wind_from": "ESE",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
    "peak_hour": 0,
@@ -81,7 +81,7 @@
    "tmin": 24,
    "tmax": 31,
    "date": "24 dic",
-   "mm": 21.4,
+   "mm": 21.5,
    "prob": 86,
    "gust": 53,
    "wind_kmh": 19,
@@ -102,11 +102,11 @@
    "tmin": 23,
    "tmax": 33,
    "date": "25 dic",
-   "mm": 11.4,
+   "mm": 11.5,
    "prob": 78,
    "gust": 66,
-   "wind_kmh": 10,
-   "wind_dir_deg": 168,
+   "wind_kmh": 11,
+   "wind_dir_deg": 166,
    "wind_from": "SSE",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
@@ -120,42 +120,42 @@
  "hourly": [
   {
    "hour": "21",
-   "mm": 0.12,
+   "mm": 0.13,
    "prob": 8
   },
   {
    "hour": "22",
-   "mm": 0.34,
-   "prob": 15
+   "mm": 0.36,
+   "prob": 16
   },
   {
    "hour": "23",
-   "mm": 1.1,
+   "mm": 1.12,
    "prob": 24
   },
   {
    "hour": "00",
-   "mm": 5.37,
+   "mm": 5.32,
    "prob": 32
   },
   {
    "hour": "01",
-   "mm": 0.75,
+   "mm": 0.77,
    "prob": 34
   },
   {
    "hour": "02",
-   "mm": 0.77,
+   "mm": 0.78,
    "prob": 33
   },
   {
    "hour": "03",
-   "mm": 0.72,
+   "mm": 0.73,
    "prob": 31
   },
   {
    "hour": "04",
-   "mm": 0.26,
+   "mm": 0.27,
    "prob": 26
   },
   {
@@ -236,7 +236,7 @@
   {
    "hour": "20",
    "mm": 0.07,
-   "prob": 5
+   "prob": 6
   }
  ],
  "wind_hours": [
@@ -415,8 +415,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 7,
-   "wind_dir_deg": 163,
+   "wind_kmh": 6,
+   "wind_dir_deg": 153,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -426,8 +426,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 183,
+   "wind_kmh": 7,
+   "wind_dir_deg": 180,
    "wind_from": "S",
    "precip_mm": 0,
    "eta_min": null
@@ -437,8 +437,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 8,
-   "wind_dir_deg": 154,
+   "wind_kmh": 7,
+   "wind_dir_deg": 148,
    "wind_from": "SSE",
    "precip_mm": 0,
    "eta_min": null
@@ -447,23 +447,23 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 31.3,
-   "mae": 1.93
+   "pct": 30.8,
+   "mae": 1.85
   },
   {
    "model": "GFS",
-   "pct": 27.6,
-   "mae": 2.25
+   "pct": 27.2,
+   "mae": 2.17
   },
   {
    "model": "ECMWF",
-   "pct": 23.7,
-   "mae": 2.71
+   "pct": 23.4,
+   "mae": 2.6
   },
   {
    "model": "WEATHERNEXT3",
-   "pct": 17.4,
-   "mae": 3.87
+   "pct": 18.7,
+   "mae": 3.38
   }
  ],
  "shadow": [],
@@ -560,17 +560,24 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "21:21",
+  "last_run_local": "21:38",
   "ok_24h": 2004,
-  "total_24h": 2028
+  "total_24h": 2029
  },
  "track": {
   "days_running": 30,
   "alerts_sent": 77,
   "best_model": "ICON",
-  "best_mae": 1.93
+  "best_mae": 1.85
  },
  "verify_daily": [
+  {
+   "date": "2026-12-16",
+   "fc_mm": 0.0,
+   "obs_mm": 0.0,
+   "obs_source": "era5",
+   "err_mm": 0.0
+  },
   {
    "date": "2026-12-15",
    "fc_mm": 0.0,
@@ -3516,7 +3523,7 @@
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
     "level_m": 2.39,
-    "time_local": "22/12 19:00",
+    "time_local": "22/12 21:00",
     "stale": false,
     "delta_24h_cm": -6,
     "delta_7d_cm": -82,
@@ -3563,8 +3570,8 @@
     "name": "Villa San Martín",
     "place": "Río Dulce · Loreto",
     "available": true,
-    "level_m": 3.59,
-    "time_local": "22/12 16:00",
+    "level_m": 3.6,
+    "time_local": "22/12 20:00",
     "stale": false,
     "delta_24h_cm": 2,
     "delta_7d_cm": 58,
@@ -3616,9 +3623,9 @@
     "mm_24h": 0.0,
     "mm_7d": 1.6,
     "mm_30d": 38.2,
-    "since_local": "22/11 21:30",
+    "since_local": "22/11 21:40",
     "partial_30d": false,
-    "time_local": "22/12 21:10"
+    "time_local": "22/12 21:20"
    },
    {
     "code": 220274,
@@ -3628,9 +3635,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "22/11 21:30",
+    "since_local": "22/11 21:40",
     "partial_30d": false,
-    "time_local": "22/12 21:10"
+    "time_local": "22/12 21:30"
    },
    {
     "code": 10802,
@@ -3652,9 +3659,9 @@
     "mm_24h": 22.6,
     "mm_7d": 24.4,
     "mm_30d": 64.2,
-    "since_local": "22/11 21:30",
+    "since_local": "22/11 21:40",
     "partial_30d": false,
-    "time_local": "22/12 21:10"
+    "time_local": "22/12 21:30"
    }
   ],
   "basin": {

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T15:08:25Z",
- "generated_local": "mié 23 dic · 12:08",
+ "generated_at": "2026-12-23T15:38:15Z",
+ "generated_local": "mié 23 dic · 12:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,25 +8,25 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 13,
-  "gust_kmh": 31,
+  "wind_kmh": 11,
+  "gust_kmh": 29,
   "temp_c": 29,
-  "wind_dir_deg": 48,
+  "wind_dir_deg": 37,
   "wind_from": "NE"
  },
  "next12": {
-  "total_mm": 3.8,
-  "prob": 68,
+  "total_mm": 3.9,
+  "prob": 67,
   "spread": [
    0.0,
    1.5,
-   3.9,
+   4.4,
    11.1
   ]
  },
  "headline": {
   "title": "Llueve desde las 22 h",
-  "sub": "Hasta mañana a las 00 h aprox. Total esperado: 3,8 mm."
+  "sub": "Hasta mañana a las 00 h aprox. Total esperado: 3,9 mm."
  },
  "scene": "soon",
  "night": false,
@@ -39,11 +39,11 @@
    "tmin": 28,
    "tmax": 36,
    "date": "23 dic",
-   "mm": 3.9,
-   "prob": 45,
+   "mm": 4.1,
+   "prob": 44,
    "gust": 48,
    "wind_kmh": 14,
-   "wind_dir_deg": 153,
+   "wind_dir_deg": 158,
    "wind_from": "SSE",
    "rain_from_hour": 22,
    "rain_to_hour": 23,
@@ -60,7 +60,7 @@
    "tmin": 23,
    "tmax": 30,
    "date": "24 dic",
-   "mm": 26.5,
+   "mm": 26.1,
    "prob": 85,
    "gust": 53,
    "wind_kmh": 18,
@@ -81,11 +81,11 @@
    "tmin": 23,
    "tmax": 32,
    "date": "25 dic",
-   "mm": 8.6,
-   "prob": 77,
+   "mm": 8.4,
+   "prob": 78,
    "gust": 64,
-   "wind_kmh": 12,
-   "wind_dir_deg": 130,
+   "wind_kmh": 11,
+   "wind_dir_deg": 129,
    "wind_from": "SE",
    "rain_from_hour": 0,
    "rain_to_hour": 23,
@@ -102,11 +102,11 @@
    "tmin": 20,
    "tmax": 29,
    "date": "26 dic",
-   "mm": 1.4,
-   "prob": 43,
+   "mm": 2.1,
+   "prob": 48,
    "gust": 79,
-   "wind_kmh": 22,
-   "wind_dir_deg": 185,
+   "wind_kmh": 21,
+   "wind_dir_deg": 184,
    "wind_from": "S",
    "rain_from_hour": 0,
    "rain_to_hour": 2,
@@ -120,8 +120,8 @@
  "hourly": [
   {
    "hour": "12",
-   "mm": 0.05,
-   "prob": 12
+   "mm": 0.03,
+   "prob": 11
   },
   {
    "hour": "13",
@@ -131,7 +131,7 @@
   {
    "hour": "14",
    "mm": 0.0,
-   "prob": 7
+   "prob": 6
   },
   {
    "hour": "15",
@@ -155,88 +155,88 @@
   },
   {
    "hour": "19",
-   "mm": 0.0,
+   "mm": 0.02,
    "prob": 1
   },
   {
    "hour": "20",
-   "mm": 0.02,
+   "mm": 0.04,
    "prob": 3
   },
   {
    "hour": "21",
-   "mm": 0.04,
-   "prob": 10
+   "mm": 0.13,
+   "prob": 11
   },
   {
    "hour": "22",
-   "mm": 1.56,
+   "mm": 1.68,
    "prob": 26
   },
   {
    "hour": "23",
-   "mm": 2.22,
-   "prob": 45
+   "mm": 2.2,
+   "prob": 44
   },
   {
    "hour": "00",
-   "mm": 4.01,
+   "mm": 3.88,
    "prob": 62
   },
   {
    "hour": "01",
-   "mm": 3.02,
-   "prob": 74
+   "mm": 2.84,
+   "prob": 73
   },
   {
    "hour": "02",
-   "mm": 3.81,
-   "prob": 71
+   "mm": 3.66,
+   "prob": 69
   },
   {
    "hour": "03",
-   "mm": 6.91,
-   "prob": 66
+   "mm": 6.87,
+   "prob": 62
   },
   {
    "hour": "04",
-   "mm": 0.78,
-   "prob": 67
+   "mm": 0.82,
+   "prob": 65
   },
   {
    "hour": "05",
    "mm": 0.44,
-   "prob": 65
+   "prob": 63
   },
   {
    "hour": "06",
-   "mm": 0.31,
-   "prob": 61
+   "mm": 0.37,
+   "prob": 59
   },
   {
    "hour": "07",
-   "mm": 1.68,
-   "prob": 58
+   "mm": 1.81,
+   "prob": 60
   },
   {
    "hour": "08",
-   "mm": 1.35,
-   "prob": 55
+   "mm": 1.45,
+   "prob": 58
   },
   {
    "hour": "09",
-   "mm": 0.5,
-   "prob": 48
+   "mm": 0.53,
+   "prob": 49
   },
   {
    "hour": "10",
-   "mm": 0.61,
-   "prob": 45
+   "mm": 0.6,
+   "prob": 44
   },
   {
    "hour": "11",
    "mm": 0.58,
-   "prob": 40
+   "prob": 38
   }
  ],
  "wind_hours": [
@@ -416,7 +416,7 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 14,
-   "wind_dir_deg": 32,
+   "wind_dir_deg": 24,
    "wind_from": "NNE",
    "precip_mm": 0.0,
    "eta_min": null
@@ -426,10 +426,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 16,
-   "wind_dir_deg": 30,
+   "wind_kmh": 15,
+   "wind_dir_deg": 27,
    "wind_from": "NNE",
-   "precip_mm": 0.0,
+   "precip_mm": 0,
    "eta_min": null
   },
   {
@@ -438,7 +438,7 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 10,
-   "wind_dir_deg": 54,
+   "wind_dir_deg": 35,
    "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
@@ -560,9 +560,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "12:08",
+  "last_run_local": "12:38",
   "ok_24h": 1972,
-  "total_24h": 2029
+  "total_24h": 2028
  },
  "track": {
   "days_running": 31,
@@ -632,7 +632,7 @@
   "lagoon": {
    "available": true,
    "level_m": 0.69,
-   "time_local": "23/12 11:00",
+   "time_local": "23/12 12:00",
    "stale": false,
    "delta_7d_cm": 6,
    "delta_30d_cm": 17,
@@ -892,7 +892,7 @@
     },
     {
      "date": "2026-12-23",
-     "m": 0.715
+     "m": 0.71
     }
    ]
   },
@@ -3532,7 +3532,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.69,
-    "time_local": "23/12 11:00",
+    "time_local": "23/12 12:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 17,
@@ -3620,9 +3620,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.6,
     "mm_30d": 36.2,
-    "since_local": "23/11 12:10",
+    "since_local": "23/11 12:40",
     "partial_30d": false,
-    "time_local": "23/12 11:40"
+    "time_local": "23/12 12:10"
    },
    {
     "code": 220274,
@@ -3632,9 +3632,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 12:10",
+    "since_local": "23/11 12:40",
     "partial_30d": false,
-    "time_local": "23/12 11:40"
+    "time_local": "23/12 12:10"
    },
    {
     "code": 10802,
@@ -3646,7 +3646,7 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "23/12 11:00"
+    "time_local": "23/12 12:00"
    },
    {
     "code": 220231,
@@ -3656,9 +3656,9 @@
     "mm_24h": 0.4,
     "mm_7d": 24.6,
     "mm_30d": 61.6,
-    "since_local": "23/11 12:10",
+    "since_local": "23/11 12:40",
     "partial_30d": false,
-    "time_local": "23/12 11:40"
+    "time_local": "23/12 12:10"
    }
   ],
   "basin": {

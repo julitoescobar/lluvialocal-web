@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:09:01Z",
- "generated_local": "mié 23 dic · 07:09",
+ "generated_at": "2026-12-23T10:38:06Z",
+ "generated_local": "mié 23 dic · 07:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,11 +8,11 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 14,
-  "gust_kmh": 24,
-  "temp_c": 26,
-  "wind_dir_deg": 52,
-  "wind_from": "NE"
+  "wind_kmh": 18,
+  "gust_kmh": 29,
+  "temp_c": 27,
+  "wind_dir_deg": 25,
+  "wind_from": "NNE"
  },
  "next12": {
   "total_mm": 0.0,
@@ -410,9 +410,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 81,
-   "wind_from": "E",
+   "wind_kmh": 10,
+   "wind_dir_deg": 41,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -421,9 +421,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 73,
-   "wind_from": "ENE",
+   "wind_kmh": 13,
+   "wind_dir_deg": 32,
+   "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -432,9 +432,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 15,
-   "wind_dir_deg": 63,
-   "wind_from": "ENE",
+   "wind_kmh": 12,
+   "wind_dir_deg": 53,
+   "wind_from": "NE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -555,9 +555,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "07:09",
+  "last_run_local": "07:38",
   "ok_24h": 1979,
-  "total_24h": 2028
+  "total_24h": 2029
  },
  "track": {
   "days_running": 30,
@@ -3515,7 +3515,7 @@
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
     "level_m": 2.38,
-    "time_local": "23/12 06:00",
+    "time_local": "23/12 07:00",
     "stale": false,
     "delta_24h_cm": -4,
     "delta_7d_cm": -68,
@@ -3527,7 +3527,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "23/12 06:00",
+    "time_local": "23/12 07:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 19,
@@ -3615,9 +3615,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.6,
     "mm_30d": 36.4,
-    "since_local": "23/11 07:10",
+    "since_local": "23/11 07:40",
     "partial_30d": false,
-    "time_local": "23/12 06:50"
+    "time_local": "23/12 07:20"
    },
    {
     "code": 220274,
@@ -3627,9 +3627,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 07:10",
+    "since_local": "23/11 07:40",
     "partial_30d": false,
-    "time_local": "23/12 07:00"
+    "time_local": "23/12 07:30"
    },
    {
     "code": 10802,
@@ -3641,7 +3641,7 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "23/12 06:00"
+    "time_local": "23/12 07:00"
    },
    {
     "code": 220231,
@@ -3650,10 +3650,10 @@
     "available": true,
     "mm_24h": 7.2,
     "mm_7d": 24.6,
-    "mm_30d": 64.4,
-    "since_local": "23/11 07:10",
+    "mm_30d": 63.8,
+    "since_local": "23/11 07:40",
     "partial_30d": false,
-    "time_local": "23/12 07:00"
+    "time_local": "23/12 07:30"
    }
   ],
   "basin": {

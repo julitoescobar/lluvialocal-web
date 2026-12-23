@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T04:08:19Z",
- "generated_local": "mié 23 dic · 01:08",
+ "generated_at": "2026-12-23T04:38:14Z",
+ "generated_local": "mié 23 dic · 01:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.5,
-  "raining": true,
-  "wind_kmh": 17,
-  "gust_kmh": 34,
+  "precip_mm": 0.1,
+  "raining": false,
+  "wind_kmh": 16,
+  "gust_kmh": 32,
   "temp_c": 24,
-  "wind_dir_deg": 115,
+  "wind_dir_deg": 106,
   "wind_from": "ESE"
  },
  "next12": {
@@ -25,10 +25,10 @@
   ]
  },
  "headline": {
-  "title": "Está lloviendo",
-  "sub": "Sigue hasta las 04 h aprox. Desde ahora caerían 1,7 mm más."
+  "title": "Llueve desde las 01 h",
+  "sub": "Hasta las 04 h aprox. Total esperado: 1,7 mm."
  },
- "scene": "rain",
+ "scene": "soon",
  "night": true,
  "ground": null,
  "days": [
@@ -416,9 +416,9 @@
    "distance_km": 10.9,
    "direction": "S",
    "wind_kmh": 12,
-   "wind_dir_deg": 130,
+   "wind_dir_deg": 131,
    "wind_from": "SE",
-   "precip_mm": 0.2,
+   "precip_mm": 0.0,
    "eta_min": null
   },
   {
@@ -426,10 +426,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 13,
-   "wind_dir_deg": 131,
+   "wind_kmh": 12,
+   "wind_dir_deg": 134,
    "wind_from": "SE",
-   "precip_mm": 0.2,
+   "precip_mm": 0.0,
    "eta_min": null
   },
   {
@@ -438,10 +438,10 @@
    "distance_km": 32.4,
    "direction": "E",
    "wind_kmh": 15,
-   "wind_dir_deg": 112,
+   "wind_dir_deg": 104,
    "wind_from": "ESE",
-   "precip_mm": 0.5,
-   "eta_min": 113
+   "precip_mm": 0.1,
+   "eta_min": null
   }
  ],
  "weights": [
@@ -527,6 +527,18 @@
  "alerts": {
   "recent": [
    {
+    "time": "01:38",
+    "sent_at": "2026-12-23T04:38:13Z",
+    "title": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado",
+    "body": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado\nCorrección: a las 20:08 avisamos 9,5 mm hasta las 06 h.\nAhora se esperan 1,7 mm hasta las 04 h."
+   },
+   {
+    "time": "01:38",
+    "sent_at": "2026-12-23T04:38:12Z",
+    "title": "🌤️ Dejó de llover en Balnearia",
+    "body": "🌤️ Dejó de llover en Balnearia\nLa lluvia que venía desde Balnearia se cortó."
+   },
+   {
     "time": "00:08",
     "sent_at": "2026-12-23T03:08:22Z",
     "title": "🧊 Riesgo de granizo alto en Miramar de Ansenuza",
@@ -543,30 +555,18 @@
     "sent_at": "2026-12-22T23:08:23Z",
     "title": "🌧️ Miramar de Ansenuza: llueve desde las 22 h",
     "body": "🌧️ Miramar de Ansenuza: llueve desde las 22 h\nHasta mañana a las 06 h aprox. Total esperado: 9,5 mm.\nConfianza baja: los modelos no coinciden (entre 0,0 y 17,9 mm). Puede llover bastante menos.\nLo más intenso a las 00 h: cae de forma moderada (hasta 5,4 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▁ 0,3\n23 h  ▂ 1,1\n00 h  █ 5,4\n01 h  ▁ 0,8\n02 h  ▂ 0,8\n03 h  ▁ 0,7\n04 h  ▁ 0,3\n05 h  ▁ 0,2\n\nProbabilidad de lluvia: 80 %"
-   },
-   {
-    "time": "06:08",
-    "sent_at": "2026-12-22T09:08:17Z",
-    "title": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado",
-    "body": "🌦️ Miramar de Ansenuza: viene mucha menos lluvia de lo avisado\nCorrección: a las 00:08 avisamos 10,7 mm hasta las 10 h.\nAhora se esperan 2,1 mm hasta las 10 h."
-   },
-   {
-    "time": "02:08",
-    "sent_at": "2026-12-22T05:08:23Z",
-    "title": "🧊 Riesgo de granizo medio en Miramar de Ansenuza",
-    "body": "🧊 Riesgo de granizo medio en Miramar de Ansenuza\nDesde las 02 h aprox. Lo marcan: ECMWF, GFS.\nSi podés, guardá el auto bajo techo."
    }
   ],
-  "event_open": true
+  "event_open": false
  },
  "pipeline": {
-  "last_run_local": "01:08",
+  "last_run_local": "01:38",
   "ok_24h": 1953,
-  "total_24h": 1989
+  "total_24h": 1990
  },
  "track": {
   "days_running": 30,
-  "alerts_sent": 79,
+  "alerts_sent": 81,
   "best_model": "ICON",
   "best_mae": 1.9
  },
@@ -631,8 +631,8 @@
  "cuenca": {
   "lagoon": {
    "available": true,
-   "level_m": 0.64,
-   "time_local": "23/12 00:00",
+   "level_m": 0.68,
+   "time_local": "23/12 01:00",
    "stale": false,
    "delta_7d_cm": 6,
    "delta_30d_cm": 19,
@@ -892,7 +892,7 @@
     },
     {
      "date": "2026-12-23",
-     "m": 0.64
+     "m": 0.66
     }
    ]
   },
@@ -3510,7 +3510,7 @@
     "m": 68.65,
     "n": 3,
     "spread_cm": 9,
-    "level_msnm_est": 69.29
+    "level_msnm_est": 69.33
    }
   },
   "river": [
@@ -3532,7 +3532,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "23/12 00:00",
+    "time_local": "23/12 01:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 33,
@@ -3619,10 +3619,10 @@
     "available": true,
     "mm_24h": 0.2,
     "mm_7d": 1.8,
-    "mm_30d": 38.0,
-    "since_local": "23/11 01:10",
+    "mm_30d": 37.8,
+    "since_local": "23/11 01:40",
     "partial_30d": false,
-    "time_local": "23/12 00:50"
+    "time_local": "23/12 01:20"
    },
    {
     "code": 220274,
@@ -3632,9 +3632,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 01:10",
+    "since_local": "23/11 01:40",
     "partial_30d": false,
-    "time_local": "23/12 00:50"
+    "time_local": "23/12 01:30"
    },
    {
     "code": 10802,
@@ -3646,7 +3646,7 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "23/12 00:00"
+    "time_local": "23/12 01:00"
    },
    {
     "code": 220231,
@@ -3656,9 +3656,9 @@
     "mm_24h": 14.8,
     "mm_7d": 24.6,
     "mm_30d": 64.4,
-    "since_local": "23/11 01:10",
+    "since_local": "23/11 01:40",
     "partial_30d": false,
-    "time_local": "23/12 00:50"
+    "time_local": "23/12 01:30"
    }
   ],
   "basin": {
@@ -4318,7 +4318,7 @@
    "avg_next_7d": 64.6
   },
   "headline": {
-   "title": "La laguna sube: 0,64 m",
+   "title": "La laguna sube: 0,68 m",
    "sub": "En la cuenca alta del río Dulce llovieron ~23 mm en 7 días y se esperan ~65 mm esta semana."
   }
  },

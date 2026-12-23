@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T18:08:15Z",
- "generated_local": "mié 23 dic · 15:08",
+ "generated_at": "2026-12-23T18:38:17Z",
+ "generated_local": "mié 23 dic · 15:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -9,10 +9,10 @@
   "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 2,
-  "gust_kmh": 15,
-  "temp_c": 32,
-  "wind_dir_deg": 297,
-  "wind_from": "WNW"
+  "gust_kmh": 14,
+  "temp_c": 33,
+  "wind_dir_deg": 247,
+  "wind_from": "WSW"
  },
  "next12": {
   "total_mm": 14.1,
@@ -415,9 +415,9 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 5,
-   "wind_dir_deg": 333,
-   "wind_from": "NNO",
+   "wind_kmh": 4,
+   "wind_dir_deg": 323,
+   "wind_from": "NO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -426,9 +426,9 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 2,
-   "wind_dir_deg": 330,
-   "wind_from": "NNO",
+   "wind_kmh": 1,
+   "wind_dir_deg": 231,
+   "wind_from": "SO",
    "precip_mm": 0,
    "eta_min": null
   },
@@ -437,8 +437,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 6,
-   "wind_dir_deg": 32,
+   "wind_kmh": 5,
+   "wind_dir_deg": 31,
    "wind_from": "NNE",
    "precip_mm": 0,
    "eta_min": null
@@ -560,9 +560,9 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "15:08",
-  "ok_24h": 1981,
-  "total_24h": 2038
+  "last_run_local": "15:38",
+  "ok_24h": 1972,
+  "total_24h": 2028
  },
  "track": {
   "days_running": 31,
@@ -631,8 +631,8 @@
  "cuenca": {
   "lagoon": {
    "available": true,
-   "level_m": 0.73,
-   "time_local": "23/12 14:00",
+   "level_m": 0.72,
+   "time_local": "23/12 15:00",
    "stale": false,
    "delta_7d_cm": 5,
    "delta_30d_cm": 16,
@@ -3510,7 +3510,7 @@
     "m": 68.65,
     "n": 3,
     "spread_cm": 9,
-    "level_msnm_est": 69.38
+    "level_msnm_est": 69.37
    }
   },
   "river": [
@@ -3531,8 +3531,8 @@
     "name": "Río Hondo – La Escuela",
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
-    "level_m": 2.69,
-    "time_local": "23/12 14:00",
+    "level_m": 2.65,
+    "time_local": "23/12 15:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 17,
@@ -3620,9 +3620,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.6,
     "mm_30d": 36.2,
-    "since_local": "23/11 15:10",
+    "since_local": "23/11 15:40",
     "partial_30d": false,
-    "time_local": "23/12 14:30"
+    "time_local": "23/12 15:10"
    },
    {
     "code": 220274,
@@ -3632,9 +3632,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 15:10",
+    "since_local": "23/11 15:40",
     "partial_30d": false,
-    "time_local": "23/12 15:00"
+    "time_local": "23/12 15:30"
    },
    {
     "code": 10802,
@@ -3646,7 +3646,7 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "23/12 14:00"
+    "time_local": "23/12 15:00"
    },
    {
     "code": 220231,
@@ -3656,9 +3656,9 @@
     "mm_24h": 0.4,
     "mm_7d": 24.6,
     "mm_30d": 61.6,
-    "since_local": "23/11 15:10",
+    "since_local": "23/11 15:40",
     "partial_30d": false,
-    "time_local": "23/12 15:00"
+    "time_local": "23/12 15:20"
    }
   ],
   "basin": {
@@ -4318,7 +4318,7 @@
    "avg_next_7d": 40.0
   },
   "headline": {
-   "title": "La laguna sube: 0,73 m",
+   "title": "La laguna sube: 0,72 m",
    "sub": "En la cuenca alta del río Dulce llovieron ~21 mm en 7 días y se esperan ~40 mm esta semana."
   }
  },

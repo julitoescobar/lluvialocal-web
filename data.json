@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T07:08:53Z",
- "generated_local": "mié 23 dic · 04:08",
+ "generated_at": "2026-12-23T07:38:09Z",
+ "generated_local": "mié 23 dic · 04:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,11 +8,11 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 14,
-  "gust_kmh": 27,
-  "temp_c": 26,
-  "wind_dir_deg": 39,
-  "wind_from": "NE"
+  "wind_kmh": 15,
+  "gust_kmh": 35,
+  "temp_c": 25,
+  "wind_dir_deg": 108,
+  "wind_from": "ESE"
  },
  "next12": {
   "total_mm": 0.7,
@@ -415,10 +415,10 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 4,
-   "wind_dir_deg": 162,
-   "wind_from": "SSE",
-   "precip_mm": 0.0,
+   "wind_kmh": 12,
+   "wind_dir_deg": 124,
+   "wind_from": "SE",
+   "precip_mm": 0,
    "eta_min": null
   },
   {
@@ -426,10 +426,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 2,
-   "wind_dir_deg": 112,
-   "wind_from": "ESE",
-   "precip_mm": 0.0,
+   "wind_kmh": 13,
+   "wind_dir_deg": 134,
+   "wind_from": "SE",
+   "precip_mm": 0,
    "eta_min": null
   },
   {
@@ -437,9 +437,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 11,
-   "wind_dir_deg": 52,
-   "wind_from": "NE",
+   "wind_kmh": 12,
+   "wind_dir_deg": 114,
+   "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -560,9 +560,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "04:08",
+  "last_run_local": "04:38",
   "ok_24h": 1985,
-  "total_24h": 2028
+  "total_24h": 2029
  },
  "track": {
   "days_running": 30,
@@ -3532,7 +3532,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "23/12 03:00",
+    "time_local": "23/12 04:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 25,
@@ -3543,8 +3543,8 @@
     "name": "Dique Los Quiroga",
     "place": "Río Dulce · Santiago del Estero",
     "available": true,
-    "level_m": 2.77,
-    "time_local": "23/12 00:00",
+    "level_m": 2.78,
+    "time_local": "23/12 04:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 15,
@@ -3555,10 +3555,10 @@
     "name": "Tuhama",
     "place": "Río Dulce · Silípica",
     "available": true,
-    "level_m": 2.7,
-    "time_local": "23/12 00:00",
+    "level_m": 2.71,
+    "time_local": "23/12 04:00",
     "stale": false,
-    "delta_24h_cm": 0,
+    "delta_24h_cm": -1,
     "delta_7d_cm": 44,
     "trend": "sube"
    },
@@ -3579,10 +3579,10 @@
     "name": "Paso de los Oscares",
     "place": "Río Dulce · bañados",
     "available": true,
-    "level_m": 2.77,
-    "time_local": "23/12 00:00",
+    "level_m": 2.74,
+    "time_local": "23/12 04:00",
     "stale": false,
-    "delta_24h_cm": 20,
+    "delta_24h_cm": 21,
     "delta_7d_cm": null,
     "trend": "sin datos suficientes"
    },
@@ -3619,10 +3619,10 @@
     "available": true,
     "mm_24h": 0.2,
     "mm_7d": 1.6,
-    "mm_30d": 37.2,
-    "since_local": "23/11 04:10",
+    "mm_30d": 37.0,
+    "since_local": "23/11 04:40",
     "partial_30d": false,
-    "time_local": "23/12 03:50"
+    "time_local": "23/12 04:20"
    },
    {
     "code": 220274,
@@ -3632,9 +3632,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 04:10",
+    "since_local": "23/11 04:40",
     "partial_30d": false,
-    "time_local": "23/12 03:50"
+    "time_local": "23/12 04:30"
    },
    {
     "code": 10802,
@@ -3646,19 +3646,19 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "23/12 03:00"
+    "time_local": "23/12 04:00"
    },
    {
     "code": 220231,
     "name": "Miramar",
     "place": "Mar de Ansenuza",
     "available": true,
-    "mm_24h": 9.0,
+    "mm_24h": 7.4,
     "mm_7d": 24.6,
     "mm_30d": 64.4,
-    "since_local": "23/11 04:10",
+    "since_local": "23/11 04:40",
     "partial_30d": false,
-    "time_local": "23/12 03:50"
+    "time_local": "23/12 04:30"
    }
   ],
   "basin": {
@@ -3668,7 +3668,7 @@
      "name": "Ladera del Aconquija",
      "past_7d": 41.5,
      "past_30d": 338.0,
-     "next_7d": 92.8,
+     "next_7d": 117.9,
      "available": true,
      "daily": [
       {
@@ -3793,19 +3793,19 @@
       },
       {
        "date": "2026-12-23",
-       "mm": 3.9
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 17.0
+       "mm": 14.8
       },
       {
        "date": "2026-12-25",
-       "mm": 12.1
+       "mm": 15.5
       },
       {
        "date": "2026-12-26",
-       "mm": 58.6
+       "mm": 87.3
       },
       {
        "date": "2026-12-27",
@@ -3813,24 +3813,24 @@
       },
       {
        "date": "2026-12-28",
-       "mm": 0.0
+       "mm": 0.3
       },
       {
        "date": "2026-12-29",
-       "mm": 1.2
+       "mm": 0.0
       },
       {
        "date": "2026-12-30",
-       "mm": 0.0
+       "mm": 23.4
       }
      ]
     },
     {
      "key": "tucuman",
      "name": "San Miguel de Tucumán",
-     "past_7d": 17.2,
-     "past_30d": 190.5,
-     "next_7d": 110.0,
+     "past_7d": 17.3,
+     "past_30d": 190.6,
+     "next_7d": 59.9,
      "available": true,
      "daily": [
       {
@@ -3951,27 +3951,27 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 0.2
+       "mm": 0.3
       },
       {
        "date": "2026-12-23",
-       "mm": 0.7
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 2.1
+       "mm": 4.0
       },
       {
        "date": "2026-12-25",
-       "mm": 19.7
+       "mm": 4.7
       },
       {
        "date": "2026-12-26",
-       "mm": 87.2
+       "mm": 51.2
       },
       {
        "date": "2026-12-27",
-       "mm": 0.3
+       "mm": 0.0
       },
       {
        "date": "2026-12-28",
@@ -3983,7 +3983,7 @@
       },
       {
        "date": "2026-12-30",
-       "mm": 0.0
+       "mm": 24.6
       }
      ]
     },
@@ -3992,7 +3992,7 @@
      "name": "Termas de Río Hondo",
      "past_7d": 5.3,
      "past_30d": 100.2,
-     "next_7d": 41.2,
+     "next_7d": 27.6,
      "available": true,
      "daily": [
       {
@@ -4117,23 +4117,23 @@
       },
       {
        "date": "2026-12-23",
-       "mm": 0.2
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 4.0
+       "mm": 3.0
       },
       {
        "date": "2026-12-25",
-       "mm": 8.7
+       "mm": 6.7
       },
       {
        "date": "2026-12-26",
-       "mm": 27.7
+       "mm": 17.9
       },
       {
        "date": "2026-12-27",
-       "mm": 0.6
+       "mm": 0.0
       },
       {
        "date": "2026-12-28",
@@ -4145,16 +4145,16 @@
       },
       {
        "date": "2026-12-30",
-       "mm": 0.0
+       "mm": 16.8
       }
      ]
     },
     {
      "key": "santiago",
      "name": "Santiago del Estero",
-     "past_7d": 28.2,
-     "past_30d": 77.6,
-     "next_7d": 14.3,
+     "past_7d": 18.9,
+     "past_30d": 68.3,
+     "next_7d": 19.0,
      "available": true,
      "daily": [
       {
@@ -4275,23 +4275,23 @@
       },
       {
        "date": "2026-12-22",
-       "mm": 9.3
+       "mm": 0.0
       },
       {
        "date": "2026-12-23",
-       "mm": 0.5
+       "mm": 0.0
       },
       {
        "date": "2026-12-24",
-       "mm": 2.9
+       "mm": 0.1
       },
       {
        "date": "2026-12-25",
-       "mm": 3.9
+       "mm": 0.6
       },
       {
        "date": "2026-12-26",
-       "mm": 7.0
+       "mm": 18.1
       },
       {
        "date": "2026-12-27",
@@ -4303,23 +4303,23 @@
       },
       {
        "date": "2026-12-29",
-       "mm": 0.0
+       "mm": 0.2
       },
       {
        "date": "2026-12-30",
-       "mm": 0.2
+       "mm": 11.2
       }
      ]
     }
    ],
    "today": "2026-12-23",
-   "avg_past_7d": 23.1,
-   "avg_past_30d": 176.6,
-   "avg_next_7d": 64.6
+   "avg_past_7d": 20.8,
+   "avg_past_30d": 174.3,
+   "avg_next_7d": 56.1
   },
   "headline": {
    "title": "La laguna sube: 0,75 m",
-   "sub": "En la cuenca alta del río Dulce llovieron ~23 mm en 7 días y se esperan ~65 mm esta semana."
+   "sub": "En la cuenca alta del río Dulce llovieron ~21 mm en 7 días y se esperan ~56 mm esta semana."
   }
  },
  "radar": null,

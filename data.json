@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T06:08:34Z",
- "generated_local": "mié 23 dic · 03:08",
+ "generated_at": "2026-12-23T06:38:03Z",
+ "generated_local": "mié 23 dic · 03:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 0.1,
+  "precip_mm": 0.0,
   "raining": false,
   "wind_kmh": 14,
-  "gust_kmh": 22,
+  "gust_kmh": 24,
   "temp_c": 25,
-  "wind_dir_deg": 64,
-  "wind_from": "ENE"
+  "wind_dir_deg": 49,
+  "wind_from": "NE"
  },
  "next12": {
   "total_mm": 1.1,
@@ -415,10 +415,10 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 11,
-   "wind_dir_deg": 58,
+   "wind_kmh": 6,
+   "wind_dir_deg": 69,
    "wind_from": "ENE",
-   "precip_mm": 0.1,
+   "precip_mm": 0.0,
    "eta_min": null
   },
   {
@@ -426,10 +426,10 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 9,
-   "wind_dir_deg": 75,
+   "wind_kmh": 6,
+   "wind_dir_deg": 77,
    "wind_from": "ENE",
-   "precip_mm": 0.1,
+   "precip_mm": 0.0,
    "eta_min": null
   },
   {
@@ -437,10 +437,10 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 14,
-   "wind_dir_deg": 64,
+   "wind_kmh": 13,
+   "wind_dir_deg": 57,
    "wind_from": "ENE",
-   "precip_mm": 0.0,
+   "precip_mm": 0,
    "eta_min": null
   }
  ],
@@ -560,9 +560,9 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "03:08",
-  "ok_24h": 1949,
-  "total_24h": 1989
+  "last_run_local": "03:38",
+  "ok_24h": 1958,
+  "total_24h": 1999
  },
  "track": {
   "days_running": 30,
@@ -3532,7 +3532,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "23/12 02:00",
+    "time_local": "23/12 03:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 29,
@@ -3618,11 +3618,11 @@
     "place": "Tucumán",
     "available": true,
     "mm_24h": 0.2,
-    "mm_7d": 1.8,
-    "mm_30d": 37.6,
-    "since_local": "23/11 03:10",
+    "mm_7d": 1.6,
+    "mm_30d": 37.4,
+    "since_local": "23/11 03:40",
     "partial_30d": false,
-    "time_local": "23/12 02:50"
+    "time_local": "23/12 03:30"
    },
    {
     "code": 220274,
@@ -3632,9 +3632,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 03:10",
+    "since_local": "23/11 03:40",
     "partial_30d": false,
-    "time_local": "23/12 02:50"
+    "time_local": "23/12 03:20"
    },
    {
     "code": 10802,
@@ -3646,19 +3646,19 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "23/12 02:00"
+    "time_local": "23/12 03:00"
    },
    {
     "code": 220231,
     "name": "Miramar",
     "place": "Mar de Ansenuza",
     "available": true,
-    "mm_24h": 11.4,
+    "mm_24h": 9.2,
     "mm_7d": 24.6,
     "mm_30d": 64.4,
-    "since_local": "23/11 03:10",
+    "since_local": "23/11 03:40",
     "partial_30d": false,
-    "time_local": "23/12 02:50"
+    "time_local": "23/12 03:30"
    }
   ],
   "basin": {

@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T03:08:22Z",
- "generated_local": "mié 23 dic · 00:08",
+ "generated_at": "2026-12-23T03:38:12Z",
+ "generated_local": "mié 23 dic · 00:38",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
  },
  "now": {
-  "precip_mm": 3.0,
+  "precip_mm": 0.5,
   "raining": true,
-  "wind_kmh": 10,
-  "gust_kmh": 37,
+  "wind_kmh": 12,
+  "gust_kmh": 35,
   "temp_c": 23,
-  "wind_dir_deg": 160,
-  "wind_from": "SSE"
+  "wind_dir_deg": 134,
+  "wind_from": "SE"
  },
  "next12": {
   "total_mm": 8.7,
@@ -415,21 +415,21 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 6,
-   "wind_dir_deg": 108,
+   "wind_kmh": 8,
+   "wind_dir_deg": 121,
    "wind_from": "ESE",
-   "precip_mm": 3.3,
-   "eta_min": 65
+   "precip_mm": 0.2,
+   "eta_min": 54
   },
   {
    "name": "Marull",
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 10,
-   "wind_dir_deg": 100,
-   "wind_from": "E",
-   "precip_mm": 2.8,
+   "wind_kmh": 11,
+   "wind_dir_deg": 114,
+   "wind_from": "ESE",
+   "precip_mm": 0.2,
    "eta_min": null
   },
   {
@@ -437,11 +437,11 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 12,
-   "wind_dir_deg": 106,
+   "wind_kmh": 13,
+   "wind_dir_deg": 108,
    "wind_from": "ESE",
-   "precip_mm": 2.4,
-   "eta_min": null
+   "precip_mm": 0.5,
+   "eta_min": 161
   }
  ],
  "weights": [
@@ -560,8 +560,8 @@
   "event_open": true
  },
  "pipeline": {
-  "last_run_local": "00:08",
-  "ok_24h": 1999,
+  "last_run_local": "00:38",
+  "ok_24h": 1998,
   "total_24h": 2029
  },
  "track": {
@@ -631,8 +631,8 @@
  "cuenca": {
   "lagoon": {
    "available": true,
-   "level_m": 0.67,
-   "time_local": "22/12 23:00",
+   "level_m": 0.64,
+   "time_local": "23/12 00:00",
    "stale": false,
    "delta_7d_cm": 6,
    "delta_30d_cm": 19,
@@ -889,6 +889,10 @@
     {
      "date": "2026-12-22",
      "m": 0.71
+    },
+    {
+     "date": "2026-12-23",
+     "m": 0.64
     }
    ]
   },
@@ -3506,7 +3510,7 @@
     "m": 68.65,
     "n": 3,
     "spread_cm": 9,
-    "level_msnm_est": 69.32
+    "level_msnm_est": 69.29
    }
   },
   "river": [
@@ -3516,7 +3520,7 @@
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
     "level_m": 2.38,
-    "time_local": "22/12 23:00",
+    "time_local": "23/12 00:00",
     "stale": false,
     "delta_24h_cm": -5,
     "delta_7d_cm": -77,
@@ -3528,7 +3532,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.73,
-    "time_local": "22/12 23:00",
+    "time_local": "23/12 00:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 35,
@@ -3540,7 +3544,7 @@
     "place": "Río Dulce · Santiago del Estero",
     "available": true,
     "level_m": 2.77,
-    "time_local": "22/12 12:00",
+    "time_local": "23/12 00:00",
     "stale": false,
     "delta_24h_cm": -1,
     "delta_7d_cm": 15,
@@ -3552,7 +3556,7 @@
     "place": "Río Dulce · Silípica",
     "available": true,
     "level_m": 2.7,
-    "time_local": "22/12 20:00",
+    "time_local": "23/12 00:00",
     "stale": false,
     "delta_24h_cm": -2,
     "delta_7d_cm": 44,
@@ -3616,9 +3620,9 @@
     "mm_24h": 0.2,
     "mm_7d": 1.8,
     "mm_30d": 38.2,
-    "since_local": "23/11 00:10",
+    "since_local": "23/11 00:40",
     "partial_30d": false,
-    "time_local": "22/12 23:50"
+    "time_local": "23/12 00:20"
    },
    {
     "code": 220274,
@@ -3628,9 +3632,9 @@
     "mm_24h": 0.0,
     "mm_7d": 0.4,
     "mm_30d": 46.0,
-    "since_local": "23/11 00:10",
+    "since_local": "23/11 00:40",
     "partial_30d": false,
-    "time_local": "22/12 23:50"
+    "time_local": "23/12 00:30"
    },
    {
     "code": 10802,
@@ -3642,19 +3646,19 @@
     "mm_30d": 21.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "22/12 23:00"
+    "time_local": "23/12 00:00"
    },
    {
     "code": 220231,
     "name": "Miramar",
     "place": "Mar de Ansenuza",
     "available": true,
-    "mm_24h": 14.6,
-    "mm_7d": 24.4,
-    "mm_30d": 64.2,
-    "since_local": "23/11 00:10",
+    "mm_24h": 14.8,
+    "mm_7d": 24.6,
+    "mm_30d": 64.4,
+    "since_local": "23/11 00:40",
     "partial_30d": false,
-    "time_local": "22/12 23:50"
+    "time_local": "23/12 00:30"
    }
   ],
   "basin": {
@@ -4314,7 +4318,7 @@
    "avg_next_7d": 64.6
   },
   "headline": {
-   "title": "La laguna sube: 0,67 m",
+   "title": "La laguna sube: 0,64 m",
    "sub": "En la cuenca alta del río Dulce llovieron ~23 mm en 7 días y se esperan ~65 mm esta semana."
   }
  },

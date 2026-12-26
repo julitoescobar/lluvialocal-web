@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T16:15:25Z",
- "generated_local": "sáb 26 dic · 13:15",
+ "generated_at": "2026-12-26T18:53:57Z",
+ "generated_local": "sáb 26 dic · 15:53",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 18,
-  "gust_kmh": 40,
+  "wind_kmh": 14,
+  "gust_kmh": 30,
   "temp_c": 27,
-  "wind_dir_deg": 194,
+  "wind_dir_deg": 205,
   "wind_from": "SSW"
  },
  "next12": {
@@ -36,9 +36,9 @@
    "date": "26 dic",
    "mm": -0.0,
    "prob": 0,
-   "gust": 40,
-   "wind_kmh": 14,
-   "wind_dir_deg": 180,
+   "gust": 37,
+   "wind_kmh": 13,
+   "wind_dir_deg": 179,
    "wind_from": "S",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -53,13 +53,13 @@
    "label": "Domingo",
    "short": "Mañana",
    "tmin": 17,
-   "tmax": 28,
+   "tmax": 29,
    "date": "27 dic",
    "mm": 0.3,
    "prob": 7,
    "gust": 23,
    "wind_kmh": 8,
-   "wind_dir_deg": 126,
+   "wind_dir_deg": 125,
    "wind_from": "SE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -74,13 +74,13 @@
    "label": "Lunes",
    "short": "Lunes",
    "tmin": 20,
-   "tmax": 28,
+   "tmax": 29,
    "date": "28 dic",
    "mm": 0.0,
    "prob": 3,
    "gust": 34,
    "wind_kmh": 14,
-   "wind_dir_deg": 49,
+   "wind_dir_deg": 47,
    "wind_from": "NE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -95,13 +95,13 @@
    "label": "Martes",
    "short": "Martes",
    "tmin": 22,
-   "tmax": 31,
+   "tmax": 32,
    "date": "29 dic",
    "mm": 0.3,
    "prob": 9,
-   "gust": 34,
+   "gust": 35,
    "wind_kmh": 14,
-   "wind_dir_deg": 24,
+   "wind_dir_deg": 23,
    "wind_from": "NNE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -114,16 +114,6 @@
  ],
  "hourly": [
   {
-   "hour": "13",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "14",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
    "hour": "15",
    "mm": 0.0,
    "prob": 0
@@ -232,28 +222,24 @@
    "hour": "12",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "13",
+   "mm": 0.0,
+   "prob": 0
+  },
+  {
+   "hour": "14",
+   "mm": 0.0,
+   "prob": 0
   }
  ],
  "wind_hours": [
   {
-   "hour": "13",
-   "wind_kmh": 21,
-   "gust_kmh": 40,
-   "wind_dir_deg": 191,
-   "wind_from": "S"
-  },
-  {
-   "hour": "14",
+   "hour": "15",
    "wind_kmh": 19,
    "gust_kmh": 37,
-   "wind_dir_deg": 193,
-   "wind_from": "SSO"
-  },
-  {
-   "hour": "15",
-   "wind_kmh": 18,
-   "gust_kmh": 35,
-   "wind_dir_deg": 195,
+   "wind_dir_deg": 196,
    "wind_from": "SSO"
   },
   {
@@ -266,112 +252,112 @@
   {
    "hour": "17",
    "wind_kmh": 17,
-   "gust_kmh": 30,
+   "gust_kmh": 29,
    "wind_dir_deg": 194,
    "wind_from": "SSO"
   },
   {
    "hour": "18",
    "wind_kmh": 16,
-   "gust_kmh": 30,
-   "wind_dir_deg": 191,
+   "gust_kmh": 28,
+   "wind_dir_deg": 190,
    "wind_from": "S"
   },
   {
    "hour": "19",
-   "wind_kmh": 13,
-   "gust_kmh": 28,
-   "wind_dir_deg": 179,
-   "wind_from": "S"
-  },
-  {
-   "hour": "20",
-   "wind_kmh": 10,
-   "gust_kmh": 23,
-   "wind_dir_deg": 165,
-   "wind_from": "SSE"
-  },
-  {
-   "hour": "21",
-   "wind_kmh": 9,
-   "gust_kmh": 16,
-   "wind_dir_deg": 156,
-   "wind_from": "SSE"
-  },
-  {
-   "hour": "22",
-   "wind_kmh": 8,
-   "gust_kmh": 14,
-   "wind_dir_deg": 157,
-   "wind_from": "SSE"
-  },
-  {
-   "hour": "23",
-   "wind_kmh": 6,
-   "gust_kmh": 14,
-   "wind_dir_deg": 162,
-   "wind_from": "SSE"
-  },
-  {
-   "hour": "00",
-   "wind_kmh": 6,
-   "gust_kmh": 15,
-   "wind_dir_deg": 173,
-   "wind_from": "S"
-  },
-  {
-   "hour": "01",
-   "wind_kmh": 6,
-   "gust_kmh": 13,
-   "wind_dir_deg": 179,
-   "wind_from": "S"
-  },
-  {
-   "hour": "02",
-   "wind_kmh": 6,
-   "gust_kmh": 12,
+   "wind_kmh": 12,
+   "gust_kmh": 27,
    "wind_dir_deg": 180,
    "wind_from": "S"
   },
   {
-   "hour": "03",
+   "hour": "20",
+   "wind_kmh": 9,
+   "gust_kmh": 20,
+   "wind_dir_deg": 167,
+   "wind_from": "SSE"
+  },
+  {
+   "hour": "21",
+   "wind_kmh": 8,
+   "gust_kmh": 14,
+   "wind_dir_deg": 159,
+   "wind_from": "SSE"
+  },
+  {
+   "hour": "22",
    "wind_kmh": 7,
-   "gust_kmh": 10,
-   "wind_dir_deg": 173,
+   "gust_kmh": 14,
+   "wind_dir_deg": 159,
+   "wind_from": "SSE"
+  },
+  {
+   "hour": "23",
+   "wind_kmh": 8,
+   "gust_kmh": 14,
+   "wind_dir_deg": 171,
+   "wind_from": "S"
+  },
+  {
+   "hour": "00",
+   "wind_kmh": 8,
+   "gust_kmh": 15,
+   "wind_dir_deg": 179,
+   "wind_from": "S"
+  },
+  {
+   "hour": "01",
+   "wind_kmh": 8,
+   "gust_kmh": 13,
+   "wind_dir_deg": 187,
+   "wind_from": "S"
+  },
+  {
+   "hour": "02",
+   "wind_kmh": 8,
+   "gust_kmh": 12,
+   "wind_dir_deg": 183,
+   "wind_from": "S"
+  },
+  {
+   "hour": "03",
+   "wind_kmh": 8,
+   "gust_kmh": 11,
+   "wind_dir_deg": 169,
    "wind_from": "S"
   },
   {
    "hour": "04",
-   "wind_kmh": 7,
+   "wind_kmh": 8,
    "gust_kmh": 10,
-   "wind_dir_deg": 160,
+   "wind_dir_deg": 157,
    "wind_from": "SSE"
   },
   {
    "hour": "05",
-   "wind_kmh": 6,
-   "gust_kmh": 9,
-   "wind_dir_deg": 158,
+   "wind_kmh": 7,
+   "gust_kmh": 10,
+   "wind_dir_deg": 155,
    "wind_from": "SSE"
   },
   {
    "hour": "06",
-   "wind_kmh": 6,
+   "wind_kmh": 7,
    "gust_kmh": 10,
-   "wind_dir_deg": 161,
+   "wind_dir_deg": 154,
    "wind_from": "SSE"
   },
   {
    "hour": "07",
    "wind_kmh": 6,
-   "gust_kmh": 11,
-   "wind_dir_deg": 165,
+   "gust_kmh": 9,
+   "wind_dir_deg": 157,
    "wind_from": "SSE"
   },
   {
    "hour": "08",
-   "wind_kmh": 5,
-   "gust_kmh": 12,
+   "wind_kmh": 6,
+   "gust_kmh": 11,
    "wind_dir_deg": 159,
    "wind_from": "SSE"
   },
@@ -379,27 +365,41 @@
    "hour": "09",
    "wind_kmh": 6,
    "gust_kmh": 13,
-   "wind_dir_deg": 149,
+   "wind_dir_deg": 165,
    "wind_from": "SSE"
   },
   {
    "hour": "10",
-   "wind_kmh": 7,
-   "gust_kmh": 16,
-   "wind_dir_deg": 129,
-   "wind_from": "SE"
+   "wind_kmh": 6,
+   "gust_kmh": 14,
+   "wind_dir_deg": 147,
+   "wind_from": "SSE"
   },
   {
    "hour": "11",
-   "wind_kmh": 8,
-   "gust_kmh": 19,
-   "wind_dir_deg": 105,
+   "wind_kmh": 6,
+   "gust_kmh": 14,
+   "wind_dir_deg": 116,
    "wind_from": "ESE"
   },
   {
    "hour": "12",
-   "wind_kmh": 9,
+   "wind_kmh": 7,
+   "gust_kmh": 18,
+   "wind_dir_deg": 90,
+   "wind_from": "E"
+  },
+  {
+   "hour": "13",
+   "wind_kmh": 7,
    "gust_kmh": 19,
+   "wind_dir_deg": 82,
+   "wind_from": "E"
+  },
+  {
+   "hour": "14",
+   "wind_kmh": 7,
+   "gust_kmh": 18,
    "wind_dir_deg": 75,
    "wind_from": "ENE"
   }
@@ -410,8 +410,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 17,
-   "wind_dir_deg": 193,
+   "wind_kmh": 13,
+   "wind_dir_deg": 205,
    "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
@@ -421,8 +421,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 18,
-   "wind_dir_deg": 192,
+   "wind_kmh": 14,
+   "wind_dir_deg": 194,
    "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
@@ -432,9 +432,9 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 18,
-   "wind_dir_deg": 191,
-   "wind_from": "S",
+   "wind_kmh": 14,
+   "wind_dir_deg": 200,
+   "wind_from": "SSO",
    "precip_mm": 0,
    "eta_min": null
   }
@@ -538,20 +538,14 @@
     "sent_at": "2026-12-26T02:54:05Z",
     "title": "🌧️ Llueve en Balnearia y viene para acá (~20 min)",
     "body": "🌧️ Llueve en Balnearia y viene para acá (~20 min)\nEn Balnearia, a 10.9 km, está lloviendo (0,2 mm en la última hora).\nEl viento en Miramar de Ansenuza viene del S a 33 km/h y la trae para este lado."
-   },
-   {
-    "time": "14:38",
-    "sent_at": "2026-12-25T17:38:26Z",
-    "title": "🌧️ Miramar de Ansenuza: llueve desde las 22 h",
-    "body": "🌧️ Miramar de Ansenuza: llueve desde las 22 h\nHasta mañana a las 02 h aprox. Total esperado: 8,2 mm.\nConfianza media: los modelos dan entre 5,8 y 12,0 mm.\nLo más intenso de 23 h a 02 h: cae de forma moderada (hasta 2,6 mm en una hora).\nEn total, cantidad moderada: calles mojadas y charcos.\n\nHora a hora (mm):\n22 h  ▃ 1,1\n23 h  ▆ 1,9\n00 h  █ 2,6\n01 h  ▇ 2,5\n\nProbabilidad de lluvia: 100 %"
    }
   ],
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "13:15",
-  "ok_24h": 190,
-  "total_24h": 195
+  "last_run_local": "15:53",
+  "ok_24h": 193,
+  "total_24h": 198
  },
  "track": {
   "days_running": 34,
@@ -618,14 +612,17 @@
   }
  ],
  "cuenca": {
+  "format_version": 1,
   "lagoon": {
    "available": true,
-   "level_m": 0.57,
-   "time_local": "26/12 13:00",
+   "level_m": 0.61,
+   "time_local": "26/12 15:00",
    "stale": false,
-   "delta_7d_cm": -3,
-   "delta_30d_cm": 1,
-   "trend": "baja",
+   "median_7d_m": 0.68,
+   "median_7d_until": "2026-12-25",
+   "delta_7d_cm": 6,
+   "delta_30d_cm": 14,
+   "trend": "sube",
    "daily": [
     {
      "date": "2026-10-21",
@@ -893,9 +890,38 @@
     },
     {
      "date": "2026-12-26",
-     "m": 0.495
+     "m": 0.5
     }
    ]
+  },
+  "elevation": {
+   "shown": "promar",
+   "promar": {
+    "available": true,
+    "estimated": true,
+    "gauge_zero_msnm": 67.99,
+    "level_msnm_est": 68.67,
+    "gauge_median_7d_m": 0.68,
+    "until": "2026-12-25",
+    "record_msnm": 71.79,
+    "record_year": 2003,
+    "below_record_m": 3.12,
+    "ref_msnm": 68.55,
+    "ref_date": "2026-11-25",
+    "ref_gauge_m": 0.56,
+    "source": "Promar (cota de referencia) + SNIH 14309 (escala de Miramar)",
+    "source_url": "https://www.promarmarchiquita.com.ar/contenidos/mar-chiquita-10"
+   },
+   "dahiti": {
+    "available": true,
+    "estimated": true,
+    "gauge_zero_msnm": 68.65,
+    "level_msnm_est": 69.33,
+    "gauge_median_7d_m": 0.68,
+    "until": "2026-12-25",
+    "source": "DAHITI, DGFI-TUM (satélite) + SNIH 14309 (escala de Miramar)",
+    "source_url": "https://dahiti.dgfi.tum.de/en/66/water-level-altimetry/"
+   }
   },
   "satellite": {
    "available": true,
@@ -3511,7 +3537,7 @@
     "m": 68.65,
     "n": 3,
     "spread_cm": 9,
-    "level_msnm_est": 69.22
+    "level_msnm_est": 69.26
    }
   },
   "river": [
@@ -3533,7 +3559,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.59,
-    "time_local": "26/12 13:00",
+    "time_local": "26/12 15:00",
     "stale": false,
     "delta_24h_cm": -4,
     "delta_7d_cm": -11,
@@ -3548,7 +3574,7 @@
     "time_local": "26/12 12:00",
     "stale": false,
     "delta_24h_cm": -2,
-    "delta_7d_cm": -3,
+    "delta_7d_cm": -4,
     "trend": "baja"
    },
    {
@@ -3556,11 +3582,11 @@
     "name": "Tuhama",
     "place": "Río Dulce · Silípica",
     "available": true,
-    "level_m": 2.67,
-    "time_local": "26/12 08:00",
+    "level_m": 2.64,
+    "time_local": "26/12 12:00",
     "stale": false,
-    "delta_24h_cm": -5,
-    "delta_7d_cm": -4,
+    "delta_24h_cm": -4,
+    "delta_7d_cm": -5,
     "trend": "baja"
    },
    {
@@ -3568,8 +3594,8 @@
     "name": "Villa San Martín",
     "place": "Río Dulce · Loreto",
     "available": true,
-    "level_m": 3.6,
-    "time_local": "26/12 08:00",
+    "level_m": 3.57,
+    "time_local": "26/12 12:00",
     "stale": false,
     "delta_24h_cm": -5,
     "delta_7d_cm": 18,
@@ -3580,11 +3606,11 @@
     "name": "Paso de los Oscares",
     "place": "Río Dulce · bañados",
     "available": true,
-    "level_m": 3.1,
-    "time_local": "26/12 08:00",
+    "level_m": 3.12,
+    "time_local": "26/12 12:00",
     "stale": false,
-    "delta_24h_cm": -2,
-    "delta_7d_cm": 60,
+    "delta_24h_cm": 3,
+    "delta_7d_cm": 65,
     "trend": "sube"
    },
    {
@@ -3593,11 +3619,49 @@
     "place": "Río Dulce · última antes de la laguna",
     "available": true,
     "level_m": 7.62,
-    "time_local": "26/12 00:00",
+    "time_local": "26/12 04:00",
     "stale": false,
     "delta_24h_cm": 1,
-    "delta_7d_cm": 1,
+    "delta_7d_cm": 0,
     "trend": "estable"
+   }
+  ],
+  "tributaries": [
+   {
+    "code": 14307,
+    "name": "La Para",
+    "place": "Río Suquía (Primero)",
+    "available": true,
+    "level_m": 3.12,
+    "time_local": "26/12 15:00",
+    "stale": false,
+    "delta_24h_cm": -2,
+    "delta_7d_cm": 4,
+    "trend": "sube"
+   },
+   {
+    "code": 14315,
+    "name": "Despeñaderos",
+    "place": "Río Xanaes (Segundo) · aguas arriba",
+    "available": true,
+    "level_m": 1.81,
+    "time_local": "26/12 15:00",
+    "stale": false,
+    "delta_24h_cm": 2,
+    "delta_7d_cm": -19,
+    "trend": "baja"
+   },
+   {
+    "code": 14308,
+    "name": "Marull RP 17",
+    "place": "Río Xanaes (Segundo) · cerca de la laguna",
+    "available": true,
+    "level_m": 3.19,
+    "time_local": "26/12 15:00",
+    "stale": false,
+    "delta_24h_cm": 8,
+    "delta_7d_cm": 23,
+    "trend": "sube"
    }
   ],
   "gauges": [
@@ -3606,12 +3670,12 @@
     "name": "Piedra Grande",
     "place": "Aconquija · 500 m · Tucumán",
     "available": true,
-    "mm_24h": 50.2,
-    "mm_7d": 67.0,
-    "mm_30d": 326.0,
+    "mm_24h": 54.0,
+    "mm_7d": 70.8,
+    "mm_30d": 329.8,
     "since_local": "26/11 16:00",
     "partial_30d": false,
-    "time_local": "26/12 08:00"
+    "time_local": "26/12 12:00"
    },
    {
     "code": 220273,
@@ -3620,10 +3684,10 @@
     "available": true,
     "mm_24h": 0.2,
     "mm_7d": 1.4,
-    "mm_30d": 28.4,
-    "since_local": "26/11 13:20",
+    "mm_30d": 28.0,
+    "since_local": "26/11 16:00",
     "partial_30d": false,
-    "time_local": "26/12 12:50"
+    "time_local": "26/12 15:40"
    },
    {
     "code": 220274,
@@ -3633,9 +3697,9 @@
     "mm_24h": 6.0,
     "mm_7d": 11.0,
     "mm_30d": 55.0,
-    "since_local": "26/11 13:20",
+    "since_local": "26/11 16:00",
     "partial_30d": false,
-    "time_local": "26/12 13:00"
+    "time_local": "26/12 15:40"
    },
    {
     "code": 10802,
@@ -3647,7 +3711,7 @@
     "mm_30d": 28.8,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "26/12 13:00"
+    "time_local": "26/12 15:00"
    },
    {
     "code": 220231,
@@ -3657,9 +3721,9 @@
     "mm_24h": 2.6,
     "mm_7d": 35.4,
     "mm_30d": 71.4,
-    "since_local": "26/11 13:20",
+    "since_local": "26/11 16:00",
     "partial_30d": false,
-    "time_local": "26/12 13:00"
+    "time_local": "26/12 15:30"
    }
   ],
   "basin": {
@@ -4319,9 +4383,5518 @@
    "avg_next_7d": 60.3
   },
   "headline": {
-   "title": "La laguna baja: 0,57 m",
+   "title": "La laguna sube: 68,67 m estimados",
    "sub": "En la cuenca alta del río Dulce llovieron ~21 mm en 7 días y se esperan ~60 mm esta semana."
-  }
+  },
+  "daily_series": [
+   {
+    "code": 10475,
+    "name": "Simoca",
+    "place": "Río Salí · Tucumán (entra al embalse)",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 2.46,
+      "min_m": 2.46,
+      "max_m": 2.5,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 2.43,
+      "min_m": 2.43,
+      "max_m": 2.45,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 2.42,
+      "min_m": 2.41,
+      "max_m": 2.42,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 2.455,
+      "min_m": 2.41,
+      "max_m": 2.51,
+      "n": 8,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 2.795,
+      "min_m": 2.56,
+      "max_m": 3.21,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 3.01,
+      "min_m": 2.74,
+      "max_m": 3.16,
+      "n": 7,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 2.63,
+      "min_m": 2.56,
+      "max_m": 2.68,
+      "n": 9,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 2.5,
+      "min_m": 2.48,
+      "max_m": 2.54,
+      "n": 7,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 2.48,
+      "min_m": 2.47,
+      "max_m": 2.49,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 2.5,
+      "min_m": 2.49,
+      "max_m": 2.53,
+      "n": 9,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 2.49,
+      "min_m": 2.46,
+      "max_m": 2.52,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 2.44,
+      "min_m": 2.43,
+      "max_m": 2.46,
+      "n": 8,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 2.43,
+      "min_m": 2.42,
+      "max_m": 2.43,
+      "n": 7,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 2.39,
+      "min_m": 2.39,
+      "max_m": 2.41,
+      "n": 8,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 2.38,
+      "min_m": 2.31,
+      "max_m": 2.4,
+      "n": 12,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 2.62,
+      "min_m": 2.37,
+      "max_m": 2.65,
+      "n": 8,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 2.47,
+      "min_m": 2.41,
+      "max_m": 2.58,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 2.475,
+      "min_m": 2.45,
+      "max_m": 2.48,
+      "n": 12,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 2.44,
+      "min_m": 2.44,
+      "max_m": 2.45,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 2.44,
+      "min_m": 2.42,
+      "max_m": 2.45,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 2.42,
+      "min_m": 2.4,
+      "max_m": 2.43,
+      "n": 9,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 2.42,
+      "min_m": 2.41,
+      "max_m": 2.42,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 2.4,
+      "min_m": 2.4,
+      "max_m": 2.41,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 2.4,
+      "min_m": 2.37,
+      "max_m": 2.4,
+      "n": 18,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 2.43,
+      "min_m": 2.36,
+      "max_m": 3.52,
+      "n": 12,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 3.0,
+      "min_m": 2.77,
+      "max_m": 3.32,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 2.65,
+      "min_m": 2.59,
+      "max_m": 2.74,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 2.56,
+      "min_m": 2.54,
+      "max_m": 2.87,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 2.75,
+      "min_m": 2.58,
+      "max_m": 2.88,
+      "n": 9,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.52,
+      "min_m": 2.49,
+      "max_m": 2.56,
+      "n": 9,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 2.48,
+      "min_m": 2.48,
+      "max_m": 2.49,
+      "n": 8,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 2.46,
+      "min_m": 2.45,
+      "max_m": 2.47,
+      "n": 14,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 2.6,
+      "min_m": 2.53,
+      "max_m": 2.7,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 2.5,
+      "min_m": 2.49,
+      "max_m": 2.52,
+      "n": 12,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 2.49,
+      "min_m": 2.47,
+      "max_m": 2.49,
+      "n": 18,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 2.79,
+      "min_m": 2.49,
+      "max_m": 2.84,
+      "n": 11,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 2.7,
+      "min_m": 2.67,
+      "max_m": 2.72,
+      "n": 16,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 2.85,
+      "min_m": 2.79,
+      "max_m": 2.87,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 2.7,
+      "min_m": 2.65,
+      "max_m": 2.79,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 2.6,
+      "min_m": 2.56,
+      "max_m": 2.63,
+      "n": 19,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 2.51,
+      "min_m": 2.49,
+      "max_m": 2.55,
+      "n": 19,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 2.46,
+      "min_m": 2.45,
+      "max_m": 2.48,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 2.45,
+      "min_m": 2.44,
+      "max_m": 3.1,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 3.23,
+      "min_m": 3.13,
+      "max_m": 3.28,
+      "n": 16,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.93,
+      "min_m": 2.81,
+      "max_m": 3.17,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.72,
+      "min_m": 2.65,
+      "max_m": 2.78,
+      "n": 14,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.59,
+      "min_m": 2.55,
+      "max_m": 2.62,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.52,
+      "min_m": 2.49,
+      "max_m": 2.55,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.485,
+      "min_m": 2.47,
+      "max_m": 2.65,
+      "n": 18,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 2.505,
+      "min_m": 2.48,
+      "max_m": 2.65,
+      "n": 18,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.47,
+      "min_m": 2.45,
+      "max_m": 2.48,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 2.72,
+      "min_m": 2.49,
+      "max_m": 2.89,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 2.58,
+      "min_m": 2.55,
+      "max_m": 2.6,
+      "n": 8,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.545,
+      "min_m": 2.52,
+      "max_m": 2.58,
+      "n": 16,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 2.63,
+      "min_m": 2.54,
+      "max_m": 2.89,
+      "n": 14,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 3.21,
+      "min_m": 3.05,
+      "max_m": 3.51,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 2.905,
+      "min_m": 2.75,
+      "max_m": 3.04,
+      "n": 18,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 2.68,
+      "min_m": 2.6,
+      "max_m": 2.73,
+      "n": 14,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 2.57,
+      "min_m": 2.5,
+      "max_m": 2.6,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 2.495,
+      "min_m": 2.48,
+      "max_m": 2.83,
+      "n": 14,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 2.56,
+      "min_m": 2.49,
+      "max_m": 2.68,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 2.465,
+      "min_m": 2.42,
+      "max_m": 2.49,
+      "n": 12,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 2.41,
+      "min_m": 2.38,
+      "max_m": 2.42,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 2.38,
+      "min_m": 2.36,
+      "max_m": 2.39,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 2.36,
+      "min_m": 2.32,
+      "max_m": 2.39,
+      "n": 14,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 3.18,
+      "min_m": 2.34,
+      "max_m": 3.53,
+      "n": 13,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 2.875,
+      "min_m": 2.79,
+      "max_m": 3.03,
+      "n": 10,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 10802,
+    "name": "Río Hondo – La Escuela",
+    "place": "Río Dulce · Termas de Río Hondo",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 1.87,
+      "min_m": 1.87,
+      "max_m": 1.87,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 1.94,
+      "min_m": 1.87,
+      "max_m": 1.96,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 2.005,
+      "min_m": 1.95,
+      "max_m": 2.02,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 2.085,
+      "min_m": 2.02,
+      "max_m": 2.11,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 2.15,
+      "min_m": 2.1,
+      "max_m": 2.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 2.18,
+      "min_m": 2.15,
+      "max_m": 2.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 2.18,
+      "min_m": 2.18,
+      "max_m": 2.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 2.18,
+      "min_m": 2.17,
+      "max_m": 2.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 2.19,
+      "min_m": 2.18,
+      "max_m": 2.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 2.19,
+      "min_m": 2.19,
+      "max_m": 2.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 2.19,
+      "min_m": 2.19,
+      "max_m": 2.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 2.19,
+      "min_m": 2.18,
+      "max_m": 2.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 2.18,
+      "min_m": 2.18,
+      "max_m": 2.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 2.18,
+      "min_m": 2.18,
+      "max_m": 2.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 2.185,
+      "min_m": 2.18,
+      "max_m": 2.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 2.22,
+      "min_m": 2.18,
+      "max_m": 2.23,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 2.22,
+      "min_m": 2.22,
+      "max_m": 2.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 2.22,
+      "min_m": 2.21,
+      "max_m": 2.33,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 2.23,
+      "min_m": 2.21,
+      "max_m": 2.24,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 2.21,
+      "min_m": 2.21,
+      "max_m": 2.21,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.21,
+      "min_m": 2.1,
+      "max_m": 2.22,
+      "n": 17,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.28,
+      "min_m": 2.28,
+      "max_m": 2.28,
+      "n": 10,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 2.28,
+      "min_m": 2.27,
+      "max_m": 2.28,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 2.28,
+      "min_m": 2.27,
+      "max_m": 2.28,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.27,
+      "min_m": 2.27,
+      "max_m": 2.29,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 2.35,
+      "min_m": 2.34,
+      "max_m": 2.35,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 2.35,
+      "min_m": 2.34,
+      "max_m": 2.56,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 2.56,
+      "min_m": 2.56,
+      "max_m": 2.57,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 2.605,
+      "min_m": 2.54,
+      "max_m": 2.71,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 2.72,
+      "min_m": 2.72,
+      "max_m": 2.74,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 2.73,
+      "min_m": 2.73,
+      "max_m": 2.73,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 2.73,
+      "min_m": 2.72,
+      "max_m": 2.73,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 2.73,
+      "min_m": 2.72,
+      "max_m": 2.73,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 2.73,
+      "min_m": 2.73,
+      "max_m": 2.73,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 2.7,
+      "min_m": 2.63,
+      "max_m": 2.73,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 2.66,
+      "min_m": 2.66,
+      "max_m": 2.7,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 2.66,
+      "min_m": 2.62,
+      "max_m": 2.69,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 2.62,
+      "min_m": 2.59,
+      "max_m": 2.68,
+      "n": 16,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 10820,
+    "name": "Dique Los Quiroga",
+    "place": "Río Dulce · Santiago del Estero",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 2.25,
+      "min_m": 2.25,
+      "max_m": 2.26,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 2.25,
+      "min_m": 2.25,
+      "max_m": 2.26,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 2.26,
+      "min_m": 2.26,
+      "max_m": 2.27,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 2.26,
+      "min_m": 2.26,
+      "max_m": 2.26,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 2.3,
+      "min_m": 2.23,
+      "max_m": 2.34,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 2.37,
+      "min_m": 2.34,
+      "max_m": 2.38,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 2.415,
+      "min_m": 2.38,
+      "max_m": 2.42,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 2.455,
+      "min_m": 2.42,
+      "max_m": 2.46,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 2.48,
+      "min_m": 2.46,
+      "max_m": 2.48,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 2.505,
+      "min_m": 2.48,
+      "max_m": 2.53,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 2.54,
+      "min_m": 2.52,
+      "max_m": 2.55,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 2.55,
+      "min_m": 2.55,
+      "max_m": 2.57,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 2.555,
+      "min_m": 2.55,
+      "max_m": 2.57,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 2.58,
+      "min_m": 2.56,
+      "max_m": 2.59,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 2.59,
+      "min_m": 2.58,
+      "max_m": 2.59,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.55,
+      "min_m": 2.55,
+      "max_m": 2.56,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 2.55,
+      "min_m": 2.54,
+      "max_m": 2.56,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 2.54,
+      "min_m": 2.53,
+      "max_m": 2.56,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 2.465,
+      "min_m": 2.46,
+      "max_m": 2.52,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 2.375,
+      "min_m": 2.36,
+      "max_m": 2.42,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 2.39,
+      "min_m": 2.36,
+      "max_m": 2.4,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 2.4,
+      "min_m": 2.39,
+      "max_m": 2.41,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 2.435,
+      "min_m": 2.41,
+      "max_m": 2.44,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 2.455,
+      "min_m": 2.44,
+      "max_m": 2.49,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 2.53,
+      "min_m": 2.51,
+      "max_m": 2.55,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 2.615,
+      "min_m": 2.56,
+      "max_m": 2.65,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 2.66,
+      "min_m": 2.64,
+      "max_m": 2.67,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 2.65,
+      "min_m": 2.64,
+      "max_m": 2.65,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 2.61,
+      "min_m": 2.6,
+      "max_m": 2.64,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 2.58,
+      "min_m": 2.57,
+      "max_m": 2.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.575,
+      "min_m": 2.57,
+      "max_m": 2.58,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.57,
+      "min_m": 2.57,
+      "max_m": 2.58,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.58,
+      "min_m": 2.57,
+      "max_m": 2.58,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.57,
+      "min_m": 2.57,
+      "max_m": 2.58,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.58,
+      "min_m": 2.58,
+      "max_m": 2.59,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.59,
+      "min_m": 2.58,
+      "max_m": 2.6,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 2.585,
+      "min_m": 2.58,
+      "max_m": 2.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 2.58,
+      "min_m": 2.58,
+      "max_m": 2.58,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.58,
+      "min_m": 2.57,
+      "max_m": 2.58,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 2.59,
+      "min_m": 2.58,
+      "max_m": 2.61,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 2.62,
+      "min_m": 2.61,
+      "max_m": 2.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 2.71,
+      "min_m": 2.71,
+      "max_m": 2.72,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 2.76,
+      "min_m": 2.76,
+      "max_m": 2.76,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 2.78,
+      "min_m": 2.78,
+      "max_m": 2.78,
+      "n": 2,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 2.78,
+      "min_m": 2.78,
+      "max_m": 2.79,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 2.78,
+      "min_m": 2.78,
+      "max_m": 2.78,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 2.77,
+      "min_m": 2.77,
+      "max_m": 2.77,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 2.78,
+      "min_m": 2.77,
+      "max_m": 2.78,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 2.76,
+      "min_m": 2.76,
+      "max_m": 2.76,
+      "n": 2,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 2.75,
+      "min_m": 2.74,
+      "max_m": 2.76,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 2.73,
+      "min_m": 2.73,
+      "max_m": 2.74,
+      "n": 4,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 10817,
+    "name": "Tuhama",
+    "place": "Río Dulce · Silípica",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 0.83,
+      "min_m": 0.83,
+      "max_m": 0.83,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 0.83,
+      "min_m": 0.83,
+      "max_m": 0.84,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 0.84,
+      "min_m": 0.84,
+      "max_m": 0.84,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 0.85,
+      "min_m": 0.84,
+      "max_m": 0.85,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 0.86,
+      "min_m": 0.85,
+      "max_m": 0.86,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 0.86,
+      "min_m": 0.84,
+      "max_m": 0.86,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 0.93,
+      "min_m": 0.81,
+      "max_m": 0.94,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 1.02,
+      "min_m": 0.96,
+      "max_m": 1.03,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 1.11,
+      "min_m": 1.06,
+      "max_m": 1.13,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 1.21,
+      "min_m": 1.18,
+      "max_m": 1.23,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 1.28,
+      "min_m": 1.27,
+      "max_m": 1.32,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 1.435,
+      "min_m": 1.36,
+      "max_m": 1.5,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 1.445,
+      "min_m": 1.44,
+      "max_m": 1.49,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 1.47,
+      "min_m": 1.46,
+      "max_m": 1.51,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 1.54,
+      "min_m": 1.53,
+      "max_m": 1.71,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 1.745,
+      "min_m": 1.73,
+      "max_m": 1.76,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 1.73,
+      "min_m": 1.73,
+      "max_m": 1.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 1.725,
+      "min_m": 1.72,
+      "max_m": 1.73,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 1.725,
+      "min_m": 1.72,
+      "max_m": 1.73,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 1.72,
+      "min_m": 1.71,
+      "max_m": 1.74,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 1.73,
+      "min_m": 1.72,
+      "max_m": 1.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 1.71,
+      "min_m": 1.7,
+      "max_m": 1.72,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 1.68,
+      "min_m": 1.68,
+      "max_m": 1.69,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 1.66,
+      "min_m": 1.66,
+      "max_m": 1.67,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 1.705,
+      "min_m": 1.67,
+      "max_m": 1.78,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 1.74,
+      "min_m": 1.73,
+      "max_m": 2.14,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 2.12,
+      "min_m": 2.12,
+      "max_m": 2.12,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 2.12,
+      "min_m": 2.12,
+      "max_m": 2.14,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 2.13,
+      "min_m": 2.12,
+      "max_m": 2.15,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.07,
+      "min_m": 2.07,
+      "max_m": 2.09,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 2.06,
+      "min_m": 2.04,
+      "max_m": 2.07,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 2.06,
+      "min_m": 2.03,
+      "max_m": 2.07,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 2.005,
+      "min_m": 1.91,
+      "max_m": 2.02,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 1.825,
+      "min_m": 1.68,
+      "max_m": 1.86,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 1.63,
+      "min_m": 1.62,
+      "max_m": 1.66,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 1.69,
+      "min_m": 1.67,
+      "max_m": 1.71,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 1.72,
+      "min_m": 1.69,
+      "max_m": 1.78,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 1.81,
+      "min_m": 1.8,
+      "max_m": 1.82,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 1.95,
+      "min_m": 1.86,
+      "max_m": 2.04,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 2.125,
+      "min_m": 2.05,
+      "max_m": 2.24,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 2.38,
+      "min_m": 2.28,
+      "max_m": 2.42,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 2.38,
+      "min_m": 2.38,
+      "max_m": 2.4,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 2.37,
+      "min_m": 2.3,
+      "max_m": 2.39,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 2.25,
+      "min_m": 2.19,
+      "max_m": 2.27,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.19,
+      "min_m": 2.18,
+      "max_m": 2.19,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.19,
+      "min_m": 2.18,
+      "max_m": 2.19,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.18,
+      "min_m": 2.18,
+      "max_m": 2.19,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.18,
+      "min_m": 2.17,
+      "max_m": 2.18,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.22,
+      "min_m": 2.17,
+      "max_m": 2.3,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 2.2,
+      "min_m": 2.19,
+      "max_m": 2.2,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.19,
+      "min_m": 2.19,
+      "max_m": 2.2,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 2.225,
+      "min_m": 2.21,
+      "max_m": 2.25,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 2.2,
+      "min_m": 2.19,
+      "max_m": 2.21,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.19,
+      "min_m": 2.18,
+      "max_m": 2.21,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 2.205,
+      "min_m": 2.19,
+      "max_m": 2.25,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 2.27,
+      "min_m": 2.21,
+      "max_m": 2.3,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 2.29,
+      "min_m": 2.28,
+      "max_m": 2.37,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 2.54,
+      "min_m": 2.45,
+      "max_m": 2.56,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 2.57,
+      "min_m": 2.54,
+      "max_m": 2.63,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 2.72,
+      "min_m": 2.65,
+      "max_m": 2.73,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 2.735,
+      "min_m": 2.72,
+      "max_m": 2.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 2.735,
+      "min_m": 2.72,
+      "max_m": 2.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 2.72,
+      "min_m": 2.7,
+      "max_m": 2.73,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 2.71,
+      "min_m": 2.7,
+      "max_m": 2.72,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 2.735,
+      "min_m": 2.67,
+      "max_m": 2.75,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 2.665,
+      "min_m": 2.61,
+      "max_m": 2.68,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 2.63,
+      "min_m": 2.61,
+      "max_m": 2.67,
+      "n": 4,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 10821,
+    "name": "Villa San Martín",
+    "place": "Río Dulce · Loreto",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 1.58,
+      "min_m": 1.58,
+      "max_m": 1.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 1.58,
+      "min_m": 1.58,
+      "max_m": 1.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 1.59,
+      "min_m": 1.59,
+      "max_m": 1.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 1.59,
+      "min_m": 1.59,
+      "max_m": 1.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 1.59,
+      "min_m": 1.59,
+      "max_m": 1.6,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 1.6,
+      "min_m": 1.59,
+      "max_m": 1.6,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 1.59,
+      "min_m": 1.52,
+      "max_m": 1.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 1.715,
+      "min_m": 1.55,
+      "max_m": 1.76,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 1.875,
+      "min_m": 1.81,
+      "max_m": 1.92,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 2.015,
+      "min_m": 1.97,
+      "max_m": 2.11,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 2.19,
+      "min_m": 2.16,
+      "max_m": 2.26,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 2.32,
+      "min_m": 2.28,
+      "max_m": 2.41,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 2.53,
+      "min_m": 2.47,
+      "max_m": 2.55,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 2.57,
+      "min_m": 2.55,
+      "max_m": 2.61,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 2.61,
+      "min_m": 2.6,
+      "max_m": 2.66,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 2.71,
+      "min_m": 2.67,
+      "max_m": 2.78,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 2.79,
+      "min_m": 2.78,
+      "max_m": 2.81,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 2.765,
+      "min_m": 2.76,
+      "max_m": 2.78,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 2.785,
+      "min_m": 2.77,
+      "max_m": 2.79,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 2.795,
+      "min_m": 2.79,
+      "max_m": 2.81,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 2.8,
+      "min_m": 2.79,
+      "max_m": 2.8,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 2.805,
+      "min_m": 2.8,
+      "max_m": 2.81,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 2.79,
+      "min_m": 2.79,
+      "max_m": 2.81,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 2.78,
+      "min_m": 2.77,
+      "max_m": 2.79,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 2.8,
+      "min_m": 2.76,
+      "max_m": 2.82,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 2.865,
+      "min_m": 2.83,
+      "max_m": 2.88,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 2.835,
+      "min_m": 2.82,
+      "max_m": 2.87,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 2.82,
+      "min_m": 2.82,
+      "max_m": 2.84,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 2.85,
+      "min_m": 2.84,
+      "max_m": 2.86,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.845,
+      "min_m": 2.81,
+      "max_m": 2.86,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 2.79,
+      "min_m": 2.79,
+      "max_m": 2.8,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 2.78,
+      "min_m": 2.77,
+      "max_m": 2.79,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 2.785,
+      "min_m": 2.74,
+      "max_m": 2.82,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 2.655,
+      "min_m": 2.53,
+      "max_m": 2.73,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 2.37,
+      "min_m": 2.24,
+      "max_m": 2.51,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 2.21,
+      "min_m": 2.19,
+      "max_m": 2.25,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 2.265,
+      "min_m": 2.24,
+      "max_m": 2.27,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 2.31,
+      "min_m": 2.28,
+      "max_m": 2.39,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 2.41,
+      "min_m": 2.4,
+      "max_m": 2.48,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 2.665,
+      "min_m": 2.52,
+      "max_m": 2.75,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 2.89,
+      "min_m": 2.78,
+      "max_m": 3.04,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 3.15,
+      "min_m": 3.08,
+      "max_m": 3.17,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 3.125,
+      "min_m": 3.11,
+      "max_m": 3.13,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 3.055,
+      "min_m": 2.99,
+      "max_m": 3.12,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.92,
+      "min_m": 2.9,
+      "max_m": 2.98,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.905,
+      "min_m": 2.9,
+      "max_m": 2.91,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.91,
+      "min_m": 2.9,
+      "max_m": 2.91,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.91,
+      "min_m": 2.9,
+      "max_m": 2.91,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.945,
+      "min_m": 2.91,
+      "max_m": 2.95,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 3.0,
+      "min_m": 2.96,
+      "max_m": 3.02,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.94,
+      "min_m": 2.93,
+      "max_m": 2.96,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 2.955,
+      "min_m": 2.94,
+      "max_m": 3.0,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 2.995,
+      "min_m": 2.98,
+      "max_m": 3.02,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.97,
+      "min_m": 2.97,
+      "max_m": 2.98,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 2.99,
+      "min_m": 2.98,
+      "max_m": 3.04,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 3.01,
+      "min_m": 2.99,
+      "max_m": 3.04,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 3.08,
+      "min_m": 3.06,
+      "max_m": 3.09,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 3.145,
+      "min_m": 3.09,
+      "max_m": 3.31,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 3.36,
+      "min_m": 3.34,
+      "max_m": 3.37,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 3.435,
+      "min_m": 3.4,
+      "max_m": 3.51,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 3.54,
+      "min_m": 3.53,
+      "max_m": 3.55,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 3.575,
+      "min_m": 3.56,
+      "max_m": 3.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 3.595,
+      "min_m": 3.59,
+      "max_m": 3.6,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 3.605,
+      "min_m": 3.6,
+      "max_m": 3.61,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 3.62,
+      "min_m": 3.61,
+      "max_m": 3.65,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 3.59,
+      "min_m": 3.57,
+      "max_m": 3.65,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 3.58,
+      "min_m": 3.57,
+      "max_m": 3.6,
+      "n": 4,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 10823,
+    "name": "Paso de los Oscares",
+    "place": "Río Dulce · bañados",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 1.035,
+      "min_m": 0.92,
+      "max_m": 1.08,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 0.95,
+      "min_m": 0.85,
+      "max_m": 0.97,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 0.95,
+      "min_m": 0.9,
+      "max_m": 0.98,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 1.02,
+      "min_m": 1.02,
+      "max_m": 1.02,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 1.05,
+      "min_m": 1.05,
+      "max_m": 1.13,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 1.07,
+      "min_m": 1.0,
+      "max_m": 1.12,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 1.0,
+      "min_m": 0.89,
+      "max_m": 1.04,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 0.935,
+      "min_m": 0.82,
+      "max_m": 1.0,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 0.915,
+      "min_m": 0.85,
+      "max_m": 0.98,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 0.965,
+      "min_m": 0.94,
+      "max_m": 1.01,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 0.945,
+      "min_m": 0.8,
+      "max_m": 0.99,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 1.045,
+      "min_m": 0.86,
+      "max_m": 1.08,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 1.215,
+      "min_m": 1.16,
+      "max_m": 1.31,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 1.25,
+      "min_m": 1.21,
+      "max_m": 1.31,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 1.82,
+      "min_m": 1.46,
+      "max_m": 1.99,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 2.075,
+      "min_m": 1.99,
+      "max_m": 2.14,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 2.01,
+      "min_m": 1.91,
+      "max_m": 2.06,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 1.92,
+      "min_m": 1.86,
+      "max_m": 1.95,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 1.935,
+      "min_m": 1.85,
+      "max_m": 1.99,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 1.88,
+      "min_m": 1.78,
+      "max_m": 1.92,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 2.025,
+      "min_m": 1.84,
+      "max_m": 2.26,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 2.385,
+      "min_m": 2.31,
+      "max_m": 2.42,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 2.445,
+      "min_m": 2.39,
+      "max_m": 2.49,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 2.43,
+      "min_m": 2.36,
+      "max_m": 2.45,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 2.615,
+      "min_m": 2.48,
+      "max_m": 2.66,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 2.715,
+      "min_m": 2.69,
+      "max_m": 2.72,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.73,
+      "min_m": 2.67,
+      "max_m": 2.77,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 2.7,
+      "min_m": 2.66,
+      "max_m": 2.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 2.66,
+      "min_m": 2.56,
+      "max_m": 2.72,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 2.625,
+      "min_m": 2.59,
+      "max_m": 2.67,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 2.595,
+      "min_m": 2.48,
+      "max_m": 2.63,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 2.61,
+      "min_m": 2.56,
+      "max_m": 2.64,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 2.67,
+      "min_m": 2.65,
+      "max_m": 2.68,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 2.72,
+      "min_m": 2.67,
+      "max_m": 2.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 2.665,
+      "min_m": 2.58,
+      "max_m": 2.68,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 2.58,
+      "min_m": 2.58,
+      "max_m": 2.58,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 1.97,
+      "min_m": 1.97,
+      "max_m": 1.97,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 2.165,
+      "min_m": 2.01,
+      "max_m": 2.22,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 2.4,
+      "min_m": 2.29,
+      "max_m": 2.51,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.715,
+      "min_m": 2.59,
+      "max_m": 2.78,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.835,
+      "min_m": 2.76,
+      "max_m": 2.87,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.815,
+      "min_m": 2.72,
+      "max_m": 2.84,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.715,
+      "min_m": 2.59,
+      "max_m": 2.76,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.6,
+      "min_m": 2.52,
+      "max_m": 2.67,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 2.55,
+      "min_m": 2.54,
+      "max_m": 2.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.705,
+      "min_m": 2.62,
+      "max_m": 2.76,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 2.925,
+      "min_m": 2.82,
+      "max_m": 2.98,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 3.01,
+      "min_m": 2.98,
+      "max_m": 3.03,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.99,
+      "min_m": 2.99,
+      "max_m": 2.99,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 2.62,
+      "min_m": 2.61,
+      "max_m": 2.71,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 2.58,
+      "min_m": 2.46,
+      "max_m": 2.63,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 2.51,
+      "min_m": 2.26,
+      "max_m": 2.54,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 2.335,
+      "min_m": 2.27,
+      "max_m": 2.36,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 2.365,
+      "min_m": 2.35,
+      "max_m": 2.4,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 2.485,
+      "min_m": 2.45,
+      "max_m": 2.53,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 2.68,
+      "min_m": 2.59,
+      "max_m": 2.74,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 2.725,
+      "min_m": 2.64,
+      "max_m": 2.77,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 2.91,
+      "min_m": 2.75,
+      "max_m": 2.95,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 2.945,
+      "min_m": 2.86,
+      "max_m": 2.98,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 3.065,
+      "min_m": 2.93,
+      "max_m": 3.12,
+      "n": 4,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 10852,
+    "name": "Paso de la Cina",
+    "place": "Río Dulce · última antes de la laguna",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 7.5,
+      "min_m": 7.49,
+      "max_m": 7.51,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 7.49,
+      "min_m": 7.48,
+      "max_m": 7.5,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 7.49,
+      "min_m": 7.49,
+      "max_m": 7.49,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 7.47,
+      "min_m": 7.47,
+      "max_m": 7.47,
+      "n": 2,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 7.47,
+      "min_m": 7.47,
+      "max_m": 7.48,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 7.49,
+      "min_m": 7.49,
+      "max_m": 7.5,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 7.51,
+      "min_m": 7.5,
+      "max_m": 7.51,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 7.515,
+      "min_m": 7.51,
+      "max_m": 7.54,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 7.55,
+      "min_m": 7.54,
+      "max_m": 7.57,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 7.58,
+      "min_m": 7.57,
+      "max_m": 7.58,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 7.59,
+      "min_m": 7.58,
+      "max_m": 7.59,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 7.59,
+      "min_m": 7.57,
+      "max_m": 7.6,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 7.6,
+      "min_m": 7.59,
+      "max_m": 7.61,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 7.6,
+      "min_m": 7.59,
+      "max_m": 7.6,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 7.605,
+      "min_m": 7.59,
+      "max_m": 7.61,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 7.605,
+      "min_m": 7.59,
+      "max_m": 7.61,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 7.615,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 7.61,
+      "min_m": 7.59,
+      "max_m": 7.62,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.63,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 7.6,
+      "min_m": 7.59,
+      "max_m": 7.6,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 7.615,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.61,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 7.62,
+      "min_m": 7.62,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 7.615,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 7.62,
+      "min_m": 7.62,
+      "max_m": 7.63,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 7.62,
+      "min_m": 7.62,
+      "max_m": 7.62,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 7.605,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 7.6,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 7.605,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 2,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 7.615,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.63,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 7.61,
+      "min_m": 7.59,
+      "max_m": 7.62,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 7.605,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.61,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 7.62,
+      "min_m": 7.62,
+      "max_m": 7.62,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 7.62,
+      "min_m": 7.62,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 7.615,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.62,
+      "n": 5,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 7.615,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 2,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 7.615,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 7.62,
+      "min_m": 7.61,
+      "max_m": 7.62,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 7.595,
+      "min_m": 7.59,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 7.6,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 3,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 7.6,
+      "min_m": 7.59,
+      "max_m": 7.6,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 7.61,
+      "min_m": 7.61,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 7.61,
+      "min_m": 7.6,
+      "max_m": 7.61,
+      "n": 4,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 7.62,
+      "min_m": 7.62,
+      "max_m": 7.62,
+      "n": 2,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 14309,
+    "name": "Miramar",
+    "place": "Laguna Mar Chiquita",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-21",
+      "median_m": 0.525,
+      "min_m": 0.5,
+      "max_m": 0.58,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-22",
+      "median_m": 0.51,
+      "min_m": 0.48,
+      "max_m": 0.56,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-23",
+      "median_m": 0.41,
+      "min_m": 0.34,
+      "max_m": 0.5,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-24",
+      "median_m": 0.345,
+      "min_m": 0.22,
+      "max_m": 0.42,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-25",
+      "median_m": 0.41,
+      "min_m": 0.29,
+      "max_m": 0.51,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-26",
+      "median_m": 0.53,
+      "min_m": 0.51,
+      "max_m": 0.58,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-27",
+      "median_m": 0.545,
+      "min_m": 0.49,
+      "max_m": 0.65,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 0.52,
+      "min_m": 0.5,
+      "max_m": 0.55,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 0.55,
+      "min_m": 0.52,
+      "max_m": 0.57,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 0.54,
+      "min_m": 0.51,
+      "max_m": 0.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 0.53,
+      "min_m": 0.45,
+      "max_m": 0.58,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 0.54,
+      "min_m": 0.29,
+      "max_m": 0.69,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 0.54,
+      "min_m": 0.49,
+      "max_m": 0.57,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 0.54,
+      "min_m": 0.36,
+      "max_m": 0.63,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 0.405,
+      "min_m": 0.15,
+      "max_m": 0.52,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 0.535,
+      "min_m": 0.47,
+      "max_m": 0.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 0.555,
+      "min_m": 0.17,
+      "max_m": 0.69,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 0.235,
+      "min_m": 0.1,
+      "max_m": 0.39,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 0.49,
+      "min_m": 0.43,
+      "max_m": 0.53,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 0.57,
+      "min_m": 0.51,
+      "max_m": 0.62,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 0.515,
+      "min_m": 0.48,
+      "max_m": 0.67,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 0.49,
+      "min_m": 0.47,
+      "max_m": 0.51,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 0.49,
+      "min_m": 0.47,
+      "max_m": 0.52,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 0.5,
+      "min_m": 0.02,
+      "max_m": 0.53,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 0.47,
+      "min_m": 0.36,
+      "max_m": 0.92,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 0.52,
+      "min_m": 0.47,
+      "max_m": 0.54,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 0.53,
+      "min_m": 0.25,
+      "max_m": 0.54,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 0.52,
+      "min_m": 0.32,
+      "max_m": 0.6,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 0.55,
+      "min_m": 0.4,
+      "max_m": 0.58,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 0.58,
+      "min_m": 0.54,
+      "max_m": 0.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 0.545,
+      "min_m": 0.4,
+      "max_m": 0.6,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 0.54,
+      "min_m": 0.39,
+      "max_m": 0.57,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 0.5,
+      "min_m": 0.33,
+      "max_m": 0.56,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 0.55,
+      "min_m": 0.43,
+      "max_m": 0.59,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 0.53,
+      "min_m": 0.48,
+      "max_m": 0.57,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 0.57,
+      "min_m": 0.53,
+      "max_m": 0.59,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 0.57,
+      "min_m": 0.56,
+      "max_m": 0.62,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 0.585,
+      "min_m": 0.52,
+      "max_m": 0.66,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 0.56,
+      "min_m": 0.54,
+      "max_m": 0.6,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 0.57,
+      "min_m": 0.55,
+      "max_m": 0.62,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 0.565,
+      "min_m": 0.54,
+      "max_m": 0.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 0.58,
+      "min_m": 0.42,
+      "max_m": 0.69,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 0.42,
+      "min_m": 0.27,
+      "max_m": 0.64,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 0.575,
+      "min_m": 0.46,
+      "max_m": 0.62,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 0.605,
+      "min_m": 0.57,
+      "max_m": 0.64,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 0.61,
+      "min_m": 0.58,
+      "max_m": 0.68,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 0.585,
+      "min_m": 0.52,
+      "max_m": 0.65,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 0.575,
+      "min_m": 0.55,
+      "max_m": 0.64,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 0.565,
+      "min_m": 0.31,
+      "max_m": 0.66,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 0.53,
+      "min_m": 0.32,
+      "max_m": 0.71,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 0.58,
+      "min_m": 0.54,
+      "max_m": 0.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 0.575,
+      "min_m": 0.5,
+      "max_m": 0.6,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 0.6,
+      "min_m": 0.57,
+      "max_m": 0.71,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 0.61,
+      "min_m": 0.48,
+      "max_m": 0.8,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 0.585,
+      "min_m": 0.41,
+      "max_m": 0.67,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 0.65,
+      "min_m": 0.6,
+      "max_m": 0.67,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 0.68,
+      "min_m": 0.64,
+      "max_m": 0.72,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 0.7,
+      "min_m": 0.67,
+      "max_m": 0.77,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 0.625,
+      "min_m": 0.4,
+      "max_m": 0.78,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 0.63,
+      "min_m": 0.59,
+      "max_m": 0.65,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 0.65,
+      "min_m": 0.63,
+      "max_m": 0.67,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 0.68,
+      "min_m": 0.65,
+      "max_m": 0.71,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 0.71,
+      "min_m": 0.61,
+      "max_m": 0.84,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 0.69,
+      "min_m": 0.62,
+      "max_m": 0.79,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 0.625,
+      "min_m": 0.55,
+      "max_m": 0.74,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 0.68,
+      "min_m": 0.6,
+      "max_m": 0.74,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 0.5,
+      "min_m": 0.13,
+      "max_m": 0.68,
+      "n": 16,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 14307,
+    "name": "La Para",
+    "place": "Río Suquía (Primero)",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-27",
+      "median_m": 2.86,
+      "min_m": 2.85,
+      "max_m": 2.88,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 2.82,
+      "min_m": 2.81,
+      "max_m": 2.84,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 2.81,
+      "min_m": 2.8,
+      "max_m": 2.85,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 2.815,
+      "min_m": 2.8,
+      "max_m": 2.86,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 2.755,
+      "min_m": 2.73,
+      "max_m": 2.8,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 2.85,
+      "min_m": 2.76,
+      "max_m": 2.88,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 3.35,
+      "min_m": 2.87,
+      "max_m": 3.65,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 3.155,
+      "min_m": 3.07,
+      "max_m": 3.31,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 3.015,
+      "min_m": 2.99,
+      "max_m": 3.06,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 2.99,
+      "min_m": 2.96,
+      "max_m": 3.02,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 2.94,
+      "min_m": 2.93,
+      "max_m": 2.95,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 2.92,
+      "min_m": 2.89,
+      "max_m": 2.93,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 2.88,
+      "min_m": 2.86,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 2.85,
+      "min_m": 2.84,
+      "max_m": 2.86,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 2.83,
+      "min_m": 2.83,
+      "max_m": 2.84,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 2.82,
+      "min_m": 2.81,
+      "max_m": 2.83,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 2.82,
+      "min_m": 2.81,
+      "max_m": 2.82,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 2.815,
+      "min_m": 2.8,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 2.875,
+      "min_m": 2.82,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 3.34,
+      "min_m": 2.87,
+      "max_m": 3.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 3.185,
+      "min_m": 3.13,
+      "max_m": 3.29,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 3.085,
+      "min_m": 3.05,
+      "max_m": 3.13,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 3.04,
+      "min_m": 3.03,
+      "max_m": 3.2,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 3.075,
+      "min_m": 3.04,
+      "max_m": 3.16,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 3.03,
+      "min_m": 3.02,
+      "max_m": 3.04,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 3.02,
+      "min_m": 3.02,
+      "max_m": 3.03,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 3.03,
+      "min_m": 3.01,
+      "max_m": 3.04,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 3.04,
+      "min_m": 3.02,
+      "max_m": 3.05,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 3.105,
+      "min_m": 3.07,
+      "max_m": 3.12,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 3.135,
+      "min_m": 3.11,
+      "max_m": 3.16,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 3.08,
+      "min_m": 3.05,
+      "max_m": 3.11,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 3.03,
+      "min_m": 3.02,
+      "max_m": 3.04,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 3.005,
+      "min_m": 2.97,
+      "max_m": 3.02,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 2.95,
+      "min_m": 2.92,
+      "max_m": 2.97,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 2.95,
+      "min_m": 2.94,
+      "max_m": 2.96,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 2.96,
+      "min_m": 2.94,
+      "max_m": 2.99,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 2.95,
+      "min_m": 2.94,
+      "max_m": 3.42,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 3.145,
+      "min_m": 3.08,
+      "max_m": 3.35,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.995,
+      "min_m": 2.97,
+      "max_m": 3.09,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.92,
+      "min_m": 2.9,
+      "max_m": 2.96,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.87,
+      "min_m": 2.86,
+      "max_m": 2.9,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.85,
+      "min_m": 2.85,
+      "max_m": 2.86,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.85,
+      "min_m": 2.84,
+      "max_m": 2.86,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 2.905,
+      "min_m": 2.83,
+      "max_m": 2.98,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 2.925,
+      "min_m": 2.89,
+      "max_m": 2.98,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 3.045,
+      "min_m": 2.93,
+      "max_m": 3.14,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 2.905,
+      "min_m": 2.88,
+      "max_m": 2.96,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 2.925,
+      "min_m": 2.87,
+      "max_m": 2.98,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 3.11,
+      "min_m": 2.96,
+      "max_m": 3.13,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 3.135,
+      "min_m": 3.11,
+      "max_m": 3.16,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 3.135,
+      "min_m": 3.1,
+      "max_m": 3.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 3.095,
+      "min_m": 3.08,
+      "max_m": 3.1,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 3.085,
+      "min_m": 3.08,
+      "max_m": 3.09,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 3.09,
+      "min_m": 3.08,
+      "max_m": 3.1,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 3.17,
+      "min_m": 3.09,
+      "max_m": 3.24,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 3.105,
+      "min_m": 3.08,
+      "max_m": 3.14,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 3.105,
+      "min_m": 3.07,
+      "max_m": 3.15,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 3.09,
+      "min_m": 3.07,
+      "max_m": 3.1,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 3.155,
+      "min_m": 3.09,
+      "max_m": 3.2,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 3.14,
+      "min_m": 3.11,
+      "max_m": 3.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 3.13,
+      "min_m": 3.12,
+      "max_m": 3.14,
+      "n": 16,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 14315,
+    "name": "Despeñaderos",
+    "place": "Río Xanaes (Segundo) · aguas arriba",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-27",
+      "median_m": 1.01,
+      "min_m": 1.0,
+      "max_m": 1.05,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 1.02,
+      "min_m": 1.01,
+      "max_m": 1.25,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 1.165,
+      "min_m": 1.13,
+      "max_m": 1.29,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 1.105,
+      "min_m": 1.09,
+      "max_m": 1.12,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 1.09,
+      "min_m": 1.07,
+      "max_m": 1.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 1.165,
+      "min_m": 1.12,
+      "max_m": 1.38,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 1.285,
+      "min_m": 1.21,
+      "max_m": 1.44,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 1.19,
+      "min_m": 1.16,
+      "max_m": 1.21,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 1.15,
+      "min_m": 1.13,
+      "max_m": 1.16,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 1.12,
+      "min_m": 1.08,
+      "max_m": 1.14,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 1.11,
+      "min_m": 1.1,
+      "max_m": 1.21,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 1.17,
+      "min_m": 1.13,
+      "max_m": 1.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 1.21,
+      "min_m": 1.19,
+      "max_m": 1.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 1.2,
+      "min_m": 1.17,
+      "max_m": 1.2,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 1.19,
+      "min_m": 1.18,
+      "max_m": 1.2,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 1.19,
+      "min_m": 1.18,
+      "max_m": 1.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 1.19,
+      "min_m": 1.18,
+      "max_m": 1.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 1.18,
+      "min_m": 1.17,
+      "max_m": 1.23,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 1.21,
+      "min_m": 1.18,
+      "max_m": 1.48,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 1.245,
+      "min_m": 1.16,
+      "max_m": 1.39,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 1.125,
+      "min_m": 1.11,
+      "max_m": 1.15,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 1.11,
+      "min_m": 1.09,
+      "max_m": 1.12,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 1.1,
+      "min_m": 1.09,
+      "max_m": 1.1,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 1.095,
+      "min_m": 1.08,
+      "max_m": 1.12,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 1.1,
+      "min_m": 1.04,
+      "max_m": 1.11,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 1.095,
+      "min_m": 1.09,
+      "max_m": 1.12,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 1.12,
+      "min_m": 1.11,
+      "max_m": 1.46,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 1.345,
+      "min_m": 1.27,
+      "max_m": 1.48,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 1.715,
+      "min_m": 1.4,
+      "max_m": 1.9,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 1.345,
+      "min_m": 1.28,
+      "max_m": 1.52,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 1.295,
+      "min_m": 1.26,
+      "max_m": 1.4,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 1.32,
+      "min_m": 1.29,
+      "max_m": 1.34,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 1.28,
+      "min_m": 1.24,
+      "max_m": 1.31,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 1.25,
+      "min_m": 1.24,
+      "max_m": 1.26,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 1.24,
+      "min_m": 1.15,
+      "max_m": 1.25,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 1.14,
+      "min_m": 1.13,
+      "max_m": 1.19,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 1.15,
+      "min_m": 1.13,
+      "max_m": 1.18,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 1.23,
+      "min_m": 1.2,
+      "max_m": 1.24,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 1.23,
+      "min_m": 1.21,
+      "max_m": 1.24,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 1.215,
+      "min_m": 1.2,
+      "max_m": 1.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 1.21,
+      "min_m": 1.2,
+      "max_m": 1.21,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 1.2,
+      "min_m": 1.2,
+      "max_m": 1.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 1.235,
+      "min_m": 1.22,
+      "max_m": 1.31,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 1.395,
+      "min_m": 1.31,
+      "max_m": 1.79,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 1.465,
+      "min_m": 1.21,
+      "max_m": 1.76,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 1.21,
+      "min_m": 1.18,
+      "max_m": 1.27,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 1.275,
+      "min_m": 1.21,
+      "max_m": 1.29,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 1.26,
+      "min_m": 1.24,
+      "max_m": 1.27,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 1.25,
+      "min_m": 1.18,
+      "max_m": 1.5,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 1.315,
+      "min_m": 1.22,
+      "max_m": 1.51,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 1.19,
+      "min_m": 1.17,
+      "max_m": 1.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 1.15,
+      "min_m": 1.15,
+      "max_m": 1.17,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 1.22,
+      "min_m": 1.14,
+      "max_m": 1.77,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 1.45,
+      "min_m": 1.35,
+      "max_m": 1.7,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 1.31,
+      "min_m": 1.28,
+      "max_m": 1.35,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 1.27,
+      "min_m": 1.25,
+      "max_m": 1.28,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 1.28,
+      "min_m": 1.25,
+      "max_m": 1.34,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 1.4,
+      "min_m": 1.33,
+      "max_m": 1.61,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 1.395,
+      "min_m": 1.33,
+      "max_m": 1.58,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 1.3,
+      "min_m": 1.25,
+      "max_m": 1.33,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 1.385,
+      "min_m": 1.31,
+      "max_m": 1.99,
+      "n": 16,
+      "partial": true
+     }
+    ]
+   },
+   {
+    "code": 14308,
+    "name": "Marull RP 17",
+    "place": "Río Xanaes (Segundo) · cerca de la laguna",
+    "source": "SNIH",
+    "unit": "m sobre el cero de la escala de la estación",
+    "days": [
+     {
+      "date": "2026-10-27",
+      "median_m": 2.8,
+      "min_m": 2.8,
+      "max_m": 2.81,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-28",
+      "median_m": 2.8,
+      "min_m": 2.8,
+      "max_m": 2.8,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-29",
+      "median_m": 2.8,
+      "min_m": 2.79,
+      "max_m": 2.8,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-30",
+      "median_m": 2.8,
+      "min_m": 2.79,
+      "max_m": 2.8,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-10-31",
+      "median_m": 2.835,
+      "min_m": 2.79,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-01",
+      "median_m": 2.885,
+      "min_m": 2.88,
+      "max_m": 2.91,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-02",
+      "median_m": 2.89,
+      "min_m": 2.88,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-03",
+      "median_m": 2.905,
+      "min_m": 2.88,
+      "max_m": 2.92,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-04",
+      "median_m": 2.98,
+      "min_m": 2.9,
+      "max_m": 3.0,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-05",
+      "median_m": 2.95,
+      "min_m": 2.94,
+      "max_m": 2.97,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-06",
+      "median_m": 2.93,
+      "min_m": 2.92,
+      "max_m": 2.94,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-07",
+      "median_m": 2.9,
+      "min_m": 2.89,
+      "max_m": 2.92,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-08",
+      "median_m": 2.88,
+      "min_m": 2.87,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-09",
+      "median_m": 2.91,
+      "min_m": 2.87,
+      "max_m": 2.92,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-10",
+      "median_m": 2.93,
+      "min_m": 2.91,
+      "max_m": 2.95,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-11",
+      "median_m": 2.94,
+      "min_m": 2.93,
+      "max_m": 2.94,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-12",
+      "median_m": 2.93,
+      "min_m": 2.93,
+      "max_m": 2.94,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-13",
+      "median_m": 2.93,
+      "min_m": 2.93,
+      "max_m": 3.02,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-14",
+      "median_m": 2.97,
+      "min_m": 2.95,
+      "max_m": 3.0,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-15",
+      "median_m": 3.0,
+      "min_m": 2.98,
+      "max_m": 3.02,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-16",
+      "median_m": 2.98,
+      "min_m": 2.96,
+      "max_m": 3.09,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-17",
+      "median_m": 3.09,
+      "min_m": 3.0,
+      "max_m": 3.1,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-18",
+      "median_m": 2.95,
+      "min_m": 2.93,
+      "max_m": 3.0,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-19",
+      "median_m": 2.91,
+      "min_m": 2.9,
+      "max_m": 2.93,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-20",
+      "median_m": 2.89,
+      "min_m": 2.88,
+      "max_m": 2.9,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-21",
+      "median_m": 2.88,
+      "min_m": 2.87,
+      "max_m": 2.88,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-22",
+      "median_m": 2.87,
+      "min_m": 2.87,
+      "max_m": 2.88,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-23",
+      "median_m": 2.88,
+      "min_m": 2.87,
+      "max_m": 2.89,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-24",
+      "median_m": 2.9,
+      "min_m": 2.89,
+      "max_m": 2.91,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-25",
+      "median_m": 3.02,
+      "min_m": 2.9,
+      "max_m": 3.06,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-26",
+      "median_m": 3.26,
+      "min_m": 3.08,
+      "max_m": 3.33,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-27",
+      "median_m": 3.125,
+      "min_m": 3.07,
+      "max_m": 3.2,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-28",
+      "median_m": 3.07,
+      "min_m": 3.06,
+      "max_m": 3.09,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-29",
+      "median_m": 3.06,
+      "min_m": 3.04,
+      "max_m": 3.06,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-11-30",
+      "median_m": 3.04,
+      "min_m": 3.02,
+      "max_m": 3.05,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-01",
+      "median_m": 3.03,
+      "min_m": 3.02,
+      "max_m": 3.04,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-02",
+      "median_m": 3.04,
+      "min_m": 3.01,
+      "max_m": 3.05,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-03",
+      "median_m": 2.96,
+      "min_m": 2.94,
+      "max_m": 3.0,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-04",
+      "median_m": 2.93,
+      "min_m": 2.93,
+      "max_m": 2.94,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-05",
+      "median_m": 2.97,
+      "min_m": 2.93,
+      "max_m": 2.98,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-06",
+      "median_m": 2.98,
+      "min_m": 2.98,
+      "max_m": 2.99,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-07",
+      "median_m": 2.98,
+      "min_m": 2.98,
+      "max_m": 2.98,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-08",
+      "median_m": 2.98,
+      "min_m": 2.97,
+      "max_m": 2.98,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-09",
+      "median_m": 2.99,
+      "min_m": 2.97,
+      "max_m": 3.0,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-10",
+      "median_m": 3.04,
+      "min_m": 3.0,
+      "max_m": 3.06,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-11",
+      "median_m": 3.15,
+      "min_m": 3.04,
+      "max_m": 3.26,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-12",
+      "median_m": 3.175,
+      "min_m": 3.09,
+      "max_m": 3.26,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-13",
+      "median_m": 3.03,
+      "min_m": 3.01,
+      "max_m": 3.09,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-14",
+      "median_m": 3.05,
+      "min_m": 3.02,
+      "max_m": 3.05,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-15",
+      "median_m": 3.02,
+      "min_m": 3.01,
+      "max_m": 3.04,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-16",
+      "median_m": 3.0,
+      "min_m": 3.0,
+      "max_m": 3.01,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-17",
+      "median_m": 3.06,
+      "min_m": 3.03,
+      "max_m": 3.09,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-18",
+      "median_m": 3.0,
+      "min_m": 2.98,
+      "max_m": 3.03,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-12-19",
+      "median_m": 2.98,
+      "min_m": 2.98,
+      "max_m": 2.99,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-20",
+      "median_m": 2.97,
+      "min_m": 2.96,
+      "max_m": 3.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-21",
+      "median_m": 3.165,
+      "min_m": 3.12,
+      "max_m": 3.22,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-22",
+      "median_m": 3.13,
+      "min_m": 3.11,
+      "max_m": 3.21,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-23",
+      "median_m": 3.09,
+      "min_m": 3.07,
+      "max_m": 3.1,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-24",
+      "median_m": 3.11,
+      "min_m": 3.07,
+      "max_m": 3.13,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2026-12-25",
+      "median_m": 3.2,
+      "min_m": 3.12,
+      "max_m": 3.25,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2026-12-26",
+      "median_m": 3.2,
+      "min_m": 3.19,
+      "max_m": 3.24,
+      "n": 16,
+      "partial": true
+     }
+    ]
+   }
+  ]
  },
  "radar": null,
  "red_provincial": null,

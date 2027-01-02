@@ -1,0 +1,58 @@
+# Reloj de LluviaLocal: dispara la corrida cada 50 minutos.
+# Va en el repositorio público lluvialocal-web, en .github/workflows/reloj.yml.
+#
+# Cada vuelta: 1) toca la rama `reloj` del repositorio privado, 2) espera 50 minutos,
+# 3) arranca la vuelta siguiente. La espera la hace GitHub (entorno `espera-50`), sin gastar
+# minutos y sin ningún token que venza: usa una clave de deploy y el permiso propio del repo.
+name: reloj
+on:
+  workflow_dispatch:
+  # Respaldo: si la cadena se corta, el próximo de estos la vuelve a arrancar.
+  # Si la cadena está viva, queda en espera y la vuelta siguiente lo reemplaza.
+  schedule:
+    - cron: "17,47 * * * *"
+concurrency:
+  group: reloj
+  cancel-in-progress: false
+permissions:
+  actions: write
+jobs:
+  disparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Tocar la rama reloj
+        env:
+          KEY: ${{ secrets.LLUVIALOCAL_RELOJ_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/reloj
+          chmod 600 ~/.ssh/reloj
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/reloj -o StrictHostKeyChecking=accept-new"
+          for i in 1 2 3; do
+            rm -rf app
+            if git clone -q --depth 1 --branch main git@github.com:julitoescobar/lluvialocal.git app \
+              && git -C app -c user.name=reloj -c user.email=reloj@users.noreply.github.com \
+                   commit -q --allow-empty -m "reloj $(date -u +%Y-%m-%dT%H:%MZ)" \
+              && git -C app push -q -f origin HEAD:reloj; then exit 0; fi
+            sleep 15
+          done
+          exit 1
+
+  siguiente:
+    needs: disparar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: espera-50
+    steps:
+      - name: Arrancar la vuelta siguiente
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for i in 1 2 3; do
+            gh workflow run reloj.yml --ref main && exit 0
+            sleep 15
+          done
+          exit 1

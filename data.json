@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T01:56:06Z",
- "generated_local": "vie 1 ene · 22:56",
+ "generated_at": "2027-01-02T09:00:13Z",
+ "generated_local": "sáb 2 ene · 06:00",
  "location": {
   "name": "Miramar de Ansenuza",
   "code": "mir"
@@ -8,10 +8,10 @@
  "now": {
   "precip_mm": 0.0,
   "raining": false,
-  "wind_kmh": 14,
-  "gust_kmh": 22,
-  "temp_c": 22,
-  "wind_dir_deg": 118,
+  "wind_kmh": 13,
+  "gust_kmh": 23,
+  "temp_c": 20,
+  "wind_dir_deg": 112,
   "wind_from": "ESE"
  },
  "next12": {
@@ -21,7 +21,7 @@
  },
  "headline": {
   "title": "Sin lluvia en las próximas 12 h",
-  "sub": "Próxima lluvia: el domingo 3 ene entre las 8 y las 13 h · 45 % · ~3,1 mm."
+  "sub": "Próxima lluvia: mañana entre las 7 y las 22 h · 38 % · ~2,4 mm."
  },
  "scene": "clear",
  "night": true,
@@ -31,15 +31,15 @@
    "code": "hoy",
    "label": "Hoy",
    "short": "Hoy",
-   "tmin": 21,
-   "tmax": 22,
-   "date": "1 ene",
+   "tmin": 19,
+   "tmax": 30,
+   "date": "2 ene",
    "mm": 0.0,
-   "prob": 0,
-   "gust": 29,
-   "wind_kmh": 11,
-   "wind_dir_deg": 107,
-   "wind_from": "ESE",
+   "prob": 1,
+   "gust": 44,
+   "wind_kmh": 14,
+   "wind_dir_deg": 69,
+   "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
    "peak_hour": null,
@@ -50,16 +50,58 @@
   },
   {
    "code": "d+1",
-   "label": "Sábado",
+   "label": "Domingo",
    "short": "Mañana",
-   "tmin": 19,
-   "tmax": 29,
-   "date": "2 ene",
+   "tmin": 22,
+   "tmax": 30,
+   "date": "3 ene",
+   "mm": 2.4,
+   "prob": 38,
+   "gust": 38,
+   "wind_kmh": 10,
+   "wind_dir_deg": 62,
+   "wind_from": "ENE",
+   "rain_from_hour": 7,
+   "rain_to_hour": 21,
+   "peak_hour": 8,
+   "cond": "Lluvia débil",
+   "state": "rain",
+   "status": "Lluvia · pico 08 h",
+   "partial": false
+  },
+  {
+   "code": "d+2",
+   "label": "Lunes",
+   "short": "Lunes",
+   "tmin": 22,
+   "tmax": 31,
+   "date": "4 ene",
+   "mm": 1.3,
+   "prob": 23,
+   "gust": 36,
+   "wind_kmh": 9,
+   "wind_dir_deg": 145,
+   "wind_from": "SE",
+   "rain_from_hour": 2,
+   "rain_to_hour": 2,
+   "peak_hour": 2,
+   "cond": "Lluvia débil",
+   "state": "rain",
+   "status": "Lluvia · pico 02 h",
+   "partial": false
+  },
+  {
+   "code": "d+3",
+   "label": "Martes",
+   "short": "Martes",
+   "tmin": 23,
+   "tmax": 33,
+   "date": "5 ene",
    "mm": 0.0,
-   "prob": 1,
-   "gust": 45,
-   "wind_kmh": 13,
-   "wind_dir_deg": 76,
+   "prob": 6,
+   "gust": 26,
+   "wind_kmh": 8,
+   "wind_dir_deg": 77,
    "wind_from": "ENE",
    "rain_from_hour": null,
    "rain_to_hour": null,
@@ -68,100 +110,18 @@
    "state": "dry",
    "status": "Seco",
    "partial": false
-  },
-  {
-   "code": "d+2",
-   "label": "Domingo",
-   "short": "Domingo",
-   "tmin": 22,
-   "tmax": 29,
-   "date": "3 ene",
-   "mm": 3.1,
-   "prob": 45,
-   "gust": 39,
-   "wind_kmh": 10,
-   "wind_dir_deg": 74,
-   "wind_from": "ENE",
-   "rain_from_hour": 8,
-   "rain_to_hour": 12,
-   "peak_hour": 9,
-   "cond": "Lluvia débil",
-   "state": "rain",
-   "status": "Lluvia · pico 09 h",
-   "partial": false
-  },
-  {
-   "code": "d+3",
-   "label": "Lunes",
-   "short": "Lunes",
-   "tmin": 22,
-   "tmax": 31,
-   "date": "4 ene",
-   "mm": 2.6,
-   "prob": 31,
-   "gust": 36,
-   "wind_kmh": 9,
-   "wind_dir_deg": 136,
-   "wind_from": "SE",
-   "rain_from_hour": 2,
-   "rain_to_hour": 3,
-   "peak_hour": 2,
-   "cond": "Lluvia débil",
-   "state": "rain",
-   "status": "Lluvia · pico 02 h",
-   "partial": false
   }
  ],
  "hourly": [
   {
-   "hour": "22",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "23",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "00",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "01",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "02",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "03",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "04",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
-   "hour": "05",
-   "mm": 0.0,
-   "prob": 0
-  },
-  {
    "hour": "06",
    "mm": 0.0,
-   "prob": 0
+   "prob": 1
   },
   {
    "hour": "07",
    "mm": 0.0,
-   "prob": 0
+   "prob": 1
   },
   {
    "hour": "08",
@@ -176,7 +136,7 @@
   {
    "hour": "10",
    "mm": 0.0,
-   "prob": 1
+   "prob": 0
   },
   {
    "hour": "11",
@@ -201,7 +161,7 @@
   {
    "hour": "15",
    "mm": 0.0,
-   "prob": 1
+   "prob": 0
   },
   {
    "hour": "16",
@@ -232,176 +192,216 @@
    "hour": "21",
    "mm": 0.0,
    "prob": 0
+  },
+  {
+   "hour": "22",
+   "mm": 0.0,
+   "prob": 1
+  },
+  {
+   "hour": "23",
+   "mm": 0.0,
+   "prob": 0
+  },
+  {
+   "hour": "00",
+   "mm": 0.0,
+   "prob": 0
+  },
+  {
+   "hour": "01",
+   "mm": 0.0,
+   "prob": 1
+  },
+  {
+   "hour": "02",
+   "mm": 0.0,
+   "prob": 1
+  },
+  {
+   "hour": "03",
+   "mm": 0.0,
+   "prob": 2
+  },
+  {
+   "hour": "04",
+   "mm": 0.01,
+   "prob": 4
+  },
+  {
+   "hour": "05",
+   "mm": 0.01,
+   "prob": 7
   }
  ],
  "wind_hours": [
   {
-   "hour": "22",
-   "wind_kmh": 10,
-   "gust_kmh": 29,
-   "wind_dir_deg": 109,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "23",
-   "wind_kmh": 9,
-   "gust_kmh": 20,
-   "wind_dir_deg": 110,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "00",
-   "wind_kmh": 9,
-   "gust_kmh": 23,
-   "wind_dir_deg": 112,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "01",
-   "wind_kmh": 9,
-   "gust_kmh": 26,
-   "wind_dir_deg": 110,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "02",
-   "wind_kmh": 9,
-   "gust_kmh": 24,
-   "wind_dir_deg": 110,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "03",
-   "wind_kmh": 9,
-   "gust_kmh": 26,
-   "wind_dir_deg": 111,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "04",
-   "wind_kmh": 10,
-   "gust_kmh": 26,
-   "wind_dir_deg": 112,
-   "wind_from": "ESE"
-  },
-  {
-   "hour": "05",
-   "wind_kmh": 10,
-   "gust_kmh": 28,
-   "wind_dir_deg": 113,
-   "wind_from": "ESE"
-  },
-  {
    "hour": "06",
    "wind_kmh": 10,
-   "gust_kmh": 28,
-   "wind_dir_deg": 112,
+   "gust_kmh": 23,
+   "wind_dir_deg": 108,
    "wind_from": "ESE"
   },
   {
    "hour": "07",
-   "wind_kmh": 9,
-   "gust_kmh": 23,
-   "wind_dir_deg": 106,
-   "wind_from": "ESE"
+   "wind_kmh": 10,
+   "gust_kmh": 25,
+   "wind_dir_deg": 101,
+   "wind_from": "E"
   },
   {
    "hour": "08",
-   "wind_kmh": 10,
-   "gust_kmh": 24,
-   "wind_dir_deg": 90,
+   "wind_kmh": 11,
+   "gust_kmh": 22,
+   "wind_dir_deg": 89,
    "wind_from": "E"
   },
   {
    "hour": "09",
-   "wind_kmh": 11,
-   "gust_kmh": 20,
-   "wind_dir_deg": 76,
+   "wind_kmh": 12,
+   "gust_kmh": 22,
+   "wind_dir_deg": 77,
    "wind_from": "ENE"
   },
   {
    "hour": "10",
    "wind_kmh": 12,
    "gust_kmh": 23,
-   "wind_dir_deg": 60,
+   "wind_dir_deg": 62,
    "wind_from": "ENE"
   },
   {
    "hour": "11",
-   "wind_kmh": 13,
-   "gust_kmh": 27,
+   "wind_kmh": 12,
+   "gust_kmh": 26,
    "wind_dir_deg": 43,
    "wind_from": "NE"
   },
   {
    "hour": "12",
-   "wind_kmh": 14,
-   "gust_kmh": 30,
-   "wind_dir_deg": 35,
-   "wind_from": "NE"
+   "wind_kmh": 13,
+   "gust_kmh": 27,
+   "wind_dir_deg": 32,
+   "wind_from": "NNE"
   },
   {
    "hour": "13",
-   "wind_kmh": 14,
-   "gust_kmh": 31,
-   "wind_dir_deg": 33,
+   "wind_kmh": 13,
+   "gust_kmh": 28,
+   "wind_dir_deg": 31,
    "wind_from": "NNE"
   },
   {
    "hour": "14",
-   "wind_kmh": 15,
-   "gust_kmh": 31,
-   "wind_dir_deg": 36,
+   "wind_kmh": 13,
+   "gust_kmh": 28,
+   "wind_dir_deg": 35,
    "wind_from": "NE"
   },
   {
    "hour": "15",
-   "wind_kmh": 15,
-   "gust_kmh": 31,
-   "wind_dir_deg": 41,
+   "wind_kmh": 14,
+   "gust_kmh": 28,
+   "wind_dir_deg": 43,
    "wind_from": "NE"
   },
   {
    "hour": "16",
-   "wind_kmh": 16,
-   "gust_kmh": 30,
-   "wind_dir_deg": 44,
+   "wind_kmh": 15,
+   "gust_kmh": 28,
+   "wind_dir_deg": 51,
    "wind_from": "NE"
   },
   {
    "hour": "17",
-   "wind_kmh": 15,
-   "gust_kmh": 29,
-   "wind_dir_deg": 45,
-   "wind_from": "NE"
-  },
-  {
-   "hour": "18",
-   "wind_kmh": 13,
+   "wind_kmh": 16,
    "gust_kmh": 27,
-   "wind_dir_deg": 49,
-   "wind_from": "NE"
-  },
-  {
-   "hour": "19",
-   "wind_kmh": 12,
-   "gust_kmh": 26,
    "wind_dir_deg": 56,
    "wind_from": "NE"
   },
   {
-   "hour": "20",
-   "wind_kmh": 11,
-   "gust_kmh": 40,
-   "wind_dir_deg": 67,
+   "hour": "18",
+   "wind_kmh": 16,
+   "gust_kmh": 26,
+   "wind_dir_deg": 63,
    "wind_from": "ENE"
   },
   {
-   "hour": "21",
-   "wind_kmh": 11,
-   "gust_kmh": 43,
+   "hour": "19",
+   "wind_kmh": 15,
+   "gust_kmh": 27,
+   "wind_dir_deg": 73,
+   "wind_from": "ENE"
+  },
+  {
+   "hour": "20",
+   "wind_kmh": 14,
+   "gust_kmh": 40,
    "wind_dir_deg": 88,
    "wind_from": "E"
+  },
+  {
+   "hour": "21",
+   "wind_kmh": 14,
+   "gust_kmh": 44,
+   "wind_dir_deg": 96,
+   "wind_from": "E"
+  },
+  {
+   "hour": "22",
+   "wind_kmh": 13,
+   "gust_kmh": 44,
+   "wind_dir_deg": 94,
+   "wind_from": "E"
+  },
+  {
+   "hour": "23",
+   "wind_kmh": 14,
+   "gust_kmh": 42,
+   "wind_dir_deg": 89,
+   "wind_from": "E"
+  },
+  {
+   "hour": "00",
+   "wind_kmh": 13,
+   "gust_kmh": 38,
+   "wind_dir_deg": 84,
+   "wind_from": "E"
+  },
+  {
+   "hour": "01",
+   "wind_kmh": 12,
+   "gust_kmh": 35,
+   "wind_dir_deg": 87,
+   "wind_from": "E"
+  },
+  {
+   "hour": "02",
+   "wind_kmh": 11,
+   "gust_kmh": 32,
+   "wind_dir_deg": 89,
+   "wind_from": "E"
+  },
+  {
+   "hour": "03",
+   "wind_kmh": 10,
+   "gust_kmh": 29,
+   "wind_dir_deg": 91,
+   "wind_from": "E"
+  },
+  {
+   "hour": "04",
+   "wind_kmh": 9,
+   "gust_kmh": 22,
+   "wind_dir_deg": 80,
+   "wind_from": "E"
+  },
+  {
+   "hour": "05",
+   "wind_kmh": 10,
+   "gust_kmh": 19,
+   "wind_dir_deg": 75,
+   "wind_from": "ENE"
   }
  ],
  "neighbors": [
@@ -410,8 +410,8 @@
    "code": "bal",
    "distance_km": 10.9,
    "direction": "S",
-   "wind_kmh": 9,
-   "wind_dir_deg": 114,
+   "wind_kmh": 10,
+   "wind_dir_deg": 107,
    "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
@@ -421,8 +421,8 @@
    "code": "mar",
    "distance_km": 16.8,
    "direction": "OSO",
-   "wind_kmh": 8,
-   "wind_dir_deg": 123,
+   "wind_kmh": 9,
+   "wind_dir_deg": 120,
    "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
@@ -432,8 +432,8 @@
    "code": "chp",
    "distance_km": 32.4,
    "direction": "E",
-   "wind_kmh": 11,
-   "wind_dir_deg": 112,
+   "wind_kmh": 12,
+   "wind_dir_deg": 103,
    "wind_from": "ESE",
    "precip_mm": 0,
    "eta_min": null
@@ -442,23 +442,23 @@
  "weights": [
   {
    "model": "ICON",
-   "pct": 29.5,
-   "mae": 2.99
+   "pct": 29.2,
+   "mae": 3.12
   },
   {
    "model": "ECMWF",
-   "pct": 26.3,
-   "mae": 3.41
+   "pct": 26.1,
+   "mae": 3.56
   },
   {
    "model": "WEATHERNEXT3",
-   "pct": 24.8,
+   "pct": 25.4,
    "mae": 3.66
   },
   {
    "model": "GFS",
-   "pct": 19.4,
-   "mae": 4.79
+   "pct": 19.3,
+   "mae": 4.99
   }
  ],
  "shadow": [],
@@ -531,7 +531,7 @@
   "event_open": false
  },
  "pipeline": {
-  "last_run_local": "22:56",
+  "last_run_local": "06:00",
   "ok_24h": 164,
   "total_24h": 168
  },
@@ -539,15 +539,15 @@
   "days_running": 40,
   "alerts_sent": 104,
   "best_model": "ICON",
-  "best_mae": 2.99
+  "best_mae": 3.12
  },
  "verify_daily": [
   {
    "date": "2026-12-26",
-   "fc_mm": 4.5,
+   "fc_mm": 4.7,
    "obs_mm": 0.3,
    "obs_source": "era5",
-   "err_mm": 4.2
+   "err_mm": 4.4
   },
   {
    "date": "2026-12-25",
@@ -558,38 +558,38 @@
   },
   {
    "date": "2026-12-24",
-   "fc_mm": 24.9,
+   "fc_mm": 26.7,
    "obs_mm": 24.6,
    "obs_source": "era5",
-   "err_mm": 0.3
+   "err_mm": 2.1
   },
   {
    "date": "2026-12-23",
-   "fc_mm": 12.0,
+   "fc_mm": 11.8,
    "obs_mm": 12.1,
    "obs_source": "era5",
-   "err_mm": -0.1
+   "err_mm": -0.3
   },
   {
    "date": "2026-12-22",
-   "fc_mm": 14.3,
+   "fc_mm": 13.6,
    "obs_mm": 36.0,
    "obs_source": "era5",
-   "err_mm": -21.7
+   "err_mm": -22.4
   },
   {
    "date": "2026-12-21",
-   "fc_mm": 1.9,
+   "fc_mm": 1.2,
    "obs_mm": 0.4,
    "obs_source": "era5",
-   "err_mm": 1.5
+   "err_mm": 0.8
   },
   {
    "date": "2026-12-20",
    "fc_mm": 0.1,
    "obs_mm": 0.1,
    "obs_source": "era5",
-   "err_mm": -0.0
+   "err_mm": -0.1
   },
   {
    "date": "2026-12-19",
@@ -597,26 +597,19 @@
    "obs_mm": 0.2,
    "obs_source": "era5",
    "err_mm": -0.0
-  },
-  {
-   "date": "2026-12-18",
-   "fc_mm": 17.5,
-   "obs_mm": 17.7,
-   "obs_source": "era5",
-   "err_mm": -0.2
   }
  ],
  "cuenca": {
   "format_version": 1,
   "lagoon": {
    "available": true,
-   "level_m": 0.8,
-   "time_local": "01/01 22:00",
+   "level_m": 0.75,
+   "time_local": "02/01 05:00",
    "stale": false,
-   "median_7d_m": 0.7,
-   "median_7d_until": "2026-12-31",
-   "delta_7d_cm": 5,
-   "delta_30d_cm": 13,
+   "median_7d_m": 0.735,
+   "median_7d_until": "2027-01-01",
+   "delta_7d_cm": 6,
+   "delta_30d_cm": 17,
    "trend": "sube",
    "daily": [
     {
@@ -910,6 +903,10 @@
     {
      "date": "2027-01-01",
      "m": 0.78
+    },
+    {
+     "date": "2027-01-02",
+     "m": 0.74
     }
    ]
   },
@@ -919,12 +916,12 @@
     "available": true,
     "estimated": true,
     "gauge_zero_msnm": 67.99,
-    "level_msnm_est": 68.69,
-    "gauge_median_7d_m": 0.7,
-    "until": "2026-12-31",
+    "level_msnm_est": 68.72,
+    "gauge_median_7d_m": 0.735,
+    "until": "2027-01-01",
     "record_msnm": 71.79,
     "record_year": 2003,
-    "below_record_m": 3.1,
+    "below_record_m": 3.07,
     "ref_msnm": 68.55,
     "ref_date": "2026-11-25",
     "ref_gauge_m": 0.56,
@@ -935,9 +932,9 @@
     "available": true,
     "estimated": true,
     "gauge_zero_msnm": 68.65,
-    "level_msnm_est": 69.35,
-    "gauge_median_7d_m": 0.7,
-    "until": "2026-12-31",
+    "level_msnm_est": 69.39,
+    "gauge_median_7d_m": 0.735,
+    "until": "2027-01-01",
     "source": "DAHITI, DGFI-TUM (satélite) + SNIH 14309 (escala de Miramar)",
     "source_url": "https://dahiti.dgfi.tum.de/en/66/water-level-altimetry/"
    }
@@ -3556,7 +3553,7 @@
     "m": 68.65,
     "n": 3,
     "spread_cm": 9,
-    "level_msnm_est": 69.45
+    "level_msnm_est": 69.4
    }
   },
   "river": [
@@ -3565,11 +3562,11 @@
     "name": "Simoca",
     "place": "Río Salí · Tucumán (entra al embalse)",
     "available": true,
-    "level_m": 2.6,
-    "time_local": "01/01 22:00",
+    "level_m": 2.58,
+    "time_local": "02/01 04:00",
     "stale": false,
-    "delta_24h_cm": 11,
-    "delta_7d_cm": -40,
+    "delta_24h_cm": -21,
+    "delta_7d_cm": -41,
     "trend": "baja"
    },
    {
@@ -3578,7 +3575,7 @@
     "place": "Río Dulce · Termas de Río Hondo",
     "available": true,
     "level_m": 2.82,
-    "time_local": "01/01 22:00",
+    "time_local": "02/01 05:00",
     "stale": false,
     "delta_24h_cm": 0,
     "delta_7d_cm": 16,
@@ -3589,12 +3586,12 @@
     "name": "Dique Los Quiroga",
     "place": "Río Dulce · Santiago del Estero",
     "available": true,
-    "level_m": 2.78,
-    "time_local": "31/12 16:00",
+    "level_m": 2.79,
+    "time_local": "02/01 04:00",
     "stale": false,
-    "delta_24h_cm": null,
-    "delta_7d_cm": null,
-    "trend": "sin datos suficientes"
+    "delta_24h_cm": 1,
+    "delta_7d_cm": 5,
+    "trend": "sube"
    },
    {
     "code": 10817,
@@ -3602,10 +3599,10 @@
     "place": "Río Dulce · Silípica",
     "available": true,
     "level_m": 0.73,
-    "time_local": "01/01 20:00",
+    "time_local": "02/01 00:00",
     "stale": false,
-    "delta_24h_cm": 6,
-    "delta_7d_cm": -193,
+    "delta_24h_cm": 5,
+    "delta_7d_cm": -189,
     "trend": "baja"
    },
    {
@@ -3613,23 +3610,23 @@
     "name": "Villa San Martín",
     "place": "Río Dulce · Loreto",
     "available": true,
-    "level_m": 3.58,
-    "time_local": "01/01 20:00",
+    "level_m": 3.6,
+    "time_local": "02/01 04:00",
     "stale": false,
     "delta_24h_cm": 10,
-    "delta_7d_cm": -4,
-    "trend": "baja"
+    "delta_7d_cm": -1,
+    "trend": "estable"
    },
    {
     "code": 10823,
     "name": "Paso de los Oscares",
     "place": "Río Dulce · bañados",
     "available": true,
-    "level_m": 3.26,
-    "time_local": "01/01 20:00",
+    "level_m": 3.29,
+    "time_local": "02/01 04:00",
     "stale": false,
-    "delta_24h_cm": -8,
-    "delta_7d_cm": 38,
+    "delta_24h_cm": -5,
+    "delta_7d_cm": 36,
     "trend": "sube"
    },
    {
@@ -3641,7 +3638,7 @@
     "time_local": "01/01 08:00",
     "stale": false,
     "delta_24h_cm": 0,
-    "delta_7d_cm": 1,
+    "delta_7d_cm": 0,
     "trend": "estable"
    }
   ],
@@ -3651,11 +3648,11 @@
     "name": "La Para",
     "place": "Río Suquía (Primero)",
     "available": true,
-    "level_m": 3.21,
-    "time_local": "01/01 22:00",
+    "level_m": 3.18,
+    "time_local": "02/01 05:00",
     "stale": false,
-    "delta_24h_cm": -24,
-    "delta_7d_cm": 16,
+    "delta_24h_cm": -31,
+    "delta_7d_cm": 9,
     "trend": "sube"
    },
    {
@@ -3663,23 +3660,23 @@
     "name": "Despeñaderos",
     "place": "Río Xanaes (Segundo) · aguas arriba",
     "available": true,
-    "level_m": 1.27,
-    "time_local": "01/01 22:00",
+    "level_m": 1.28,
+    "time_local": "02/01 05:00",
     "stale": false,
-    "delta_24h_cm": -7,
-    "delta_7d_cm": -1,
-    "trend": "estable"
+    "delta_24h_cm": -4,
+    "delta_7d_cm": -2,
+    "trend": "baja"
    },
    {
     "code": 14308,
     "name": "Marull RP 17",
     "place": "Río Xanaes (Segundo) · cerca de la laguna",
     "available": true,
-    "level_m": 3.18,
-    "time_local": "01/01 21:00",
+    "level_m": 3.17,
+    "time_local": "02/01 05:00",
     "stale": false,
-    "delta_24h_cm": 4,
-    "delta_7d_cm": -6,
+    "delta_24h_cm": 7,
+    "delta_7d_cm": -4,
     "trend": "baja"
    }
   ],
@@ -3689,24 +3686,24 @@
     "name": "Piedra Grande",
     "place": "Aconquija · 500 m · Tucumán",
     "available": true,
-    "mm_24h": 0.5,
-    "mm_7d": 123.2,
-    "mm_30d": 332.0,
-    "since_local": "03/12 00:00",
+    "mm_24h": 6.8,
+    "mm_7d": 127.5,
+    "mm_30d": 307.8,
+    "since_local": "03/12 08:00",
     "partial_30d": false,
-    "time_local": "01/01 20:00"
+    "time_local": "02/01 04:00"
    },
    {
     "code": 220273,
     "name": "Concepción",
     "place": "Tucumán",
     "available": true,
-    "mm_24h": 0.2,
-    "mm_7d": 1.0,
-    "mm_30d": 17.2,
-    "since_local": "02/12 23:00",
+    "mm_24h": 0.0,
+    "mm_7d": 0.8,
+    "mm_30d": 13.2,
+    "since_local": "03/12 06:10",
     "partial_30d": false,
-    "time_local": "01/01 22:40"
+    "time_local": "02/01 05:50"
    },
    {
     "code": 220274,
@@ -3714,11 +3711,11 @@
     "place": "Tucumán",
     "available": true,
     "mm_24h": 1.2,
-    "mm_7d": 7.2,
+    "mm_7d": 1.6,
     "mm_30d": 35.2,
-    "since_local": "02/12 23:00",
+    "since_local": "03/12 06:10",
     "partial_30d": false,
-    "time_local": "01/01 22:40"
+    "time_local": "02/01 05:50"
    },
    {
     "code": 10802,
@@ -3726,11 +3723,11 @@
     "place": "Termas de Río Hondo",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 18.0,
+    "mm_7d": 11.5,
     "mm_30d": 39.2,
     "since_local": "10/12 14:00",
     "partial_30d": true,
-    "time_local": "01/01 22:00"
+    "time_local": "02/01 05:00"
    },
    {
     "code": 220231,
@@ -3738,11 +3735,11 @@
     "place": "Mar de Ansenuza",
     "available": true,
     "mm_24h": 0.0,
-    "mm_7d": 12.0,
-    "mm_30d": 67.0,
-    "since_local": "02/12 23:00",
+    "mm_7d": 8.0,
+    "mm_30d": 65.4,
+    "since_local": "03/12 06:10",
     "partial_30d": false,
-    "time_local": "01/01 22:40"
+    "time_local": "02/01 05:50"
    }
   ],
   "basin": {
@@ -3750,15 +3747,11 @@
     {
      "key": "aconquija",
      "name": "Ladera del Aconquija",
-     "past_7d": 44.6,
-     "past_30d": 331.2,
-     "next_7d": 54.4,
+     "past_7d": 38.0,
+     "past_30d": 307.0,
+     "next_7d": 77.6,
      "available": true,
      "daily": [
-      {
-       "date": "2026-12-02",
-       "mm": 26.7
-      },
       {
        "date": "2026-12-03",
        "mm": 10.6
@@ -3877,50 +3870,50 @@
       },
       {
        "date": "2027-01-01",
-       "mm": 2.9
+       "mm": 2.5
       },
       {
        "date": "2027-01-02",
-       "mm": 15.6
-      },
-      {
-       "date": "2027-01-03",
-       "mm": 2.3
-      },
-      {
-       "date": "2027-01-04",
        "mm": 14.2
       },
       {
-       "date": "2027-01-05",
-       "mm": 3.6
-      },
-      {
-       "date": "2027-01-06",
+       "date": "2027-01-03",
        "mm": 10.8
       },
       {
+       "date": "2027-01-04",
+       "mm": 2.6
+      },
+      {
+       "date": "2027-01-05",
+       "mm": 4.2
+      },
+      {
+       "date": "2027-01-06",
+       "mm": 6.0
+      },
+      {
        "date": "2027-01-07",
-       "mm": 5.0
+       "mm": 9.2
       },
       {
        "date": "2027-01-08",
-       "mm": 14.4
+       "mm": 30.6
+      },
+      {
+       "date": "2027-01-09",
+       "mm": 44.4
       }
      ]
     },
     {
      "key": "tucuman",
      "name": "San Miguel de Tucumán",
-     "past_7d": 56.8,
-     "past_30d": 209.0,
-     "next_7d": 67.9,
+     "past_7d": 55.4,
+     "past_30d": 175.4,
+     "next_7d": 84.6,
      "available": true,
      "daily": [
-      {
-       "date": "2026-12-02",
-       "mm": 34.8
-      },
       {
        "date": "2026-12-03",
        "mm": 7.9
@@ -4039,50 +4032,50 @@
       },
       {
        "date": "2027-01-01",
-       "mm": 1.0
+       "mm": 1.2
       },
       {
        "date": "2027-01-02",
-       "mm": 7.5
+       "mm": 3.1
       },
       {
        "date": "2027-01-03",
-       "mm": 10.0
+       "mm": 11.0
       },
       {
        "date": "2027-01-04",
-       "mm": 14.7
+       "mm": 9.9
       },
       {
        "date": "2027-01-05",
-       "mm": 4.9
+       "mm": 4.7
       },
       {
        "date": "2027-01-06",
-       "mm": 23.3
+       "mm": 4.6
       },
       {
        "date": "2027-01-07",
-       "mm": 6.5
+       "mm": 7.9
       },
       {
        "date": "2027-01-08",
-       "mm": 13.6
+       "mm": 43.4
+      },
+      {
+       "date": "2027-01-09",
+       "mm": 65.2
       }
      ]
     },
     {
      "key": "termas",
      "name": "Termas de Río Hondo",
-     "past_7d": 29.5,
-     "past_30d": 112.1,
-     "next_7d": 85.1,
+     "past_7d": 25.0,
+     "past_30d": 106.3,
+     "next_7d": 59.7,
      "available": true,
      "daily": [
-      {
-       "date": "2026-12-02",
-       "mm": 6.3
-      },
       {
        "date": "2026-12-03",
        "mm": 0.0
@@ -4205,46 +4198,46 @@
       },
       {
        "date": "2027-01-02",
-       "mm": 4.0
+       "mm": 2.3
       },
       {
        "date": "2027-01-03",
-       "mm": 11.3
+       "mm": 8.4
       },
       {
        "date": "2027-01-04",
-       "mm": 23.0
+       "mm": 16.5
       },
       {
        "date": "2027-01-05",
-       "mm": 1.0
+       "mm": 2.4
       },
       {
        "date": "2027-01-06",
-       "mm": 37.1
+       "mm": 6.5
       },
       {
        "date": "2027-01-07",
-       "mm": 8.2
+       "mm": 3.6
       },
       {
        "date": "2027-01-08",
-       "mm": 19.4
+       "mm": 20.0
+      },
+      {
+       "date": "2027-01-09",
+       "mm": 29.2
       }
      ]
     },
     {
      "key": "santiago",
      "name": "Santiago del Estero",
-     "past_7d": 45.8,
-     "past_30d": 104.8,
-     "next_7d": 73.7,
+     "past_7d": 45.6,
+     "past_30d": 103.6,
+     "next_7d": 60.5,
      "available": true,
      "daily": [
-      {
-       "date": "2026-12-02",
-       "mm": 1.2
-      },
       {
        "date": "2026-12-03",
        "mm": 0.0
@@ -4367,43 +4360,47 @@
       },
       {
        "date": "2027-01-02",
-       "mm": 0.7
+       "mm": 0.3
       },
       {
        "date": "2027-01-03",
-       "mm": 18.7
+       "mm": 11.2
       },
       {
        "date": "2027-01-04",
-       "mm": 33.9
+       "mm": 9.1
       },
       {
        "date": "2027-01-05",
-       "mm": 0.0
+       "mm": 3.6
       },
       {
        "date": "2027-01-06",
-       "mm": 12.5
+       "mm": 6.5
       },
       {
        "date": "2027-01-07",
-       "mm": 7.9
+       "mm": 28.6
       },
       {
        "date": "2027-01-08",
-       "mm": 10.2
+       "mm": 1.2
+      },
+      {
+       "date": "2027-01-09",
+       "mm": 9.0
       }
      ]
     }
    ],
-   "today": "2027-01-01",
-   "avg_past_7d": 44.2,
-   "avg_past_30d": 189.3,
-   "avg_next_7d": 70.3
+   "today": "2027-01-02",
+   "avg_past_7d": 41.0,
+   "avg_past_30d": 173.1,
+   "avg_next_7d": 70.6
   },
   "headline": {
-   "title": "La laguna sube: 68,69 m estimados",
-   "sub": "En la cuenca alta del río Dulce llovieron ~44 mm en 7 días y se esperan ~70 mm esta semana."
+   "title": "La laguna sube: 68,72 m estimados",
+   "sub": "En la cuenca alta del río Dulce llovieron ~41 mm en 7 días y se esperan ~71 mm esta semana."
   },
   "daily_series": [
    {
@@ -4991,10 +4988,18 @@
      },
      {
       "date": "2027-01-01",
-      "median_m": 2.75,
+      "median_m": 2.74,
       "min_m": 2.6,
       "max_m": 2.88,
-      "n": 14,
+      "n": 15,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 2.59,
+      "min_m": 2.58,
+      "max_m": 2.59,
+      "n": 5,
       "partial": true
      }
     ]
@@ -5427,7 +5432,15 @@
       "median_m": 2.82,
       "min_m": 2.82,
       "max_m": 2.83,
-      "n": 23,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 2.82,
+      "min_m": 2.82,
+      "max_m": 2.82,
+      "n": 6,
       "partial": true
      }
     ]
@@ -5886,6 +5899,22 @@
       "max_m": 2.78,
       "n": 5,
       "partial": false
+     },
+     {
+      "date": "2027-01-01",
+      "median_m": 2.79,
+      "min_m": 2.79,
+      "max_m": 2.79,
+      "n": 1,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 2.79,
+      "min_m": 2.79,
+      "max_m": 2.79,
+      "n": 1,
+      "partial": true
      }
     ]
    },
@@ -6478,6 +6507,14 @@
       "min_m": 0.7,
       "max_m": 0.76,
       "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 0.73,
+      "min_m": 0.73,
+      "max_m": 0.73,
+      "n": 1,
       "partial": true
      }
     ]
@@ -7071,6 +7108,14 @@
       "min_m": 3.52,
       "max_m": 3.58,
       "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 3.6,
+      "min_m": 3.6,
+      "max_m": 3.6,
+      "n": 2,
       "partial": true
      }
     ]
@@ -7608,6 +7653,14 @@
       "min_m": 3.25,
       "max_m": 3.36,
       "n": 6,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 3.29,
+      "min_m": 3.29,
+      "max_m": 3.29,
+      "n": 2,
       "partial": true
      }
     ]
@@ -8201,7 +8254,7 @@
       "min_m": 7.62,
       "max_m": 7.62,
       "n": 3,
-      "partial": true
+      "partial": false
      }
     ]
    },
@@ -8793,7 +8846,15 @@
       "median_m": 0.78,
       "min_m": 0.74,
       "max_m": 0.83,
-      "n": 23,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 0.74,
+      "min_m": 0.73,
+      "max_m": 0.75,
+      "n": 6,
       "partial": true
      }
     ]
@@ -9335,10 +9396,18 @@
      },
      {
       "date": "2027-01-01",
-      "median_m": 3.29,
+      "median_m": 3.285,
       "min_m": 3.21,
       "max_m": 3.45,
-      "n": 23,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 3.19,
+      "min_m": 3.18,
+      "max_m": 3.2,
+      "n": 6,
       "partial": true
      }
     ]
@@ -9883,7 +9952,15 @@
       "median_m": 1.29,
       "min_m": 1.25,
       "max_m": 1.3,
-      "n": 23,
+      "n": 24,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 1.28,
+      "min_m": 1.27,
+      "max_m": 1.28,
+      "n": 6,
       "partial": true
      }
     ]
@@ -10428,7 +10505,15 @@
       "median_m": 3.14,
       "min_m": 3.1,
       "max_m": 3.18,
-      "n": 22,
+      "n": 23,
+      "partial": false
+     },
+     {
+      "date": "2027-01-02",
+      "median_m": 3.18,
+      "min_m": 3.17,
+      "max_m": 3.18,
+      "n": 6,
       "partial": true
      }
     ]
